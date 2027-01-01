@@ -3263,7 +3263,8 @@ async function boot() {
   if (FIREBASE_CONFIG) { renderNotice(); await startFirebase(); return; }
   if (SHEET_URL) {
     const sb = sheetBackend(SHEET_URL);
-    if (await sb.connect()) {
+    let on = false; for (const wait of [0, 1500, 3000, 5000]) { await later(wait); if ((on = await sb.connect())) break; }
+    if (on) {
       S.backend = sb; S.kind = 'sheet';
       sb.subscribe(onData, () => { if (!S.error) { S.error = 'sheet'; renderNotice(); } }, () => { if (S.error) { S.error = null; renderNotice(); } });
       renderNotice();
