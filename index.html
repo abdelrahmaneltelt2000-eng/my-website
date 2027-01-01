@@ -469,6 +469,166 @@ body{background:transparent}
   .tools{display:flex;flex-wrap:wrap}
   .tool-btn{width:auto}
 }
+.foot .wrap{align-items:center;justify-content:space-between}
+.mode-note{font-size:.85rem;color:var(--on-ink-soft)}
+/* ---------- clothes, database, sign-in ---------- */
+[hidden]{display:none!important}
+.nav{overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}.nav a{white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin-top:1.2rem}
+.tile{text-align:start;padding:.8rem .95rem;border:1px solid rgba(255,255,255,.18);border-radius:14px;background:rgba(50,16,79,.72);color:#fff}
+.tile span{display:block;font-size:.85rem;color:var(--on-ink-soft)}
+.tile b{display:block;font:800 1.45rem/1.25 var(--font-display)}
+.tile[aria-pressed=true]{border-color:var(--sky);box-shadow:inset 0 0 0 1px var(--sky)}
+@media(min-width:720px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.filters{display:grid;gap:.7rem;margin-top:1rem;padding:.9rem;border-radius:16px}
+.filters .sorts{flex-wrap:wrap;overflow:visible}
+.fl-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
+@media(min-width:720px){.fl-row{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.sel{width:100%;min-height:46px;padding:.5rem .7rem;border:1.5px solid var(--field);border-radius:12px;background:#fff;color:var(--ink);font:inherit}
+.sel:focus{border-color:var(--ink);box-shadow:0 0 0 3px var(--sky);outline:none}
+.fl-foot{display:flex;flex-wrap:wrap;gap:.3rem 1rem;justify-content:space-between;align-items:center;color:var(--muted);font-size:.95rem}
+.fl-foot .btn-text{padding:.2rem 0;color:var(--ink)}
+.cl-list{margin:1rem 0 3rem;border-radius:16px;overflow:hidden}
+.cl{display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:.15rem .9rem;padding:1rem;text-decoration:none;color:var(--ink);border-top:1px solid var(--line-light)}
+.cl:first-child{border-top:0}
+.cl:hover{background:#F7F3FA}
+.cl:focus-visible{outline-offset:-4px}
+.cl-n{grid-row:span 3;font:900 2rem/1.1 var(--font-display);text-align:center}
+.cl-n small{display:block;font:600 .72rem/1.2 var(--font-ui);color:var(--muted)}
+.cl-t{font:700 1.12rem/1.3 var(--font-display);overflow-wrap:anywhere}
+.cl-m{color:var(--muted);font-size:.92rem;overflow-wrap:anywhere}
+.cl-f{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.3rem}
+.pill{font:600 .8rem/1.2 var(--font-display);padding:.25rem .6rem;border-radius:999px;background:#F1ECF6;color:var(--ink)}
+.pill.sky{background:var(--sky)}.pill.ink{background:var(--ink);color:#fff}.pill.warn{background:#FFF1D6;color:#6B4300}
+@media(min-width:800px){.cl{grid-template-columns:4rem minmax(0,1.3fr) minmax(0,1fr) auto;align-items:center}.cl-n{grid-row:auto}.cl-f{margin:0;justify-content:flex-end;max-width:20rem}}
+.pick{display:flex;flex-wrap:wrap;gap:.5rem}
+.pick button{min-height:44px;padding:.35rem 1rem;border-radius:999px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font:600 .95rem var(--font-display)}
+.pick button[aria-pressed=true]{background:var(--ink);color:#fff}
+.field .lab{display:block;font-weight:700;margin-bottom:.4rem}
+.field .pick+input{margin-top:.6rem}
+.field .sel{min-height:52px}
+.step{display:flex;gap:.5rem;align-items:center}
+.step button{flex:none;width:52px;height:52px;border-radius:12px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font:800 1.4rem/1 var(--font-display)}
+.step input{text-align:center;max-width:8rem;font:800 1.3rem var(--font-display)!important}
+.step .all{width:auto;padding:0 1rem;font-size:1rem;background:var(--sky)}
+.c-wrap{max-width:46rem}
+.c-wrap h1{font:800 clamp(1.7rem,5vw,2.5rem)/1.15 var(--font-display);margin-top:1.1rem;overflow-wrap:anywhere}
+.c-sub{margin-top:.3rem;color:var(--on-ink-soft);font-size:1.05rem}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:1.3rem 0;padding:1.2rem;border-radius:16px}
+.facts dt{font-size:.85rem;color:var(--muted)}.facts dd{font-weight:700;overflow-wrap:anywhere}
+@media(min-width:620px){.facts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hist{margin-top:1.3rem;padding-top:1rem;border-top:1px solid var(--line-light)}
+.hist h3{font:800 1.05rem/1.2 var(--font-display)}
+.hist li{display:flex;flex-wrap:wrap;gap:.1rem 1rem;justify-content:space-between;align-items:center;padding:.5rem 0;border-bottom:1px solid var(--line-light)}
+.hist .btn-text{padding:.3rem 0;font-size:.95rem}
+.got{margin-top:1.1rem}.got h2{font:700 1.05rem/1.3 var(--font-display)}.got li{color:var(--on-ink-soft)}
+.db-tabs{display:flex;gap:.4rem;overflow-x:auto;margin-top:1.2rem;padding-bottom:.2rem}
+.db-tabs button{flex:none;min-height:44px;padding:.4rem 1.1rem;border-radius:12px;border:1.5px solid rgba(255,255,255,.4);background:rgba(50,16,79,.6);color:#fff;font:700 .95rem var(--font-display)}
+.db-tabs button[aria-selected=true]{background:#fff;color:var(--ink);border-color:#fff}
+.db{margin:.8rem 0 1.2rem;border-radius:16px;overflow:hidden}
+.db-bar{display:grid;gap:.6rem;padding:.9rem;border-bottom:1px solid var(--line-light)}
+@media(min-width:720px){.db-bar{grid-template-columns:minmax(0,1fr) 12rem auto;align-items:center}}
+.db-scroll{overflow:auto;max-height:70vh}
+.db table{width:100%;border-collapse:collapse;font-size:.93rem}
+.db th{position:sticky;top:0;background:var(--ink);text-align:start;white-space:nowrap;padding:0}
+.db th button{width:100%;padding:.7rem .8rem;border:0;background:none;color:#fff;font:700 .88rem var(--font-display);text-align:inherit}
+.db th button:focus-visible{outline-color:var(--sky);outline-offset:-4px}
+.db td{padding:.65rem .8rem;border-top:1px solid var(--line-light);vertical-align:top;min-width:6rem;max-width:17rem;overflow-wrap:break-word}
+.db .num{text-align:end;font-variant-numeric:tabular-nums;white-space:nowrap}
+.db .nw{white-space:nowrap}
+.db tbody tr:nth-child(even){background:#FAF8FC}
+.db td a{font-weight:700}
+.db-foot,.db-empty{padding:.8rem .9rem;color:var(--muted);font-size:.93rem}
+.safe-box{margin-bottom:3rem;padding:1.1rem 1.2rem;border-radius:16px;display:grid;gap:.5rem}
+.safe-box h2{font:800 1.15rem/1.3 var(--font-display)}.safe-box p{color:var(--muted)}
+.safe-box .row-b{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.3rem}
+.people{padding:1rem}.people li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;border-bottom:1px solid var(--line-light);overflow-wrap:anywhere}
+.people .add-p{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}.people .add-p .search{flex:1 1 14rem;width:auto}
+.gate{max-width:28rem;margin:clamp(2rem,10vh,6rem) auto;padding:1.8rem 1.5rem;border-radius:22px;text-align:center}
+.gate h1{font:800 1.6rem/1.25 var(--font-display)}.gate p{margin-top:.6rem;color:var(--muted);overflow-wrap:anywhere}.gate .btn{margin-top:1.3rem;width:100%}
+.foot .btn-text{font-size:.9rem;padding:.2rem 0}
+.ad.form{max-width:46rem}.ad-2{display:grid;gap:0 1.2rem}@media(min-width:620px){.ad-2{grid-template-columns:1fr 1fr}.ad-2 .field{margin-top:0}}
+.ad-h{margin:1.7rem 0 .8rem;font:800 1.3rem/1.25 var(--font-display)}
+.ad-tabs{display:flex;gap:.4rem;overflow-x:auto;padding:.2rem .2rem .6rem;margin:0 -.2rem}
+.ad-tabs button{flex:none;min-height:46px;padding:.4rem 1rem;border-radius:12px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);font:700 1rem var(--font-display)}
+.ad-tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.ad-tabs b{display:inline-block;margin-inline-start:.25rem;padding:0 .5rem;border-radius:99px;background:var(--sky);color:var(--ink);font-size:.85rem}
+.ty{border-top:1px solid var(--line-light)}.ty:last-child{border-bottom:1px solid var(--line-light)}
+.ty-b{display:flex;width:100%;min-height:54px;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem .3rem;border:0;background:none;text-align:start}
+.ty-b:hover{background:#F7F3FA}.ty-n{font:700 1.08rem/1.3 var(--font-display)}
+.ty-p{flex:none;width:34px;height:34px;border-radius:50%;background:#F1ECF6;font:800 1.3rem/34px var(--font-display);text-align:center}
+.ty.on{margin:.5rem 0;padding:.9rem;border:2px solid var(--ink);border-radius:16px;background:#FBF9FD}.ty.on+.ty.on{margin-top:.8rem}
+.ty-h{display:flex;flex-wrap:wrap;align-items:center;gap:.2rem .8rem}.ty-c{padding:.15rem .6rem;border-radius:99px;background:var(--sky);font:700 .85rem/1.5 var(--font-display)}
+.ty-h .btn-text{margin-inline-start:auto;padding:.3rem 0;font-size:.95rem}
+.ln{margin-top:.8rem;display:grid;gap:.75rem}.ln+.ln{padding-top:1rem;border-top:1px dashed var(--field)}
+.ln-r{display:grid;gap:.35rem}.ln-n{font-size:.9rem;color:var(--muted);font-weight:600}
+@media(min-width:620px){.ln-r{grid-template-columns:5.5rem 1fr;align-items:center}}
+.ln .pick{gap:.4rem}.ln .pick button{min-height:42px;padding:.3rem .85rem}.ln .step button{width:46px;height:46px}
+.form .ln .step input{min-height:46px;padding:.3rem;width:5.5rem;border:1.5px solid var(--field);border-radius:12px;background:#fff;color:var(--ink)}
+.ln-z{width:8rem;min-height:42px;padding:.3rem .8rem;border:1.5px solid var(--field);border-radius:999px;background:#fff;color:var(--ink)}.ln-z:focus,.ln .step input:focus{border-color:var(--ink);box-shadow:0 0 0 3px var(--sky);outline:none}
+.ln .err{margin:0}.ln-x{justify-self:start;padding:.2rem 0;font-size:.95rem}.ty-m{margin-top:.8rem;padding:.3rem 0;font-size:.98rem;text-align:start}
+.ad-bar{position:sticky;bottom:calc(.7rem + env(safe-area-inset-bottom,0px));z-index:15;display:flex;justify-content:space-between;align-items:center;gap:1rem;max-width:46rem;margin-top:1rem;padding:.7rem .8rem .7rem 1.2rem;border-radius:18px;box-shadow:0 8px 28px rgba(10,0,25,.45)}
+.ad-bar .btn{min-width:8rem}
+.ml-l{display:grid;gap:.9rem;margin-top:1.3rem}@media(min-width:720px){.ml-l{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ml{display:flex;flex-direction:column;gap:.25rem;padding:1.2rem;border-radius:18px;text-decoration:none}.ml:hover{box-shadow:0 0 0 3px var(--sky)}
+.ml-t{font:800 1.25rem/1.3 var(--font-display);overflow-wrap:anywhere}.ml-m{color:var(--muted)}
+.ml-n{margin-top:.6rem;color:var(--muted)}.ml-n b{font:900 1.9rem/1.1 var(--font-display);color:var(--ink)}
+.ml .progress-track{margin:.35rem 0 .5rem}.ml-f{display:flex;flex-wrap:wrap;gap:.4rem 1rem;justify-content:space-between;align-items:center;font-weight:600}
+.ml-h{margin-top:2rem;font:800 1.3rem/1.3 var(--font-display)}.ml-admin{margin:1.5rem 0 3rem}
+.ml-sum{margin-top:.9rem;font-size:1.1rem;color:var(--muted)}.ml-sum b{font:800 1.35rem/1.2 var(--font-display);color:var(--ink)}
+.give .pick button{width:auto;margin-top:0}
+.give .step input{min-height:52px;padding:.3rem;width:7rem;border:1.5px solid var(--field);border-radius:12px;background:#fff;color:var(--ink);text-align:center}.tools .btn{white-space:nowrap}
+/* header */
+.top{border-bottom:0}.top-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.75rem 1rem;padding-block:.7rem}
+.mark{line-height:1.25;letter-spacing:0}.top-end{display:flex;align-items:center;gap:.7rem}
+.nav{order:3;width:100%;margin:0;gap:.45rem;align-items:center;align-self:auto;justify-content:space-between;overflow:visible}
+.nav a{display:flex;align-items:center;justify-content:center;gap:.5rem;flex:0 0 auto;width:clamp(40px,13vw,50px);height:50px;padding:0;border:0;border-radius:99px;background:rgba(255,255,255,.13);color:#fff;font:600 .82rem/1.2 var(--font-display);white-space:nowrap;transition:flex-grow .3s ease,background-color .2s}
+.nav svg{flex:none;width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nav a:hover{background:rgba(255,255,255,.24)}.nav a[aria-current=page]{flex:1 1 auto;background:var(--sky);color:var(--ink);font-size:1.05rem;font-weight:800}
+.nav a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.nav a:not([aria-current=page]) span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.sw{position:relative;display:inline-flex;flex:none;width:88px;height:44px;padding:0;border:0;border-radius:99px;background:#1E0735;box-shadow:inset 0 2px 5px rgba(0,0,0,.5),0 0 0 1.5px rgba(255,255,255,.3)}
+.sw b{position:relative;width:44px;text-align:center;font:800 .92rem/42px var(--font-display);color:#CDBFDB;transition:color .2s}
+.sw i{position:absolute;top:4px;left:4px;width:40px;height:36px;border-radius:99px;background:#fff;box-shadow:0 0 14px rgba(140,207,255,.8);transform:translateX(40px);transition:transform .22s ease}
+.sw[aria-checked=true] i{transform:none}.sw[aria-checked=true] b:nth-of-type(1),.sw[aria-checked=false] b:nth-of-type(2){color:var(--ink)}
+.sw:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+#newBtn{display:inline-flex;align-items:center;gap:.4rem;min-height:44px;background:#fff;color:var(--ink);border-radius:14px}#newBtn::before{content:"+" / "";font:900 1.3rem/1 var(--font-display);margin-top:-.15rem}#newBtn:hover{background:var(--sky)}
+@media(max-width:599px){#newBtn{width:44px;height:44px;padding:0;justify-content:center;border-radius:50%;font-size:0;gap:0}#newBtn::before{font-size:1.65rem}}
+@media(min-width:600px){.nav{justify-content:center;gap:.7rem}.nav a[aria-current=page]{flex:0 0 auto;width:auto;height:54px;padding:0 1.4rem;font-size:1.1rem}.nav svg{width:24px;height:24px}
+.nav a:not([aria-current=page]){flex-direction:column;width:auto;min-width:78px;height:auto;gap:.2rem;background:none;color:var(--on-ink-soft)}.nav a:not([aria-current=page]) span{position:static;width:auto;height:auto;overflow:visible;clip-path:none}
+.nav a:not([aria-current=page]) svg{box-sizing:border-box;width:42px;height:42px;padding:10px;border-radius:50%;background:rgba(255,255,255,.14);color:#fff;transition:background-color .2s}.nav a:not([aria-current=page]):hover svg{background:rgba(255,255,255,.28)}.nav a:not([aria-current=page]):hover{color:#fff}}
+@media(min-width:1000px){.top-in{flex-wrap:nowrap}.nav{order:0;width:auto}}
+@media(prefers-reduced-motion:reduce){.nav a,.sw i,.sw b{transition:none}}
+/* Arabic */
+[lang=ar] *{letter-spacing:0!important}
+[dir=rtl] .skip{left:auto;right:-999px}[dir=rtl] .skip:focus{right:.5rem}
+[dir=rtl] .wv-wrap{direction:ltr}
+[dir=rtl] .figs>div+div{padding-left:0;border-left:0;padding-right:1rem;border-right:1px solid var(--line-dark)}
+[dir=rtl] .amt-input span{right:auto;left:1rem}[dir=rtl] .done-item .a,[dir=rtl] .done-item .d{text-align:left}
+[dir=rtl] .card-need{padding-right:0}[dir=rtl] h1[dir=auto],[dir=rtl] .ml-t,[dir=rtl] .card-title,[dir=rtl] .card-desc,[dir=rtl] .story{text-align:right}
+[dir=rtl] .gauge{direction:ltr}
+[dir=rtl] .owner-p{text-align:right}[data-add],[data-n]{direction:ltr;unicode-bidi:isolate}[dir=rtl] [data-n]{direction:rtl}
+.foot .btn-text{color:var(--on-ink-soft)}.give .field{margin-top:1.1rem}
+.sub{display:inline-flex;gap:.25rem;margin-top:1.1rem;padding:.3rem;border-radius:99px;background:rgba(20,2,38,.55);border:1px solid rgba(255,255,255,.22);max-width:100%}
+.sub a,.sub button{min-height:42px;padding:.35rem 1.3rem;border:0;border-radius:99px;background:none;color:#fff;font:700 1rem/1.3 var(--font-display);text-decoration:none;display:inline-flex;align-items:center;white-space:nowrap}
+.sub a:hover,.sub button:hover{background:rgba(255,255,255,.14)}.sub [aria-current=page],.sub [aria-selected=true]{background:#fff;color:var(--ink)}
+.sub a:focus-visible,.sub button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.sl{position:relative}.sl-in{scrollbar-width:none;cursor:default;user-select:none;-webkit-user-select:none}.sl-in::-webkit-scrollbar{display:none}
+.sl-b{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:var(--sky);color:var(--ink);box-shadow:0 3px 12px rgba(12,2,24,.45);display:grid;place-items:center}
+.sl-b.l{left:-4px}.sl-b.r{right:-4px}.sl-b svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}.sl-b:hover{background:#fff}.sl-b:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.db-tabs.sl-in{margin-top:0}.sl:has(.db-tabs){margin-top:1.2rem}
+html{scrollbar-color:var(--sky) #260A3F}.db-scroll{scrollbar-width:thin;scrollbar-color:var(--ink) #E9E1F0}
+.db-bar{border-bottom:0}@media(min-width:720px){.db-bar{grid-template-columns:minmax(0,1fr) auto}}
+.sec{display:inline-block;padding:.2rem .8rem .3rem;border-radius:99px;font:700 .88rem/1.4 var(--font-display)}
+.sec.open,.dot.open{background:#492269;color:#fff}.sec.done,.dot.done{background:#BFE8CF;color:#0F4A2A}.sec.clothes,.dot.clothes{background:#8CCFFF;color:#32104F}.sec.meals,.dot.meals{background:#FFD89A;color:#4F3200}
+.db-chips{display:flex;flex-wrap:wrap;gap:.45rem;padding:0 .95rem .95rem}.db-chips[hidden],.db-sel[hidden]{display:none}
+.db-chips button{display:inline-flex;align-items:center;gap:.45rem;min-height:42px;padding:.3rem 1rem;border:1.5px solid var(--field);border-radius:99px;background:#fff;color:var(--ink);font:700 .95rem/1.3 var(--font-display)}
+.db-chips button:hover{border-color:var(--ink)}.db-chips button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}.db-chips b{font-weight:600;opacity:.75}
+.dot{width:12px;height:12px;border-radius:50%;flex:none}.db-chips button[aria-pressed=true] .dot{box-shadow:0 0 0 2px #fff}
+.db-sel{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin:0 .95rem .95rem;padding:.6rem .9rem;border-radius:14px;background:#E3F3FF}.db-sel .btn-text{margin-inline-start:auto}.db-del{color:#A3221A;border-color:#A3221A}
+.db td.ck,.db th.ck{width:48px;padding:0}.ck label{display:grid;place-items:center;min-width:48px;min-height:46px;cursor:pointer}.ck input{width:20px;height:20px;accent-color:#492269;cursor:pointer}.db th.ck input{accent-color:var(--sky)}
+.db tbody tr.on td{background:#E3F3FF}.db td small{display:block;margin-top:.1rem;color:var(--muted);font-size:.86rem}
+.db td.ck,.db th.ck{min-width:48px;position:sticky;inset-inline-start:0;z-index:1}.db th.ck{z-index:2}.db td.ck{background:#fff}.db tbody tr:nth-child(even) td.ck{background:#FAF8FC}.db tbody tr.on td.ck{background:#E3F3FF}
 </style>
 </head>
 <body>
@@ -479,10 +639,13 @@ body{background:transparent}
   <div class="wrap top-in">
     <a class="mark" href="#/" aria-label="الأصدقاء. Home">الأصدقاء</a>
     <nav class="nav" aria-label="Main">
-      <a href="#/" data-nav="home">Requests</a>
-      <a href="#/completed" data-nav="completed">Completed</a>
+      <a href="#/" data-nav="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.2 4.2 0 0 1 12 7.3a4.2 4.2 0 0 1 7.5 2.5C19.500 15.400 12 20 12 20z"/></svg><span>Requests</span></a>
+      <a href="#/clothes" data-nav="clothes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.500 4L3.500 7l2 4 2-1v10h9V10l2 1 2-4-5-3a3.500 3.500 0 0 1-7 0z"/></svg><span>Clothes</span></a>
+      <a href="#/meals" data-nav="meals"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 12h17a8.500 8.500 0 0 1-17 0zM9 8.500c-1-1.500 1-2.500 0-4.500M14 8.500c-1-1.500 1-2.500 0-4.500"/></svg><span>Meals</span></a>
+      <a href="#/database" data-nav="database"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7.500" ry="2.800"/><path d="M4.500 6v12c0 1.500 3.400 2.800 7.500 2.800s7.500-1.300 7.500-2.800V6M4.500 12c0 1.500 3.400 2.800 7.500 2.800s7.500-1.300 7.500-2.800"/></svg><span>Database</span></a>
     </nav>
-    <a class="btn btn-sky btn-sm" id="newBtn" href="#/new">New request</a>
+    <div class="top-end"><button class="sw" id="langBtn" type="button" role="switch" aria-checked="false" aria-label="العربية / English" translate="no" dir="ltr"><i></i><b>AR</b><b>EN</b></button>
+    <a class="btn btn-sm" id="newBtn" href="#/new">New request</a></div>
   </div>
 </header>
 
@@ -492,6 +655,9 @@ body{background:transparent}
 <footer class="foot">
   <div class="wrap">
     <span class="fm" lang="ar">الأصدقاء</span>
+    <span class="mode-note" id="modeNote" role="status"></span>
+    <a class="btn-text" id="admBtn" href="#/database" hidden>Admin</a>
+    <button class="btn-text" id="outBtn" type="button" hidden>Sign out</button>
   </div>
 </footer>
 <div id="toast" role="status" aria-live="polite"></div>
@@ -499,6 +665,25 @@ body{background:transparent}
 <script>
 (() => {
 'use strict';
+
+/* ---- Google Sheet storage ----------------------------------------------------------
+   Paste your Web app URL between the quotes to turn it on, for example
+   const SHEET_URL = 'https://script.google.com/macros/s/AKfy.../exec';
+   Leave it empty to keep using this device's storage. The app checks for changes every 10 seconds. */
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbw3NHWcfRUxZy8EX8xSEnH_Os8J9ISqyraT6b0ga61x6qELrjVnvCWWEaBXZ5ac2i5U/exec';
+const SHEET_REFRESH_MS = 10000;
+
+/* =====================================================
+   Firebase: the live database. Fill in both values to switch it on.
+   Until then the app keeps using the Google Sheet above.
+   ===================================================== */
+const FIREBASE_CONFIG = null;      // for example { apiKey: '...', authDomain: '...', projectId: '...', appId: '...' }
+const OWNER_EMAIL = 'abdelrahman.eltelt2000@gmail.com';            // the Google account that decides who can sign in
+const FIREBASE_VERSION = '13.5.1';
+
+/* Lock for the Database page. Only a scrambled form of the password is kept here, never the password itself.
+   Empty means the page is open. */
+const DB_LOCK = '';
 
 /* =====================================================
    Helpers
@@ -547,6 +732,658 @@ function showPhoto(src, alt) {
   d.addEventListener('close', () => d.remove());
   if (d.showModal) d.showModal();
 }
+
+/* ---------- Arabic / English ----------
+   The app is written in English. In Arabic every sentence is replaced as it appears on the page, and put back when you switch.
+   Words people typed themselves are never changed. To change a translation, edit the text on its right. */
+const AR = {
+  "Skip to content": "روح للمحتوى",
+  "Main": "القائمة الرئيسية",
+  "الأصدقاء. Home": "الأصدقاء. الرئيسية",
+  "Requests": "الطلبات",
+  "Completed": "المكتملة",
+  "Clothes": "الملابس",
+  "Meals": "الإطعام",
+  "Database": "البيانات",
+  "New request": "طلب جديد",
+  "Add clothes": "إضافة ملابس",
+  "Add meals": "إضافة مائدة",
+  "Sign out": "تسجيل الخروج",
+  "Close": "إغلاق",
+  "Cancel": "إلغاء",
+  "Done": "تم",
+  "Copy this summary": "انسخ الملخص",
+  "Select the text and copy it.": "حدد النص وانسخه.",
+  "Enter": "دخول",
+  "Hi": "أهلًا",
+  "Medical tests and a follow-up visit": "تحاليل طبية وزيارة متابعة",
+  "Sign-in was cancelled.": "تم إلغاء تسجيل الدخول.",
+  "Your browser blocked the sign-in window. Allow pop-ups and try again.": "المتصفح منع نافذة تسجيل الدخول. اسمح بالنوافذ المنبثقة وجرّب تاني.",
+  "This website address is not allowed in Firebase yet.": "عنوان الموقع ده لسه مش مسموح بيه في Firebase.",
+  "Couldn't sign in. Check your connection and try again.": "تسجيل الدخول ما تمّش. اتأكد من الإنترنت وجرّب تاني.",
+  "Sign out now?": "تسجّل خروج دلوقتي؟",
+  "Some changes on this device have not been uploaded yet. Signing out will lose them. Connect to the internet first to keep them.": "فيه تغييرات على الجهاز ده لسه ما اترفعتش، ولو سجّلت خروج هتضيع. اتصل بالإنترنت الأول عشان تحافظ عليها.",
+  "Sign out anyway": "سجّل خروج برضه",
+  "the Google script needs its new version": "سكريبت جوجل محتاج النسخة الجديدة",
+  "The Google script needs its new version first.": "سكريبت جوجل محتاج النسخة الجديدة الأول.",
+  "Your transfer receipt": "إيصال التحويل بتاعك",
+  "Save this photo, then send it to the case owner.": "احفظ الصورة، وبعدين ابعتها لصاحب الحالة.",
+  "Your account is not allowed to change this. Ask the group owner.": "حسابك مش مسموح له يغيّر ده. كلّم مسؤول المجموعة.",
+  "You can read requests here but not change them.": "تقدر تشوف الطلبات هنا بس مش تغيّرها.",
+  "Storage is full. Delete old requests to make room.": "المساحة خلصت. امسح طلبات قديمة عشان توفّر مكان.",
+  "unknown error": "خطأ غير معروف",
+  "not found": "غير موجود",
+  "Couldn't save that. Check your connection and try again.": "ما اتحفظش. اتأكد من الإنترنت وجرّب تاني.",
+  "No connection. Your changes are saved on this device and will upload by themselves.": "مفيش إنترنت. تغييراتك محفوظة على الجهاز وهتترفع لوحدها.",
+  "Your old requests are still in the Google Sheet.": "طلباتك القديمة لسه في الشيت.",
+  "Copy them here": "انقلها هنا",
+  "Offline mode. Requests you add are saved on this device only.": "من غير إنترنت. الطلبات اللي تضيفها بتتحفظ على الجهاز ده بس.",
+  "Could not reach the Google Sheet, so this shows data saved on this device. Reload to try again.": "ما قدرناش نوصل للشيت، فاللي ظاهر هو المحفوظ على الجهاز. حدّث الصفحة وجرّب تاني.",
+  "View only. You can read requests but not add them or record contributions.": "للمشاهدة بس. تقدر تشوف الطلبات، بس مش تضيف أو تسجّل مساهمات.",
+  "These are sample requests so you can try the app.": "دي طلبات تجريبية عشان تجرّب التطبيق.",
+  "Remove samples": "امسح التجريبي",
+  "Remove the sample requests?": "تمسح الطلبات التجريبية؟",
+  "The sample requests and their contributions will be deleted. Your own requests stay.": "الطلبات التجريبية ومساهماتها هتتمسح. طلباتك الحقيقية هتفضل.",
+  "Remove": "إزالة",
+  "Sample requests removed.": "اتمسحت الطلبات التجريبية.",
+  "For": "لـ",
+  "Goal reached. Thank you all.": "الهدف اكتمل. شكرًا ليكم كلكم.",
+  "Loading requests…": "بنحمّل الطلبات…",
+  "Back to home": "رجوع للرئيسية",
+  "Open requests": "الطلبات المفتوحة",
+  "Search by name or title": "ابحث بالاسم أو العنوان",
+  "Search requests": "ابحث في الطلبات",
+  "Sort requests": "ترتيب الطلبات",
+  "Newest": "الأحدث",
+  "Closest to done": "الأقرب للاكتمال",
+  "Needs most": "الأكثر احتياجًا",
+  "Almost there": "قرّبت تكتمل",
+  "Most needed": "الأكثر احتياجًا",
+  "Needs help": "محتاجة مساعدة",
+  "Just added": "جديدة",
+  "Needs a start": "محتاجة بداية",
+  "New": "جديد",
+  "Request summary": "ملخص الطلبات",
+  "Raised so far": "اللي اتجمع",
+  "Still needed": "لسه محتاجين",
+  "still needed": "باقي",
+  "goal": "الهدف",
+  "funded": "مكتمل",
+  "percent funded": "في المية مكتمل",
+  "Case owner": "صاحب الحالة",
+  "No open requests right now.": "مفيش طلبات مفتوحة دلوقتي.",
+  "When a friend needs help, post it here and everyone can see how it is going.": "لما حد من الأصدقاء يحتاج مساعدة، اكتبها هنا والكل يتابعها.",
+  "Someone needs help?": "حد محتاج مساعدة؟",
+  "Add a request so the group can see it.": "ضيف طلب عشان المجموعة تشوفه.",
+  "Every request that reaches its goal moves here.": "كل طلب يوصل لهدفه بيتنقل هنا.",
+  "Nothing is complete yet. When a request reaches 100% it will be listed here with the date it was finished.": "لسه مفيش طلبات مكتملة. لما طلب يوصل 100% هيظهر هنا بتاريخ اكتماله.",
+  "Funding progress": "نسبة الاكتمال",
+  "Request funding progress": "نسبة اكتمال الطلب",
+  "Copy summary": "نسخ الملخص",
+  "Share on WhatsApp": "مشاركة على واتساب",
+  "Edit request": "تعديل الطلب",
+  "Delete request": "مسح الطلب",
+  "Summary copied. Paste it into your group chat.": "الملخص اتنسخ. الصقه في جروبكم.",
+  "Delete this request?": "تمسح الطلب ده؟",
+  "Keep it": "سيبه",
+  "Moved to Trash.": "اتنقل للمهملات.",
+  "Your last contribution": "آخر مساهمة ليك",
+  ". Only you can see this.": ". إنت بس اللي شايف ده.",
+  "Share photo": "شارك الصورة",
+  "Message case owner": "راسل صاحب الحالة",
+  "Undo this contribution": "إلغاء المساهمة دي",
+  "Open your transfer photo": "افتح صورة التحويل",
+  "View only": "للمشاهدة بس",
+  "You can follow this request but not record contributions.": "تقدر تتابع الطلب، بس مش تسجّل مساهمات.",
+  "This request is complete.": "الطلب ده اكتمل.",
+  "Record a contribution": "سجّل مساهمة",
+  "Give what you can, then record it here. Only the amount and the time are saved. Never your name.": "ساهم باللي تقدر عليه، وبعدين سجّله هنا. المبلغ والوقت بس بيتحفظوا، واسمك عمره ما بيتحفظ.",
+  "Amount": "المبلغ",
+  "EGP": "جنيه",
+  "Add to the amount": "زوّد المبلغ",
+  "Clear": "امسح",
+  "Photo of your transfer": "صورة التحويل",
+  "(optional)": "(اختياري)",
+  "(optional, up to 3)": "(اختياري، لحد 3 صور)",
+  "Your access is view only, so new requests can't be added.": "دخولك للمشاهدة بس، فمش هتقدر تضيف طلبات.",
+  "Back to request": "رجوع للطلب",
+  "Everyone in the group can see this. Keep it respectful and leave out private details.": "كل المجموعة هتشوف ده. اكتب باحترام ومن غير تفاصيل خاصة.",
+  "Request details": "تفاصيل الطلب",
+  "The person friends should contact about this request.": "الشخص اللي الأصدقاء يكلّموه بخصوص الطلب.",
+  "Phone or WhatsApp number": "رقم التليفون أو الواتساب",
+  "Shown to the group so they can message or call the case owner.": "بيظهر للمجموعة عشان يكلّموا صاحب الحالة.",
+  "What is the help for?": "المساعدة لإيه؟",
+  "Medical tests, school fees, rent": "تحاليل، مصاريف مدرسة، إيجار",
+  "Name of the person receiving help": "اسم الشخص المحتاج للمساعدة",
+  "A first name or initials is enough.": "الاسم الأول أو الحروف الأولى كفاية.",
+  "Short description": "وصف قصير",
+  "What the money covers and why it is needed.": "الفلوس هتغطي إيه وليه محتاجينها.",
+  "Photos": "الصور",
+  "Admin password": "باسورد الأدمن",
+  "Only the admin can add or change meals.": "الأدمن بس يقدر يضيف أو يغيّر الموائد.",
+  "Password": "الباسورد",
+  "Continue": "متابعة",
+  "Wrong password.": "الباسورد غلط.",
+  "Too many wrong passwords. Try again in 10 minutes.": "محاولات غلط كتير. جرّب تاني بعد 10 دقايق.",
+  "Set ADMIN_PASSWORD in the Google script first.": "اكتب ADMIN_PASSWORD في سكريبت جوجل الأول.",
+  "Couldn't check it. Look at your connection and try again.": "ما قدرناش نتأكد منه. شوف الإنترنت وجرّب تاني.",
+  "The password can only be checked on the website itself.": "الباسورد بيشتغل على الموقع نفسه بس.",
+  "You can now add and change meals.": "دلوقتي تقدر تضيف وتغيّر الموائد.",
+  "Choose a table and give as many meals as you like.": "اختار مائدة واتبرع بعدد الوجبات اللي يناسبك.",
+  "Loading meals…": "بنحمّل الموائد…",
+  "All meals are funded": "كل الوجبات اكتملت",
+  "All meals are funded. Thank you all.": "كل الوجبات اكتملت. شكرًا ليكم كلكم.",
+  "Every table is funded.": "كل الموائد اكتملت.",
+  "No tables yet.": "لسه مفيش موائد.",
+  "New tables appear here when the admin adds them.": "الموائد الجديدة هتظهر هنا لما الأدمن يضيفها.",
+  "Funded": "مكتملة",
+  "Admin: add or change tables": "الأدمن: إضافة أو تعديل الموائد",
+  "Back to meals": "رجوع للإطعام",
+  "Only the admin can add or change tables.": "الأدمن بس يقدر يضيف أو يغيّر الموائد.",
+  "Back to table": "رجوع للمائدة",
+  "Edit table": "تعديل المائدة",
+  "Add a meal table": "إضافة مائدة",
+  "Name": "الاسم",
+  "Friday meals": "مائدة الجمعة",
+  "Number of meals": "عدد الوجبات",
+  "Price of one meal": "سعر الوجبة",
+  "Date": "التاريخ",
+  "Place": "المكان",
+  "Contact person": "الشخص المسؤول",
+  "Their phone": "رقم تليفونه",
+  "Save changes": "حفظ التعديلات",
+  "Add table": "إضافة المائدة",
+  "Write a name for the table.": "اكتب اسم للمائدة.",
+  "Enter how many meals.": "اكتب عدد الوجبات.",
+  "Enter the price of one meal.": "اكتب سعر الوجبة.",
+  "Pick the date.": "اختار التاريخ.",
+  "Enter a valid number, for example 01012345678.": "اكتب رقم صحيح، مثلًا 01012345678.",
+  "Changes saved.": "التعديلات اتحفظت.",
+  "Table added.": "المائدة اتضافت.",
+  "This table isn't here.": "المائدة دي مش موجودة.",
+  "It may have been removed.": "ممكن تكون اتمسحت.",
+  "Meals funded": "الوجبات المكتملة",
+  "All funded": "اكتملت كلها",
+  "Every meal is funded.": "كل الوجبات اكتملت.",
+  "Thank you all.": "شكرًا ليكم كلكم.",
+  "How many meals will you give?": "هتتبرع بكام وجبة؟",
+  "One meal is": "الوجبة بـ",
+  ". Your name is never saved.": ". اسمك عمره ما بيتحفظ.",
+  "One less": "أقل واحد",
+  "One more": "أكتر واحد",
+  "Record contribution": "سجّل المساهمة",
+  "The app only records it. Send the money the way your group usually does.": "التطبيق بيسجّل بس. ابعت الفلوس بالطريقة المعتادة بينكم.",
+  "Contact": "للتواصل",
+  "Message on WhatsApp": "راسل على واتساب",
+  "Call": "اتصال",
+  "Edit": "تعديل",
+  "Delete": "مسح",
+  "Contribution removed.": "المساهمة اتلغت.",
+  "Delete this table?": "تمسح المائدة دي؟",
+  "It moves to Trash with its contributions. You can restore it from Database.": "هتتنقل للمهملات بمساهماتها، وتقدر ترجّعها من البيانات.",
+  "Men": "رجالي",
+  "Women": "حريمي",
+  "Boys": "ولادي",
+  "Girls": "بناتي",
+  "Babies": "رضّع",
+  "Anyone": "للجميع",
+  "T-shirts and shirts": "تيشيرتات وقمصان",
+  "Trousers": "بناطيل",
+  "Dresses and abayas": "فساتين وعبايات",
+  "Skirts": "جيبات",
+  "Galabeyas": "جلاليب",
+  "Headscarves": "طرح",
+  "Bodysuits": "سالوبيتات",
+  "Sweaters": "بلوفرات",
+  "Jackets": "جواكت",
+  "Pajamas": "بيجامات",
+  "Underwear (new only)": "ملابس داخلية (جديد بس)",
+  "Underwear": "ملابس داخلية",
+  "Shoes": "جزم",
+  "Blankets": "بطاطين",
+  "Something else": "حاجة تانية",
+  "Other": "أخرى",
+  "Used, excellent": "مستعمل ممتاز",
+  "Used, good": "مستعمل جيد",
+  "Needs repair": "محتاج تصليح",
+  "Summer": "صيفي",
+  "Winter": "شتوي",
+  "All year": "طول السنة",
+  "With them now": "معاه دلوقتي",
+  "Still coming": "لسه جاية",
+  "Reserved": "محجوز",
+  "Yes": "أيوه",
+  "No": "لأ",
+  "Ready to give": "جاهز للتوزيع",
+  "On the way": "في الطريق",
+  "Handed out": "اتوزّع",
+  "Single": "مفرد",
+  "Double": "مزدوج",
+  "Mixed": "متنوع",
+  "What we have, who is holding it, and what is still coming.": "اللي عندنا، ومع مين، وإيه اللي لسه جاي.",
+  "Show by status": "اعرض حسب الحالة",
+  "Search type, size or holder": "ابحث بالنوع أو المقاس أو الشخص",
+  "Search clothes": "ابحث في الملابس",
+  "Who the clothes are for": "الملابس لمين",
+  "Clear filters": "امسح الفلاتر",
+  "Loading clothes…": "بنحمّل الملابس…",
+  "No clothes recorded yet.": "لسه مفيش ملابس متسجلة.",
+  "Add a set of similar pieces at once, for example 5 T-shirts for boys, size 6-8 years.": "ضيف مجموعة قطع شبه بعض مرة واحدة، مثلًا 5 تيشيرتات ولادي مقاس 6-8 سنين.",
+  "Everyone": "الكل",
+  "All": "الكل",
+  "Type": "النوع",
+  "Size": "المقاس",
+  "Condition": "الحالة",
+  "Season": "الموسم",
+  "Held by": "مع مين",
+  "Coming through": "جاية عن طريق",
+  "With": "مع",
+  "Expected": "متوقعة",
+  "Not washed yet": "لسه ما اتغسلش",
+  "No clothes match these filters.": "مفيش ملابس مطابقة للفلاتر دي.",
+  "Late": "متأخر",
+  "Back to clothes": "رجوع للملابس",
+  "Tap each thing you have, then set how many, the size and the condition.": "دوس على كل حاجة عندك، وبعدين حدد العدد والمقاس والحالة.",
+  "Who is holding them?": "الملابس مع مين؟",
+  "Phone": "التليفون",
+  "What do you have?": "عندك إيه؟",
+  "For all of them": "لكل الأصناف",
+  "Where are they now?": "هي فين دلوقتي؟",
+  "Washed and ready?": "مغسولة وجاهزة؟",
+  "Expected arrival date": "تاريخ الوصول المتوقع",
+  "Save": "حفظ",
+  "What is it? For example, abayas": "إيه هي؟ مثلًا عبايات",
+  "What is it?": "إيه هي؟",
+  "Write what it is.": "اكتب إيه هي.",
+  "How many": "العدد",
+  "How many?": "العدد كام؟",
+  "Other size": "مقاس تاني",
+  "Choose a size, or Mixed.": "اختار مقاس، أو متنوع.",
+  "Choose the condition.": "اختار الحالة.",
+  "Enter how many.": "اكتب العدد.",
+  "Remove this one": "شيل ده",
+  "Add something else too": "ضيف حاجة تانية كمان",
+  "I also have another size or condition": "عندي كمان مقاس أو حالة تانية",
+  "Nothing added yet": "لسه ما ضفتش حاجة",
+  "Add the name of the person holding them.": "اكتب اسم الشخص اللي معاه الملابس.",
+  "Choose yes or no.": "اختار أيوه أو لأ.",
+  "Saving…": "بنحفظ…",
+  "Back to clothes set": "رجوع للمجموعة",
+  "Edit clothes": "تعديل الملابس",
+  "Changes apply to this set only.": "التعديلات على المجموعة دي بس.",
+  "Their phone or WhatsApp": "تليفونه أو الواتساب",
+  "Who are they for?": "الملابس لمين؟",
+  "Choose who they are for first.": "اختار لمين الأول.",
+  "Write the type": "اكتب النوع",
+  "Common sizes": "المقاسات المعروفة",
+  "Pick one or type it": "اختار أو اكتب",
+  "How many pieces?": "كام قطعة؟",
+  "Write what the clothes are.": "اكتب نوع الملابس.",
+  "Pick a size, or Mixed.": "اختار مقاس، أو متنوع.",
+  "Enter a number from 1 to 5,000.": "اكتب رقم من 1 لـ 5,000.",
+  "Underwear can only be recorded when it is new.": "الملابس الداخلية بتتسجل وهي جديدة بس.",
+  "Choose the season.": "اختار الموسم.",
+  "This set isn't here.": "المجموعة دي مش موجودة.",
+  "It may have been deleted. Deleted sets can be restored from Database, in Trash.": "ممكن تكون اتمسحت. تقدر ترجّعها من البيانات، في المهملات.",
+  "a deleted request": "طلب ممسوح",
+  "These have not arrived yet": "لسه ما وصلتش",
+  "Mark as arrived": "وصلت",
+  "All handed out": "اتوزّعت كلها",
+  "Every piece in this set has been given away.": "كل القطع في المجموعة دي اتوزّعت.",
+  "Hand out": "توزيع",
+  "Link to a request": "اربطها بطلب",
+  "Someone not in the app": "حد مش في التطبيق",
+  "The request will then show that they received these clothes.": "الطلب هيبان فيه إن الملابس دي وصلت له.",
+  "Record hand-out": "سجّل التوزيع",
+  "Left": "الباقي",
+  "Washed and ready": "مغسولة وجاهزة",
+  "No date yet": "لسه مفيش تاريخ",
+  "Added": "تاريخ الإضافة",
+  "Handed out so far": "اللي اتوزّع لحد دلوقتي",
+  "Undo": "إلغاء",
+  "Reserve": "حجز",
+  "Remove reservation": "إلغاء الحجز",
+  "Marked as arrived.": "اتسجلت إنها وصلت.",
+  "Reserved.": "اتحجزت.",
+  "Reservation removed.": "الحجز اتلغى.",
+  "Delete this set?": "تمسح المجموعة دي؟",
+  "It moves to Trash. You can restore it from Database at any time.": "هتتنقل للمهملات، وتقدر ترجّعها من البيانات في أي وقت.",
+  "Undo this hand-out?": "تلغي التوزيع ده؟",
+  "The pieces go back to the set.": "القطع هترجع للمجموعة.",
+  "Undo hand-out": "إلغاء التوزيع",
+  "Hand-out undone.": "التوزيع اتلغى.",
+  "Database is locked": "صفحة البيانات مقفولة",
+  "Enter the password to open it.": "اكتب الباسورد عشان تفتحها.",
+  "Open": "مفتوح",
+  "Request": "الطلب",
+  "Goal (EGP)": "الهدف (جنيه)",
+  "Raised (EGP)": "اتجمع (جنيه)",
+  "Left (EGP)": "الباقي (جنيه)",
+  "Funded %": "نسبة الاكتمال %",
+  "Status": "الوضع",
+  "Description": "الوصف",
+  "Total": "الإجمالي",
+  "Washed": "مغسول",
+  "Hand-outs": "التوزيعات",
+  "Linked to a request": "مربوط بطلب",
+  "Not linked": "مش مربوط",
+  "Deleted set": "مجموعة ممسوحة",
+  "Pieces": "القطع",
+  "Received by": "استلمها",
+  "Deleted request": "طلب ممسوح",
+  "Not in the app": "مش في التطبيق",
+  "Table": "المائدة",
+  "Price (EGP)": "السعر (جنيه)",
+  "Funded meals": "وجبات مكتملة",
+  "Trash": "المهملات",
+  "People": "الأشخاص",
+  "All the records in one place. Tap a column name to sort.": "كل السجلات في مكان واحد. دوس على اسم العمود للترتيب.",
+  "Lock this page": "اقفل الصفحة",
+  "Search this table": "ابحث في الجدول",
+  "Filter": "فلتر",
+  "Show all": "اعرض الكل",
+  "Download for Excel": "تنزيل لـ Excel",
+  "Loading…": "بنحمّل…",
+  "Item": "العنصر",
+  "Details": "التفاصيل",
+  "Deleted": "اتمسح",
+  "Restore": "استرجاع",
+  "Nothing here is erased. Restore brings an item back exactly as it was.": "مفيش حاجة هنا بتتمسح نهائي. الاسترجاع بيرجّعها زي ما كانت.",
+  "Trash is empty. Anything you delete will wait here, and you can bring it back.": "المهملات فاضية. أي حاجة تمسحها هتستنى هنا وتقدر ترجّعها.",
+  "Restored.": "رجعت.",
+  "Only these Google accounts can open the app. Changes work straight away.": "حسابات جوجل دي بس اللي تقدر تفتح التطبيق. أي تغيير بيشتغل على طول.",
+  "Owner": "المسؤول",
+  "Google email to add": "إيميل جوجل اللي هتضيفه",
+  "Add person": "إضافة شخص",
+  "Enter a full email address.": "اكتب الإيميل كامل.",
+  "Remove this person?": "تشيل الشخص ده؟",
+  "Removed.": "اتشال.",
+  "Nothing matches.": "مفيش نتايج.",
+  "No records yet.": "لسه مفيش سجلات.",
+  "Where this is saved": "البيانات محفوظة فين",
+  "Your Google Sheet. Every change you make here is saved there.": "في الشيت بتاعك. أي تغيير هنا بيتحفظ هناك.",
+  "This device only.": "على الجهاز ده بس.",
+  "Backup": "النسخة الاحتياطية",
+  "Back up now": "اعمل نسخة دلوقتي",
+  "Copy old data from the Google Sheet": "انقل البيانات القديمة من الشيت",
+  "Backing up…": "بنعمل نسخة…",
+  "Backup saved.": "النسخة اتحفظت.",
+  "The backup didn't finish.": "النسخة ما كملتش.",
+  "Copying…": "بننقل…",
+  "Nothing new to copy.": "مفيش جديد يتنقل.",
+  "Opening…": "بنفتح…",
+  "Connecting to your data.": "بنوصل لبياناتك.",
+  "Sign in": "تسجيل الدخول",
+  "Use the Google account the group owner added.": "استخدم حساب جوجل اللي مسؤول المجموعة ضافه.",
+  "Sign in with Google": "الدخول بحساب جوجل",
+  "This account isn't in the group": "الحساب ده مش في المجموعة",
+  "You signed in as": "إنت داخل بحساب",
+  "Use another account": "استخدم حساب تاني",
+  "Can’t connect": "مفيش اتصال",
+  "Check your internet connection, then try again. Your data is safe.": "اتأكد من الإنترنت وجرّب تاني. بياناتك في أمان.",
+  "Try again": "جرّب تاني",
+  "Connected to Google Sheet": "متصل بالشيت",
+  "Saved on this device, uploading when you are online": "محفوظ على الجهاز، وهيترفع لما الإنترنت يرجع",
+  "Google Sheet: not reachable right now": "الشيت مش متاح دلوقتي",
+  "Google Sheet not reachable. Saved on this device only": "الشيت مش متاح. محفوظ على الجهاز ده بس",
+  "Shared storage": "حفظ مشترك",
+  "Saved on this device only": "محفوظ على الجهاز ده بس",
+  "Can't reach the Google Sheet right now. Showing the last data it sent.": "مش قادرين نوصل للشيت دلوقتي. دي آخر بيانات وصلت منه.",
+  "Shared data stopped responding. Reload the page to reconnect.": "البيانات المشتركة وقفت. حدّث الصفحة عشان توصل تاني.",
+  "Only you can see it. It stays on this device and is never shown to the group.": "إنت بس اللي شايفها. بتفضل على جهازك وما بتظهرش للمجموعة.",
+  "Your transfer photo": "صورة التحويل بتاعتك",
+  "Remove the photo": "شيل الصورة",
+  "Add photo": "إضافة صورة",
+  "Tap an amount or type one to see how much it helps.": "دوس على مبلغ أو اكتبه عشان تشوف هيفرق قد إيه.",
+  "completes this request.": "بيكمّل الطلب ده.",
+  "Preparing...": "بنجهّز…",
+  "That photo is too detailed to shrink. Try another one.": "الصورة كبيرة ومش بتصغر. جرّب صورة تانية.",
+  "Couldn't read that photo. Try a JPG or PNG.": "ما قدرناش نقرا الصورة. جرّب JPG أو PNG.",
+  "Tap or type an amount of at least 1 EGP.": "دوس أو اكتب مبلغ من 1 جنيه أو أكتر.",
+  "Clothes received": "الملابس اللي وصلت",
+  "This request isn't here.": "الطلب ده مش موجود.",
+  "It may have been deleted, or the link is wrong.": "ممكن يكون اتمسح، أو الرابط غلط.",
+  "It may have been deleted.": "ممكن يكون اتمسح.",
+  "See open requests": "شوف الطلبات المفتوحة",
+  "Requested": "تاريخ الطلب",
+  "Raised": "اتجمع",
+  "Goal": "الهدف",
+  "Everyone in the group can see them. Leave out ID cards and private documents.": "كل المجموعة هتشوفها. ما تحطش بطاقات أو أوراق خاصة.",
+  "Amount needed": "المبلغ المطلوب",
+  "From 1 to 300,000 EGP. Tap to add up the amount, or type it.": "من 1 لـ 300,000 جنيه. دوس عشان تزوّد المبلغ، أو اكتبه.",
+  "Request date": "تاريخ الطلب",
+  "Publish request": "نشر الطلب",
+  "The most you can request is 300,000 EGP.": "أقصى مبلغ للطلب 300,000 جنيه.",
+  "Add the case owner so friends know who to contact.": "اكتب صاحب الحالة عشان الأصدقاء يعرفوا يكلّموا مين.",
+  "Say what the help is for, in at least 3 characters.": "اكتب المساعدة لإيه، 3 حروف على الأقل.",
+  "Add the name of the person receiving help.": "اكتب اسم الشخص المحتاج للمساعدة.",
+  "Add a short description so friends know what the money is for.": "اكتب وصف قصير عشان الأصدقاء يعرفوا الفلوس لإيه.",
+  "Enter an amount from 1 to 300,000 EGP.": "اكتب مبلغ من 1 لـ 300,000 جنيه.",
+  "Pick the date of the request.": "اختار تاريخ الطلب.",
+  "Request published.": "الطلب اتنشر.",
+  ". Ask the group owner to add this email.": ". اطلب من مسؤول المجموعة يضيف الإيميل ده.",
+  "Choose the type.": "اختار النوع.",
+  "Choose who the clothes are for.": "اختار الملابس لمين.",
+  "Choose who they are for, then the type.": "اختار لمين، وبعدين النوع.",
+  "To": "لـ",
+  "pieces": "قطعة",
+  "piece": "قطعة",
+  "meals": "وجبة",
+  "Please sign in to the app first": "سجّل دخولك الأول",
+  "That item was not found": "العنصر ده مش موجود",
+  "That table was not found": "المائدة دي مش موجودة",
+  "Those clothes were not found": "الملابس دي مش موجودة",
+  "That photo could not be read": "الصورة دي ما اتقرتش",
+  "Unknown action": "السكريبت محتاج النسخة الجديدة",
+  "Group": "الفئة",
+  "Person": "الشخص",
+  "Your name": "اسمك",
+  "Only the admin can see it.": "الأدمن بس اللي يشوفه.",
+  "Write your name.": "اكتب اسمك.",
+  "Give what you can, then record it here. Only the admin can see who gave.": "ساهم باللي تقدر عليه، وبعدين سجّله هنا. الأدمن بس اللي يعرف مين ساهم.",
+  ". Only you and the admin can see this.": ". إنت والأدمن بس اللي شايفين ده.",
+  "Admin": "الأدمن",
+  "Admin only": "للأدمن بس",
+  "Sign in with the admin's Google account to open the database.": "ادخل بحساب جوجل بتاع الأدمن عشان تفتح البيانات.",
+  "That Google account is not the admin.": "حساب جوجل ده مش حساب الأدمن.",
+  "You are signed in as the admin.": "إنت دلوقتي داخل كأدمن.",
+  "Signed in as the admin": "داخل كأدمن",
+  "Saved online": "محفوظ أونلاين",
+  "Contributions": "المساهمات",
+  "Amount (EGP)": "المبلغ (جنيه)",
+  "No name": "من غير اسم",
+  "Deleted table": "مائدة ممسوحة",
+  "Delete this contribution?": "تمسح المساهمة دي؟",
+  "The amount is taken off the total. This cannot be undone.": "المبلغ هيتخصم من الإجمالي، ومش هتقدر ترجّعها.",
+  "Only the admin or the person who added this can change it.": "الأدمن أو اللي ضاف ده بس اللي يقدر يغيّره.",
+  "Only the admin or the person who added this can change it": "الأدمن أو اللي ضاف ده بس اللي يقدر يغيّره",
+  "Given to": "المساهمة في",
+  "In the store": "الموجود",
+  "Inside this section": "جوه القسم",
+  "Clothes that were given to someone are listed here.": "الملابس اللي اتوزّعت هتظهر هنا.",
+  "Nothing was handed out yet. Open a set of clothes and press Hand out.": "لسه ما اتوزّعش حاجة. افتح مجموعة ملابس ودوس توزيع.",
+  "Nothing is fully funded yet.": "لسه مفيش موائد مكتملة.",
+  "To a deleted request": "لطلب ممسوح",
+  "Everything": "الكل مع بعض",
+  "Title": "العنوان",
+  "Section": "القسم",
+  "How much": "الكمية",
+  "Scroll left": "شمال",
+  "Scroll right": "يمين",
+  "Full record": "السجل الكامل",
+  "All": "الكل",
+  "Delete what you selected?": "تمسح اللي اخترته؟",
+  "They move to Trash. You can restore them at any time.": "هيتنقلوا للمهملات، وتقدر ترجّعهم في أي وقت.",
+  "Keep them": "سيبهم",
+  "Download selected": "نزّل اللي اخترته",
+  "Delete selected": "امسح اللي اخترته",
+  "Clear selection": "إلغاء الاختيار",
+  "Select all shown": "اختار كل الظاهر",
+  "Share with the group": "شاركها مع المجموعة",
+  "Sharing…": "بننقلها…",
+};
+const AR_MONTHS = { Jan: 'يناير', Feb: 'فبراير', Mar: 'مارس', Apr: 'أبريل', May: 'مايو', Jun: 'يونيو', Jul: 'يوليو', Aug: 'أغسطس', Sep: 'سبتمبر', Sept: 'سبتمبر', Oct: 'أكتوبر', Nov: 'نوفمبر', Dec: 'ديسمبر' };
+/* one, two, 3 to 10, 11 and more */
+const AR_COUNT = { piece: ['قطعة واحدة', 'قطعتين', 'قطع', 'قطعة'], meal: ['وجبة واحدة', 'وجبتين', 'وجبات', 'وجبة'], set: ['مجموعة واحدة', 'مجموعتين', 'مجموعات', 'مجموعة'], record: ['سجل واحد', 'سجلين', 'سجلات', 'سجل'], request: ['حالة واحدة', 'حالتين', 'حالات', 'حالة'], change: ['تغيير واحد', 'تغييرين', 'تغييرات', 'تغيير'], thing: ['صنف واحد', 'صنفين', 'أصناف', 'صنف'] };
+const arCount = (n, k) => { const v = Number(String(n).replace(/,/g, '')), f = AR_COUNT[k], r = v % 100; return v === 1 ? f[0] : v === 2 ? f[1] : n + ' ' + (r >= 3 && r <= 10 ? f[2] : f[3]); };
+const arDates = (s) => s.replace(/\b(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec) (\d{4})(, \d\d:\d\d)?/g, (m, d, mo, y, t) => d + ' ' + AR_MONTHS[mo] + ' ' + y + (t ? '، ' + t.slice(2) : '')).replace(/([\u0600-\u06FF] \d{4}),$/, '$1،');
+const AR_RULES = [
+  [/^([\d,]+) requests? (?:is|are) saved on this device only, so the group can't see (?:it|them)\.$/, (n) => 'محفوظ على الجهاز ده بس: ' + arCount(n, 'request') + '، والمجموعة مش شايفاها.'],
+  [/^([\d,]+) requests? (?:is|are) now with the group\.$/, (n) => 'بقى ظاهر للمجموعة: ' + arCount(n, 'request') + '.'],
+  [/^([\d,]+) selected$/, "اخترت $1"],
+  [/^Select (.+)$/, (x) => 'اختار ' + tr(x)],
+  [/^(.+) given so far\.$/, "اتوزّع $1 لحد دلوقتي."],
+  [/^Back to (.+)$/, "رجوع"],
+  [/^(.+)\. Your name is never saved\.$/, "$1. اسمك عمره ما بيتحفظ."],
+  [/^for "(.+)"$/, "لـ \"$1\""],
+  [/^For (.+)$/, "لـ $1"],
+  [/^(\d+)% funded: (.+) of (.+)$/, "اكتمل $1%: $2 من $3"],
+  [/^(\d+)% funded$/, "اكتمل $1%"],
+  [/^% funded$/, "% مكتمل"],
+  [/^(.+) raised$/, "اتجمع $1"],
+  [/^raised$/, "اتجمع"],
+  [/^Raised (.+) in total$/, "اتجمع $1"],
+  [/^(.+) goal$/, "الهدف $1"],
+  [/^Still needed: (.+)$/, "لسه محتاجين: $1"],
+  [/^Contact: (.+)$/, "للتواصل: $1"],
+  [/^Case owner: (.+)$/, "صاحب الحالة: $1"],
+  [/^Funding progress for (.+)$/, "نسبة اكتمال $1"],
+  [/^Meals funded for (.+)$/, "الوجبات المكتملة في $1"],
+  [/^([\d,]+) open requests?\. Tap one to read it and record a contribution\.$/, (n) => 'مفتوح دلوقتي: ' + arCount(n, 'request') + '. دوس على أي حالة عشان تقراها وتسجّل مساهمة.'],
+  [/^([\d,]+) requests? ha(?:s|ve) reached the goal\. (.+) in total\.$/, (n, s) => 'وصل للهدف: ' + arCount(n, 'request') + '، بإجمالي ' + s + '.'],
+  [/^Completed (.+)$/, "اكتمل $1"],
+  [/^Requested (.+)$/, "اتطلب $1"],
+  [/^Nothing matches "(.*)"\. Try a different name or word\.$/, "مفيش نتايج لـ \"$1\". جرّب اسم أو كلمة تانية."],
+  [/^Hi(.*), I recorded (.+) for "(.+)"\.$/, "أهلًا$1، سجّلت $2 لـ \"$3\"."],
+  [/^on (.+)\. Only you and the admin can see this\.$/, "يوم $1. إنت والأدمن بس اللي شايفين ده."],
+  [/^, (.+)\. Only you and the admin can see this\.$/, "، $1. إنت والأدمن بس اللي شايفين ده."],
+  [/^on (.+)$/, "يوم $1"],
+  [/^To (.+)$/, "لـ $1"],
+  [/^It reached (.+)\. Thank you all\.$/, "وصل $1. شكرًا ليكم كلكم."],
+  [/^All ([\d,]+) left$/, "الباقي كله $1"],
+  [/^All ([\d,]+)$/, "الكل $1"],
+  [/^Only (.+) is still needed, so the amount was set to that\.$/, "الباقي $1 بس، فالمبلغ اتظبط عليه."],
+  [/^Only (.+) is still needed\. Enter that amount or less\.$/, "الباقي $1 بس. اكتب المبلغ ده أو أقل."],
+  [/^Recorded (.+)\. The photo could not be saved on this device\.$/, "اتسجل $1. بس الصورة ما اتحفظتش على الجهاز."],
+  [/^Recorded (.+)\. Goal reached\. Thank you all\.$/, "اتسجل $1. الهدف اكتمل، شكرًا ليكم كلكم."],
+  [/^Recorded (.+)\. Thank you\.$/, "اتسجل $1. شكرًا ليك."],
+  [/^Removed your contribution of (.+)\.$/, "اتلغت مساهمتك بـ $1."],
+  [/^Open photo (\d+) of (\d+)$/, "افتح صورة $1 من $2"],
+  [/^Photo (\d+) of (\d+)$/, "صورة $1 من $2"],
+  [/^Photo (\d+)$/, "صورة $1"],
+  [/^Remove photo (\d+)$/, "شيل صورة $1"],
+  [/^(.+) is too detailed to shrink\. Try a different photo\.$/, "الصورة $1 كبيرة ومش بتصغر. جرّب صورة تانية."],
+  [/^(.+) has been raised so far\. Setting the goal at or below that marks the request complete\.$/, "اتجمع $1 لحد دلوقتي. لو الهدف بقى قد المبلغ ده أو أقل، الطلب هيبقى مكتمل."],
+  [/^of (.+)$/, "من $1"],
+  [/^(.+) a meal$/, "الوجبة بـ $1"],
+  [/^(.+) still needed of ([\d,]+)$/, "لسه محتاجين $1 من $2"],
+  [/^(.+) still needed$/, "لسه محتاجين $1"],
+  [/^(.+) at (.+) each =$/, "$1، الواحدة بـ $2 ="],
+  [/^(.+) are already funded, so it can't be less than that\.$/, "$1 اكتملت خلاص، فالعدد مش ممكن يقل عن كده."],
+  [/^Enter a number from 1 to ([\d,]+)\.$/, "اكتب رقم من 1 لـ $1."],
+  [/^size (.+)$/, "مقاس $1"],
+  [/^(Type|Size|Condition|Season|Held by): all$/, (k) => AR[k] + ': الكل'],
+  [/^([\d,]+) things? still needs? a detail\. Look for the red text\.$/, (n) => arCount(n, 'thing') + ' ناقص تفاصيل. دوّر على الكلام الأحمر.'],
+  [/^Saving (\d+) of (\d+)…$/, "بنحفظ $1 من $2…"],
+  [/^(.+) added\.$/, "اتضاف $1."],
+  [/^(.+) from this set were already handed out, so it can't be less than that\.$/, "$1 من المجموعة دي اتوزّعت خلاص، فالعدد مش ممكن يقل عن كده."],
+  [/^Mark them as arrived when (.+) has them\. Then you can hand them out\.$/, "لما توصل لـ $1 سجّل إنها وصلت، وبعدها تقدر توزّعها."],
+  [/^(.+) left in this set\.$/, "باقي $1 في المجموعة دي."],
+  [/^Message (.+)$/, "راسل $1"],
+  [/^(.+) handed out\.$/, "اتوزّع $1."],
+  [/^(Requests|Clothes|Hand-outs|Meals|Trash|People) ([\d,]+)$/, (k, n) => AR[k] + ' ' + n],
+  [/^(Requests|Clothes|Hand-outs|Meals|Contributions|Full record) table$/, (k) => 'جدول ' + AR[k]],
+  [/^(.+)\. Raised (.+) in total\.$/, "$1. اتجمع $2."],
+  [/^(.+)\. (.+) left\.$/, "$1. باقي $2."],
+  [/^(.+) can now sign in\.$/, "$1 يقدر يدخل دلوقتي."],
+  [/^(.+) will no longer be able to open the app\.$/, "$1 مش هيقدر يفتح التطبيق."],
+  [/^Last copied to your Google Sheet and Drive on (.+)\. A copy is made each day the admin opens the app, and shortly after the admin changes something\.$/, "آخر نسخة في الشيت والدرايف كانت $1. بتتعمل نسخة كل يوم الأدمن يفتح فيه الموقع، وبعد أي تغيير يعمله بشوية."],
+  [/^No backup yet\. A copy is made each day the admin opens the app, and shortly after the admin changes something\.$/, "لسه مفيش نسخة احتياطية. بتتعمل نسخة كل يوم الأدمن يفتح فيه الموقع، وبعد أي تغيير يعمله بشوية."],
+  [/^The last backup failed: (.+)$/, "آخر نسخة ما نجحتش: $1"],
+  [/^(.+) copied from the Google Sheet\.$/, "اتنقل $1 من الشيت."],
+  [/^Couldn't copy the old data: (.+)$/, "ما قدرناش ننقل البيانات القديمة: $1"],
+  [/^The Google Sheet could not save that: (.+)$/, (m) => 'الشيت ما حفظش ده: ' + tr(m)],
+  [/^A change could not be saved: (.+)$/, "فيه تغيير ما اتحفظش: $1"],
+  [/^Only (.+) (?:is|are) (?:left|still needed)$/, "الباقي $1 بس"],
+  [/^Request for (.+)$/, "طلب لـ $1"],
+  [/^Clothes: (.+)$/, (x) => { const i = x.lastIndexOf(', '); return 'ملابس: ' + tr(x.slice(0, i)) + '، ' + x.slice(i + 2); }],
+  [/^Meal table: (.+)$/, "مائدة: $1"],
+  [/^Saved online as (.+)$/, "محفوظ أونلاين بحساب $1"],
+  [/^My transfer of (.+) for "(.+)"$/, "تحويلي $1 لـ \"$2\""],
+  [/^: (.+), (.+)$/, (x, d) => ': ' + tr(x) + '، ' + d],
+  [/^(\d+) percent funded$/, "مكتمل بنسبة $1 في المية"],
+  [/^([\d,]+) of ([\d,]+)$/, "$1 من $2"],
+  [/^(.+) of (\d.*)$/, "$1 من $2"],
+  [/^Expected (.+)$/, "متوقعة $1"],
+  [/^(Trash|Requests|Clothes|Hand-outs|Meals|People) \((\d+)\)$/, (k, n) => AR[k] + ' (' + n + ')'],
+  [/^(.+) (↓|↑)$/, (k, a) => tr(k) + ' ' + a],
+  [/^(Men|Women|Boys|Girls|Babies|Anyone) ([\d,]+)$/, (k, n) => AR[k] + ' ' + n],
+  [/^(.+)\. Raised (.+) in total\.?$/, "$1. اتجمع $2."],
+  [/^(.+?): (.+)، (.+?), (\d.+)$/, (n, t, g, d) => { const i = t.lastIndexOf('، '); return n + ': ' + (i < 0 ? tr(t) : tr(t.slice(0, i)) + '، ' + t.slice(i + 2)) + '، ' + tr(g, true) + '، ' + d; }],
+  [/^Couldn't read (.+)\. Try a JPG or PNG photo\.$/, "ما قدرناش نقرا $1. جرّب JPG أو PNG."],
+  [/^Couldn't read (.+)$/, "ما قدرناش نقرا $1"],
+  [/^\. Try a JPG or PNG photo\.$/, ". جرّب JPG أو PNG."],
+  [/^(.+) (?:completes|finishes) this request\.$/, "$1 بيكمّل الطلب ده."],
+  [/^in (.+)$/, "في $1"],
+  [/^(.+) left$/, "باقي $1"],
+  [/^(.+) in (.+)$/, (a, b) => (/[\u0600-\u06FF]/.test(a) && /مجموع/.test(b) ? a + ' في ' + b : a + ' in ' + b)],
+];
+let LANG = 'en'; try { LANG = localStorage.getItem('alasdiqa-lang') === 'ar' ? 'ar' : 'en'; } catch (e) { /* private window */ }
+function tr(raw, strict) {
+  if (LANG !== 'ar') return raw;
+  const s = String(raw), core = s.trim().replace(/\s+/g, ' '); if (!/[A-Za-z]/.test(core)) return raw;
+  const out = (x) => s.match(/^\s*/)[0] + x + s.match(/\s*$/)[0];
+  const has = (k) => Object.prototype.hasOwnProperty.call(AR, k);
+  if (has(core)) return out(AR[core]);
+  let t = arDates(core), m;
+  if (/^.+: .+, (?:Men|Women|Boys|Girls|Babies|Anyone), size .+, \d/.test(t)) { m = /^(.+?): (.+), (\w+), size (.+), (\d.+)$/.exec(t.replace(/([\d,]+) pieces?/, (x, n) => arCount(n, 'piece'))); return out(m[1] + ': ' + tr(m[2]) + '، ' + AR[m[3]] + '، مقاس ' + tr(m[4]) + '، ' + m[5]); }
+  if (!/^Clothes: /.test(t) && (m = /^(.+), (Men|Women|Boys|Girls|Babies|Anyone)(?:, size (.+))?$/.exec(t))) return out(tr(m[1]) + '، ' + AR[m[2]] + (m[3] ? '، مقاس ' + tr(m[3]) : ''));
+  if ((m = /^(Men|Women|Boys|Girls|Babies|Anyone), size (.+)$/.exec(t))) return out(AR[m[1]] + '، مقاس ' + tr(m[2]));
+  if ((m = /^(\d+-\d+) (years|months)$/.exec(t))) return out(m[1] + (m[2] === 'years' ? ' سنة' : ' شهر'));
+  if ((m = /^Clothes: (\w+)(?:, size (.+))?, ([\d,]+) pieces?$/.exec(t))) return out('ملابس: ' + AR[m[1]] + (m[2] ? '، مقاس ' + tr(m[2]) : '') + '، ' + arCount(m[3], 'piece'));
+  if ((m = /^([\d,]+)( EGP)? of ([\d,]+) (EGP|pieces?|meals?)$/.exec(t))) return out(m[1] + ' من ' + (m[4] === 'EGP' ? m[3] + ' جنيه' : arCount(m[3], m[4].replace(/s$/, ''))));
+  if (strict) return out(t);
+  t = t.replace(/([\d,]+) EGP/g, '$1 جنيه').replace(/([\d,]+) (piece|meal|set|record|change)s?\b/g, (x, n, k) => arCount(n, k));
+  if (has(t)) return out(AR[t]);
+  for (const [re, to] of AR_RULES) if ((m = re.exec(t))) return out(typeof to === 'function' ? to(...m.slice(1)) : to.replace(/\$(\d)/g, (x, n) => m[n] || ''));
+  return out(t);
+}
+const trOld = new WeakMap(), TR_ATTR = ['placeholder', 'aria-label', 'title', 'alt'];
+function trNode(n) {
+  const p = n.parentElement; if (!p || p.closest('script,style,svg,textarea,bdi,[translate=no]')) return;
+  const own = p.closest('[dir=auto]'), cell = own && !!own.closest('td');
+  if (own && !cell && !p.closest('.oc-l')) return;
+  const o = trOld.get(n); if (o && o[1] === n.nodeValue) return;
+  const v = tr(n.nodeValue, cell); if (v !== n.nodeValue) { trOld.set(n, [n.nodeValue, v]); n.nodeValue = v; }
+}
+function trEl(e) {
+  let o = trOld.get(e);
+  TR_ATTR.forEach((a) => { const v = e.getAttribute(a); if (!v || (o && o[a] && o[a][1] === v)) return; const x = tr(v); if (x !== v) { if (!o) trOld.set(e, o = {}); o[a] = [v, x]; e.setAttribute(a, x); } });
+}
+function trTree(root, back) {
+  if (root.nodeType === 3) { back ? trBack(root) : trNode(root); return; }
+  if (root.nodeType !== 1) return;
+  const w = document.createTreeWalker(root, 5); let n = root;
+  while (n) { back ? trBack(n) : n.nodeType === 3 ? trNode(n) : trEl(n); n = w.nextNode(); }
+}
+function trBack(n) {
+  const o = trOld.get(n); if (!o) return;
+  if (n.nodeType === 3) { if (n.nodeValue === o[1]) n.nodeValue = o[0]; } else Object.keys(o).forEach((a) => { if (n.getAttribute(a) === o[a][1]) n.setAttribute(a, o[a][0]); });
+  trOld.delete(n);
+}
+const trWatch = new MutationObserver((list) => list.forEach((m) => { if (m.type === 'childList') m.addedNodes.forEach((n) => trTree(n)); else if (m.type === 'characterData') trNode(m.target); else trEl(m.target); }));
+function applyLang() {
+  const ar = LANG === 'ar', h = document.documentElement, b = $('#langBtn');
+  h.lang = LANG; h.dir = ar ? 'rtl' : 'ltr'; b.setAttribute('aria-checked', String(ar));
+  trWatch.disconnect(); trTree(document.body, !ar);
+  if (ar) trWatch.observe(document.body, { subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: TR_ATTR });
+}
+function setLang(l) { LANG = l; try { localStorage.setItem('alasdiqa-lang', l); } catch (e) { /* only remembered until you leave */ } applyLang(); }
+$('#langBtn').addEventListener('click', () => setLang(LANG === 'ar' ? 'en' : 'ar'));
+applyLang();
+
+/* lets people type numbers with an Arabic keyboard */
+const toLatin = (v) => String(v).replace(/[\u0660-\u0669]/g, (d) => d.charCodeAt(0) - 0x660).replace(/[\u06F0-\u06F9]/g, (d) => d.charCodeAt(0) - 0x6F0);
 
 let toastTimer;
 function toast(msg) {
@@ -641,9 +1478,20 @@ function localBackend() {
   data.requests.forEach((r) => { if (r.sample && !r.owner && sampleOwners[r.id]) r.owner = sampleOwners[r.id]; });
   const persist = () => { try { localStorage.setItem(KEY, JSON.stringify(data)); return true; } catch (e) { return false; } };
   const canPersist = persist();
-  const emit = (skip) => { if (!skip) persist(); cb && cb({ requests: data.requests.slice(), gifts: data.gifts.slice() }); };
+  ['clothes', 'handouts', 'meals', 'mealgifts'].forEach((k) => { if (!Array.isArray(data[k])) data[k] = []; });
+  const emit = (skip) => { if (!skip) persist(); cb && cb({ requests: data.requests.slice(), gifts: data.gifts.slice(), clothes: data.clothes.slice(), handouts: data.handouts.slice(), meals: data.meals.slice(), mealgifts: data.mealgifts.slice() }); };
+  const mark = async (col, id, at) => { data[col] = data[col].map((x) => (x.id === id ? Object.assign({}, x, { deletedAt: at }) : x)); emit(); };
   return {
     kind: 'local',
+    async saveClothes(c) { data.clothes = data.clothes.filter((x) => x.id !== c.id).concat([c]); emit(); },
+    removeClothes: (id) => mark('clothes', id, Date.now()),
+    async saveMeal(m) { data.meals = data.meals.filter((x) => x.id !== m.id).concat([m]); emit(); },
+    removeMeal: (id) => mark('meals', id, Date.now()),
+    async addMealGift(g) { data.mealgifts = data.mealgifts.concat([g]); emit(); },
+    async removeMealGift(id) { data.mealgifts = data.mealgifts.filter((g) => g.id !== id); emit(); },
+    restore: (col, id) => mark(col, id, 0),
+    async addHandout(h) { data.handouts = data.handouts.concat([h]); emit(); },
+    async removeHandout(id) { data.handouts = data.handouts.filter((h) => h.id !== id); emit(); },
     subscribe(fn) { cb = fn; emit(true); },
     async saveRequest(r) {
       const prev = data.requests.slice();
@@ -652,102 +1500,258 @@ function localBackend() {
       if (canPersist && !persist()) { data.requests = prev; throw { code: 'quota_exceeded' }; }
       emit(true);
     },
-    async removeRequest(id) { data.requests = data.requests.filter((r) => r.id !== id); data.gifts = data.gifts.filter((g) => g.rid !== id); emit(); },
+    removeRequest: (id) => mark('requests', id, Date.now()),
     async removeMany(ids) { const s = new Set(ids); data.requests = data.requests.filter((r) => !s.has(r.id)); data.gifts = data.gifts.filter((g) => !s.has(g.rid)); emit(); },
     async addGift(g) { data.gifts.push(g); emit(); },
     async removeGift(id) { data.gifts = data.gifts.filter((g) => g.id !== id); emit(); },
   };
 }
 
-function sharedBackend(db) {
-  const reqCol = db.collection('requests');
-  const giftCol = db.collection('gifts');
-  let reqs = [], gifts = [], gotR = false, gotG = false, cb = null;
-  const emit = () => { if (gotR && gotG && cb) cb({ requests: reqs, gifts }); };
-  const body = (o) => { const c = Object.assign({}, o); delete c.id; return c; };
+/* A database made of small records: used for Firebase, and for the shared storage of a published page */
+const later = (ms) => new Promise((r) => setTimeout(r, ms));
+function recordsBackend(kind, ad, files) {
+  const COLS = ['requests', 'gifts', 'clothes', 'handouts', 'meals', 'mealgifts'];
+  const data = {}, got = {};
+  let cb = null, changed = () => {};
+  const emit = () => { if (cb && COLS.every((c) => got[c])) cb(Object.assign({}, data)); };
+  const clean = (o) => { const c = {}; Object.keys(o).forEach((k) => { if (k !== 'id' && o[k] !== undefined) c[k] = o[k]; }); return c; };
+  /* With no connection, the record is kept on this device and uploads by itself later, so we never wait forever */
+  const settle = async (p) => {
+    let over = false;
+    const done = p.then(() => 'ok', (e) => { if (over) toast("A change could not be saved: " + String((e && e.message) || e).slice(0, 120)); else throw e; });
+    const r = await Promise.race([done, later(navigator.onLine === false ? 50 : 6000).then(() => 'queued')]);
+    if (r === 'queued') { over = true; S.queued = true; renderNotice(); done.then(() => { S.queued = false; renderNotice(); }); }
+    changed();
+  };
+  /* each record remembers the phone it came from, so that person can correct it later */
+  const put = (col, o) => { const was = raw(col, o.id), c = clean(o), uid = was ? was.uid : ad.uid && ad.uid(); if (uid) c.uid = uid; return settle(ad.set(col, o.id, c)); };
+  /* who gave is kept apart from the contribution, where only the admin can read it */
+  const give = (col, g) => { const o = clean(g), name = o.name || ''; delete o.name; if (!ad.many) return put(col, Object.assign({ id: g.id }, o)); const u = { uid: ad.uid() }; return settle(ad.many([[col, g.id, Object.assign(o, u)]].concat(name ? [['names', g.id, Object.assign({ name }, u)]] : []))); };
+  const ungive = (col, id) => settle(ad.del(col, id).then(() => (ad.many ? ad.del('names', id).catch(() => {}) : null)));
+  const raw = (col, id) => (data[col] || []).find((x) => x.id === id);
+  async function movePhotos(id) {              // photos go to Google Drive after saving; until then the record itself holds them
+    if (!files) return;
+    const r = raw('requests', id); if (!r || !(r.photos || []).some((p) => p.startsWith('data:'))) return;
+    for (const p of r.photos.filter((x) => x.startsWith('data:'))) {
+      let url; try { url = await files.upload(p, id); } catch (e) { return; }
+      const cur = raw('requests', id); if (!cur) return;
+      if ((cur.photos || []).includes(p)) await put('requests', Object.assign({}, cur, { photos: cur.photos.map((x) => (x === p ? url : x)) }));
+    }
+  }
+  const mark = async (col, id, at) => { const o = raw(col, id); if (!o) throw new Error('not found'); await put(col, Object.assign({}, o, { deletedAt: at })); };
   return {
-    kind: 'shared',
+    kind, data, movePhotos,
+    onChange(fn) { changed = fn; },
     subscribe(fn, onError) {
       cb = fn;
-      reqCol.onSnapshot((s) => { reqs = s.docs.map((d) => Object.assign({ id: d.id }, d.data())); gotR = true; emit(); }, onError);
-      giftCol.onSnapshot((s) => { gifts = s.docs.map((d) => Object.assign({ id: d.id }, d.data())); gotG = true; emit(); }, onError);
+      COLS.forEach((c) => ad.watch(c, (rows) => { data[c] = rows; got[c] = true; emit(); }, onError));
     },
-    async saveRequest(r) { await db.doc('requests/' + r.id).set(body(r)); },
-    async removeRequest(id) {
-      const mine = gifts.filter((g) => g.rid === id);
-      for (const g of mine) await db.doc('gifts/' + g.id).delete();
-      await db.doc('requests/' + id).delete();
+    async saveRequest(r) { await put('requests', r); later(600).then(() => movePhotos(r.id)).catch(() => {}); },
+    removeRequest: (id) => mark('requests', id, Date.now()),
+    saveClothes: (c) => put('clothes', c),
+    removeClothes: (id) => mark('clothes', id, Date.now()),
+    saveMeal: (m) => put('meals', m), removeMeal: (id) => mark('meals', id, Date.now()),
+    addMealGift: (g) => give('mealgifts', g), removeMealGift: (id) => ungive('mealgifts', id),
+    restore: (col, id) => mark(col, id, 0),
+    async removeMany(ids) {
+      const set = new Set(ids);
+      for (const g of (data.gifts || []).filter((x) => set.has(x.rid))) await settle(ad.del('gifts', g.id));
+      for (const id of ids) await settle(ad.del('requests', id));
     },
-    async removeMany(ids) { for (const id of ids) await this.removeRequest(id); },
-    async addGift(g) { await db.doc('gifts/' + g.id).set(body(g)); },
-    async removeGift(id) { await db.doc('gifts/' + id).delete(); },
+    addGift: (g) => give('gifts', g), removeGift: (id) => ungive('gifts', id),
+    addHandout: (h) => put('handouts', h), removeHandout: (id) => settle(ad.del('handouts', id)),
   };
 }
-
-/* Google Apps Script backend. This works when this HTML is served by Apps Script HtmlService. */
-function appsScriptBackend() {
-  const runner = () => google.script.run;
-  let cb = null, timer = null, lastSig = '';
-  const call = (method, arg) => new Promise((resolve, reject) => {
-    let r = runner().withSuccessHandler(resolve).withFailureHandler((e) => reject(e || new Error('Google Sheets request failed')));
-    if (arg === undefined) r[method](); else r[method](arg);
+function sharedBackend(db) {
+  return recordsBackend('shared', {
+    watch: (c, next, err) => db.collection(c).onSnapshot((s) => next(s.docs.map((d) => Object.assign({ id: d.id }, d.data()))), err),
+    set: (c, id, o) => db.doc(c + '/' + id).set(o),
+    del: (c, id) => db.doc(c + '/' + id).delete(),
   });
-  const refresh = async () => {
-    try {
-      const payload = await call('getSharedData');
-      const sig = JSON.stringify(payload);
-      if (sig !== lastSig) { lastSig = sig; if (cb) cb(payload); }
-    } catch (e) { if (S) { S.error = 'sheets_error'; renderNotice(); } }
-  };
-  return {
-    kind: 'sheets',
-    subscribe(fn, onError) { cb = fn; refresh(); timer = setInterval(refresh, 12000); },
-    async saveRequest(r) { return call('createRequest', r); },
-    async addGift(g) { return call('recordContribution', g); },
-    async removeRequest() { throw { code: 'invalid_argument' }; },
-    async removeMany() { throw { code: 'invalid_argument' }; },
-    async removeGift() { throw { code: 'invalid_argument' }; },
-  };
 }
 
-/* Vercel API backend: /api/sheets proxies requests to the Apps Script web app. */
-function vercelSheetsBackend() {
-  let cb = null, timer = null, lastSig = '';
-  const request = async (action, payload) => {
-    const options = payload === undefined
-      ? { method: 'GET', headers: { 'Accept': 'application/json' } }
-      : { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action, payload }) };
-    const url = payload === undefined ? `/api/sheets?action=${encodeURIComponent(action)}` : '/api/sheets';
-    const response = await fetch(url, options);
-    let data;
-    try { data = await response.json(); } catch (_) { throw new Error('The Sheets API returned an unreadable response.'); }
-    if (!response.ok || data.ok === false) throw new Error(data.error || 'Google Sheets request failed.');
-    return data.result === undefined ? data : data.result;
+/* Firebase: friends open the page and use it with no sign-in. Only the admin signs in, with Google.
+   What each of them may do is decided by firestore.rules, not by this page */
+const FB = { user: null, owner: false, backup: null, imported: true };
+async function startFirebase() {
+  const base = 'https://www.gstatic.com/firebasejs/' + FIREBASE_VERSION + '/';
+  let A, U, D;
+  try { [A, U, D] = await Promise.all(['app', 'auth', 'firestore'].map((m) => import(base + 'firebase-' + m + '.js'))); }
+  catch (e) { setGate('offline'); return; }
+  const app = A.initializeApp(FIREBASE_CONFIG), auth = U.getAuth(app);
+  let db;
+  try { db = D.initializeFirestore(app, { localCache: D.persistentLocalCache({ tabManager: D.persistentMultipleTabManager() }) }); }
+  catch (e) { db = D.getFirestore(app); }
+  const ref = (c, id) => D.doc(db, c, id);
+  const ad = {
+    watch: (c, next, err) => D.onSnapshot(D.collection(db, c), (s) => next(s.docs.map((d) => Object.assign({ id: d.id }, d.data()))), err),
+    set: (c, id, o) => D.setDoc(ref(c, id), o),
+    del: (c, id) => D.deleteDoc(ref(c, id)),
+    many: (ops) => { const w = D.writeBatch(db); ops.forEach(([c, id, o]) => w.set(ref(c, id), o)); return w.commit(); },
+    uid: () => FB.user && FB.user.uid,
   };
-  const refresh = async () => {
-    try {
-      const payload = await request('getSharedData');
-      const sig = JSON.stringify(payload);
-      if (sig !== lastSig) { lastSig = sig; if (cb) cb(payload); }
-      if (S) { S.error = ''; renderNotice(); }
-    } catch (e) {
-      if (S) { S.error = 'sheets_error'; renderNotice(); }
+  const script = async (body) => {             // the Google script: photos, the first copy, and the daily backup
+    const token = FB.owner ? await auth.currentUser.getIdToken() : undefined;
+    const r = await fetch(SHEET_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ token }, body)), redirect: 'follow' });
+    const j = await r.json(); if (!j.ok) throw new Error(j.error || 'failed'); return j;
+  };
+  FB.signIn = async () => {
+    const pr = new U.GoogleAuthProvider(); pr.setCustomParameters({ prompt: 'select_account' });
+    try { try { sessionStorage.setItem('alasdiqa-admin', '1'); } catch (e) { /* ignore */ } await U.signInWithPopup(auth, pr); }
+    catch (e) {
+      const c = (e && e.code) || '';
+      toast(/popup-closed|cancelled/.test(c) ? 'Sign-in was cancelled.' : /popup-blocked/.test(c) ? 'Your browser blocked the sign-in window. Allow pop-ups and try again.'
+        : /unauthorized-domain/.test(c) ? 'This website address is not allowed in Firebase yet.' : "Couldn't sign in. Check your connection and try again.");
     }
   };
-  return {
-    kind: 'sheets',
-    subscribe(fn) { cb = fn; refresh(); timer = setInterval(refresh, 12000); },
-    async saveRequest(r) { return request('createRequest', r); },
-    async addGift(g) { return request('recordContribution', g); },
-    async removeRequest() { throw new Error('Deleting requests is disabled for public visitors.'); },
-    async removeMany() { throw new Error('Deleting requests is disabled for public visitors.'); },
-    async removeGift() { throw new Error('Undoing contributions is disabled for public visitors.'); },
+  FB.signOut = async () => {
+    const sent = await Promise.race([D.waitForPendingWrites(db).then(() => true, () => true), later(5000).then(() => false)]);
+    if (!sent && !(await ask({ title: 'Sign out now?', body: 'Some changes on this device have not been uploaded yet. Signing out will lose them. Connect to the internet first to keep them.', ok: 'Sign out anyway', danger: true }))) return;
+    try { await U.signOut(auth); await D.terminate(db); await D.clearIndexedDbPersistence(db); } catch (e) { /* signed out anyway */ }
+    location.reload();
   };
+  let started = false;
+  U.onAuthStateChanged(auth, async (user) => {
+    if (started) { if (!user || user.uid !== FB.user.uid) location.reload(); return; }
+    if (!user) { try { await U.signInAnonymously(auth); } catch (e) { setGate('offline'); } return; }     // friends: nothing to type
+    FB.owner = !user.isAnonymous && String(user.email || '').toLowerCase() === OWNER_EMAIL.toLowerCase();
+    if (!user.isAnonymous && !FB.owner) { toast('That Google account is not the admin.'); await U.signOut(auth).catch(() => {}); return; }
+    FB.user = user; started = true;
+    try { if (FB.owner && sessionStorage.getItem('alasdiqa-admin')) toast('You are signed in as the admin.'); sessionStorage.removeItem('alasdiqa-admin'); } catch (e) { /* ignore */ }
+    const be = recordsBackend('firebase', ad, SHEET_URL ? { upload: async (photo, id) => (await script({ action: 'uploadPhoto', photo, id })).url } : null);
+    S.backend = be; S.kind = 'firebase';
+    /* backup: once a day, and shortly after changes */
+    let busy = false, timer = null, loaded = false;
+    const named = (l) => l.map((g) => Object.assign({}, g, { name: S.names[g.id] || '' }));
+    FB.runBackup = async () => {
+      if (busy || !SHEET_URL || !loaded || !FB.owner) return false;
+      busy = true;
+      try {
+        for (const r of (be.data.requests || []).slice()) await be.movePhotos(r.id);
+        await script({ action: 'backup', snapshot: { savedAt: Date.now(), requests: be.data.requests, gifts: named(be.data.gifts), clothes: be.data.clothes, handouts: be.data.handouts, meals: be.data.meals, mealgifts: named(be.data.mealgifts) } });
+        await D.setDoc(ref('meta', 'backup'), { day: todayISO(), ts: Date.now() });
+        FB.backupError = ''; return true;
+      } catch (e) { FB.backupError = String((e && e.message) || e).slice(0, 140); return false; }
+      finally { busy = false; if (view) view.update(); }
+    };
+    if (FB.owner) be.onChange(() => { clearTimeout(timer); timer = setTimeout(FB.runBackup, 45000); });
+    FB.importSheet = async () => {
+      let j; try { j = await script({ action: 'list' }); } catch (e) { if (!/Unknown action/.test(e.message)) throw e; j = await (await fetch(SHEET_URL + '?action=list')).json(); if (!j.ok) throw new Error(j.error); }
+      const t = j.trash || {}, all = { requests: (j.requests || []).concat(t.requests || []), gifts: j.gifts || [], clothes: (j.clothes || []).concat(t.clothes || []), handouts: j.handouts || [], meals: (j.meals || []).concat(t.meals || []), mealgifts: j.mealgifts || [] };
+      const ops = [], names = (await script({ action: 'names' })).names || {};
+      Object.keys(names).forEach((id) => { if (!S.names[id]) ops.push(['names', id, { name: names[id] }]); });
+      Object.keys(all).forEach((c) => { const have = new Set((be.data[c] || []).map((x) => x.id)); all[c].forEach((o) => { if (o.id && !have.has(o.id)) { const b = Object.assign({}, o); delete b.id; ops.push([c, o.id, b]); } }); });
+      for (let i = 0; i < ops.length; i += 400) { const w = D.writeBatch(db); ops.slice(i, i + 400).forEach(([c, id, b]) => w.set(ref(c, id), b)); await w.commit(); }
+      await D.setDoc(ref('meta', 'import'), { ts: Date.now(), records: ops.length });
+      FB.imported = true; renderNotice(); if (view) view.update();
+      return ops.length;
+    };
+    const lost = (e) => { if (e && e.code === 'permission-denied') setGate('offline'); else { S.error = 'firebase'; renderNotice(); } };
+    be.subscribe((p) => {
+      onData(p);
+      if (S.gate) setGate(null);
+      if (!loaded) { loaded = true; if (FB.backup !== undefined) daily(); }
+    }, lost);
+    let first = true;
+    const daily = () => { if (loaded && !first && (!FB.backup || FB.backup.day !== todayISO()) && (S.requests.length || S.clothes.length)) FB.runBackup(); };
+    if (FB.owner) D.onSnapshot(ref('meta', 'backup'), (s) => { FB.backup = s.exists() ? s.data() : null; if (first) { first = false; daily(); } if (view) view.update(); }, () => {});
+    if (FB.owner) {
+      D.onSnapshot(ref('meta', 'import'), (s) => { FB.imported = s.exists(); renderNotice(); if (view) view.update(); }, () => {});
+      ad.watch('names', (l) => { S.names = {}; l.forEach((x) => { S.names[x.id] = x.name; }); if (view) view.update(); }, () => {});
+    }
+  });
+}
+
+/* Google Sheet storage: reads and writes through the Apps Script web app (see google-sheet/Code.gs) */
+function sheetBackend(url) {
+  let cb = null, onErr = null, onOk = null, ver = '', reqs = [], gifts = [], clothes = [], handouts = [], mls = [], mgs = [], inflight = 0;
+  const emit = () => cb && cb({ requests: reqs.slice(), gifts: gifts.slice(), clothes: clothes.slice(), handouts: handouts.slice(), meals: mls.slice(), mealgifts: mgs.slice() });
+  const take = (j) => { const t = j.trash || {}; reqs = (j.requests || []).concat(t.requests || []); gifts = j.gifts || []; clothes = (j.clothes || []).concat(t.clothes || []); handouts = j.handouts || []; mls = (j.meals || []).concat(t.meals || []); mgs = j.mealgifts || []; S.lock = !!j.lock; };
+  const old = (e) => { if (/Unknown action/.test(e.message)) { e.message = 'the Google script needs its new version'; } return e; };
+  const mark = async (tab, id, at) => {
+    try { await write(() => post({ action: 'setDeleted', tab, id, at })); } catch (e) { throw old(e); }
+    const f = (x) => (x.id === id ? Object.assign({}, x, { deletedAt: at }) : x);
+    if (tab === 'requests') reqs = reqs.map(f); else if (tab === 'meals') mls = mls.map(f); else clothes = clothes.map(f);
+    emit();
+  };
+  const list = async (force) => {
+    const r = await fetch(url + (url.indexOf('?') < 0 ? '?' : '&') + 'action=list' + (ver && !force ? '&v=' + encodeURIComponent(ver) : ''), { redirect: 'follow' });
+    if (!r.ok) throw new Error('http ' + r.status);
+    const j = await r.json();
+    if (!j.ok) throw new Error(j.error || 'failed');
+    return j;
+  };
+  const post = async (body) => {
+    const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ key: devKey, admin: S.adminPw || undefined }, body)), redirect: 'follow' });
+    if (!r.ok) throw new Error('http ' + r.status);
+    const j = await r.json();
+    if (!j.ok) { const e = new Error(j.error || 'failed'); e.code = 'sheet'; throw e; }
+    return j;           // the version is only taken from a list, so changes made by friends are never skipped
+  };
+  const write = async (fn) => { inflight++; try { return await fn(); } finally { inflight--; } };
+  async function pull() {
+    if (inflight) return;
+    try {
+      const j = await list(false);
+      if (inflight) return;
+      if (!j.unchanged) { take(j); emit(); if (S.adminPw) this_.loadNames(); }
+      if (j.v) ver = j.v;
+      onOk && onOk();
+    } catch (e) { onErr && onErr(e); }
+  }
+  const this_ = {
+    kind: 'sheet',
+    async connect() {
+      try { const j = await list(true); take(j); ver = j.v || ''; return true; }
+      catch (e) { return false; }
+    },
+    subscribe(fn, onError, onOkFn) {
+      cb = fn; onErr = onError; onOk = onOkFn; emit();
+      setInterval(pull, SHEET_REFRESH_MS);
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) pull(); });
+    },
+    async saveRequest(r) {
+      const j = await write(() => post({ action: 'saveRequest', request: r }));
+      const out = j.request || r, i = reqs.findIndex((x) => x.id === out.id);
+      if (i >= 0) reqs[i] = out; else reqs.push(out);
+      emit();
+    },
+    removeRequest: (id) => mark('requests', id, Date.now()),
+    removeClothes: (id) => mark('clothes', id, Date.now()),
+    restore: (col, id) => mark(col, id, 0),
+    async saveClothes(c) { try { await write(() => post({ action: 'saveClothes', clothes: c })); } catch (e) { throw old(e); } clothes = clothes.filter((x) => x.id !== c.id).concat([c]); emit(); },
+    async addHandout(h) { try { await write(() => post({ action: 'addHandout', handout: h })); } catch (e) { throw old(e); } handouts = handouts.concat([h]); emit(); },
+    async loadNames() { try { S.names = (await post({ action: 'names' })).names || {}; if (view) view.update(); } catch (e) { /* shown without names */ } },
+    async checkAdmin(pw) { await post({ action: 'checkAdmin', admin: pw }); },
+    async saveMeal(m) { try { await write(() => post({ action: 'saveMeal', meal: m, admin: S.adminPw })); } catch (e) { throw old(e); } mls = mls.filter((x) => x.id !== m.id).concat([m]); emit(); },
+    removeMeal: (id) => mark('meals', id, Date.now()),
+    async addMealGift(g) { try { await write(() => post({ action: 'addMealGift', gift: g })); } catch (e) { throw old(e); } mgs = mgs.concat([g]); emit(); },
+    async removeMealGift(id) { await write(() => post({ action: 'removeMealGift', id })); mgs = mgs.filter((g) => g.id !== id); emit(); },
+    async removeHandout(id) { await write(() => post({ action: 'removeHandout', id })); handouts = handouts.filter((h) => h.id !== id); emit(); },
+    async removeMany(ids) { await write(() => post({ action: 'removeMany', ids })); const set = new Set(ids); reqs = reqs.filter((r) => !set.has(r.id)); gifts = gifts.filter((g) => !set.has(g.rid)); emit(); },
+    async addGift(g) {
+      gifts = gifts.concat([g]); emit();                 // shows at once, then confirmed by the sheet
+      try { await write(() => post({ action: 'addGift', gift: g })); } catch (e) { gifts = gifts.filter((x) => x.id !== g.id); emit(); throw e; }
+    },
+    async removeGift(id) {
+      const prev = gifts; gifts = gifts.filter((g) => g.id !== id); emit();
+      try { await write(() => post({ action: 'removeGift', id })); } catch (e) { gifts = prev; emit(); throw e; }
+    },
+  };
+  return this_;
 }
 
 /* "My last contribution" stays on this device only, so undo works without saving who gave */
 const MINE_KEY = 'alasdiqa:mine';
 let memMine = [];
+/* this phone: its secret key, what was added from it, and the name last typed */
+const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k) || ''; localStorage.setItem(k, v); } catch (e) { /* private window */ } return v || ''; };
+let devKey = keep('alasdiqa-key'); if (!devKey) { devKey = Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, '0')).join(''); keep('alasdiqa-key', devKey); }
+let ownIds = null, nameNow = null;
+const readOwn = () => { if (!ownIds) { try { ownIds = JSON.parse(keep('alasdiqa-own') || '[]'); } catch (e) { ownIds = []; } } return ownIds; };
+const addOwn = (id) => { if (!readOwn().includes(id)) { ownIds = ownIds.concat([id]).slice(-500); keep('alasdiqa-own', JSON.stringify(ownIds)); } };
+const myName = () => (nameNow === null ? (nameNow = keep('alasdiqa-name')) : nameNow);
+const setMyName = (n) => { nameNow = n; keep('alasdiqa-name', n); };
 const readMine = () => { try { const v = JSON.parse(localStorage.getItem(MINE_KEY) || '[]'); return Array.isArray(v) ? v : memMine; } catch (e) { return memMine; } };
 const writeMine = (list) => { memMine = list; try { localStorage.setItem(MINE_KEY, JSON.stringify(list)); } catch (e) { /* ignore */ } };
 const rememberMine = (g) => writeMine(readMine().concat([{ id: g.id, rid: g.rid, amount: g.amount, ts: g.ts }]).slice(-60));
@@ -773,15 +1777,15 @@ async function shareReceipt(r, it) {
   try {
     const file = new File([dataUrlToBlob(r.img)], 'transfer-receipt.jpg', { type: 'image/jpeg' });
     if (navigator.canShare && navigator.canShare({ files: [file] })) {
-      await navigator.share({ files: [file], title: it.title, text: 'My transfer of ' + egp(r.amount) + ' for "' + it.title + '"' });
+      await navigator.share({ files: [file], title: it.title, text: tr('My transfer of ' + egp(r.amount) + ' for "' + it.title + '"') });
       return;
     }
   } catch (e) { if (e && e.name === 'AbortError') return; }
   showPhoto(r.img, 'Your transfer receipt');
   toast('Save this photo, then send it to the case owner.');
 }
-function lastMine(rid) {
-  const live = new Set(S.gifts.map((g) => g.id));
+function lastMine(rid, list = S.gifts) {
+  const live = new Set(list.map((g) => g.id));
   const mine = readMine().filter((m) => m.rid === rid && live.has(m.id));
   return mine.length ? mine[mine.length - 1] : null;
 }
@@ -789,7 +1793,7 @@ function lastMine(rid) {
 /* =====================================================
    State and derived figures
    ===================================================== */
-const S = { backend: null, kind: 'local', canWrite: true, isAdmin: false, ready: false, error: null, requests: [], gifts: [], items: [], byId: new Map(), total: 0 };
+const S = { backend: null, kind: 'local', canWrite: true, ready: false, error: null, requests: [], gifts: [], clothes: [], rawClothes: [], handouts: [], meals: [], rawMeals: [], mealgifts: [], lock: false, adminPw: '', names: {}, trash: [], gate: null, items: [], byId: new Map(), total: 0 };
 let view = null;
 let introOpen = false;
 
@@ -817,11 +1821,31 @@ function derive() {
   });
   S.byId = new Map(S.items.map((i) => [i.id, i]));
   S.total = S.items.reduce((n, i) => n + i.raised, 0);
+  const mg = new Map();
+  S.mealgifts.forEach((g) => { const t = mg.get(g.mid) || [0, 0]; t[0] += g.n; t[1] += g.amount; mg.set(g.mid, t); });
+  S.meals = S.rawMeals.map((m) => {
+    const count = Number(m.count) || 0, [booked, raised] = mg.get(m.id) || [0, 0], left = Math.max(0, count - booked), done = count > 0 && !left;
+    return Object.assign({}, m, { count, price: Number(m.price) || 0, booked, raised, left, done, pct: done ? 100 : count ? Math.min(99, Math.floor((booked / count) * 100)) : 0 });
+  });
+  const out = new Map();
+  S.handouts.forEach((h) => out.set(h.cid, (out.get(h.cid) || 0) + (Number(h.qty) || 0)));
+  S.clothes = S.rawClothes.map((c) => {
+    const qty = Number(c.qty) || 0, given = Math.min(qty, out.get(c.id) || 0), remaining = qty - given;
+    return Object.assign({}, c, { qty, given, remaining, now: !remaining ? 'out' : c.state === 'expected' ? 'expected' : c.state === 'reserved' ? 'reserved' : 'here', createdAt: Number(c.createdAt) || 0 });
+  });
 }
 
 function onData(payload) {
-  S.requests = payload.requests || [];
+  const gone = (x) => Number(x.deletedAt) > 0;
+  const rq = payload.requests || [], cl = payload.clothes || [];
+  S.requests = rq.filter((x) => !gone(x)); S.rawClothes = cl.filter((x) => !gone(x));
+  const ml = payload.meals || []; S.rawMeals = ml.filter((x) => !gone(x));
+  S.mealgifts = (payload.mealgifts || []).map((g) => Object.assign({}, g, { n: Number(g.n) || 0, amount: Number(g.amount) || 0 }));
   S.gifts = payload.gifts || [];
+  S.handouts = (payload.handouts || []).map((h) => Object.assign({}, h, { qty: Number(h.qty) || 0, ts: Number(h.ts) || 0 }));
+  S.trash = rq.filter(gone).map((x) => ({ col: 'requests', id: x.id, at: Number(x.deletedAt), title: x.title, info: 'Request for ' + x.name }))
+    .concat(cl.filter(gone).map((x) => ({ col: 'clothes', id: x.id, at: Number(x.deletedAt), title: clTitle(x), info: 'Clothes: ' + clWho(x) + ', ' + pcs(Number(x.qty) || 0) })))
+    .concat(ml.filter(gone).map((x) => ({ col: 'meals', id: x.id, at: Number(x.deletedAt), title: x.title, info: 'Meal table: ' + meals(Number(x.count) || 0) }))).sort((a, b) => b.at - a.at);
   S.ready = true;
   derive();
   renderNotice();
@@ -832,8 +1856,10 @@ async function safe(fn) {
   try { await fn(); return true; }
   catch (e) {
     const code = e && e.code;
-    if (code === 'invalid_argument') toast('You can read requests here but not change them.');
+    if (code === 'permission-denied') toast('Only the admin or the person who added this can change it.');
+    else if (code === 'invalid_argument') toast('You can read requests here but not change them.');
     else if (code === 'quota_exceeded') toast('Storage is full. Delete old requests to make room.');
+    else if (code === 'sheet') toast('The Google Sheet could not save that: ' + String(e.message || 'unknown error').slice(0, 160));
     else toast("Couldn't save that. Check your connection and try again.");
     return false;
   }
@@ -877,17 +1903,49 @@ if (document.fonts && document.fonts.ready) {
 /* =====================================================
    Notices (sample data, device-only mode, view-only)
    ===================================================== */
+const LEFT = { busy: false };
+function leftHere() {
+  if (!S.ready || (S.kind !== 'sheet' && S.kind !== 'firebase')) return null;
+  let d; try { d = JSON.parse(localStorage.getItem('alasdiqa:v1') || 'null'); } catch (e) { return null; }
+  if (!d || !Array.isArray(d.requests)) return null;
+  const known = new Set(S.requests.concat(S.trash).map((x) => x.id)), rq = d.requests.filter((r) => r && r.id && !r.sample && !(Number(r.deletedAt) > 0) && !known.has(r.id));
+  return rq.length ? { rq, gifts: Array.isArray(d.gifts) ? d.gifts : [] } : null;
+}
+/* the copy on the phone is never touched, and every record keeps its id, so trying again adds nothing twice */
+async function moveLeft() {
+  const l = leftHere(); if (!l || LEFT.busy) return; LEFT.busy = true; renderNotice(); let n = 0;
+  for (const r of l.rq) {
+    if (!(await safe(() => S.backend.saveRequest(r)))) break;
+    addOwn(r.id); n++; let ok = true;
+    for (const g of l.gifts.filter((x) => x.rid === r.id && Number(x.amount) >= 1)) if (!S.gifts.some((x) => x.id === g.id)) ok = (await safe(() => S.backend.addGift(g))) && ok;
+    if (!ok) break;
+  }
+  LEFT.busy = false; renderNotice(); if (n) toast(n + (n === 1 ? ' request is' : ' requests are') + ' now with the group.');
+}
 function renderNotice() {
+  const mn = $('#modeNote');
+  const ob = $('#outBtn');
+  ob.hidden = !(S.kind === 'firebase' && !S.gate && FB.owner); adminUI(); ob.onclick = () => FB.signOut();
+  if (mn) mn.textContent = S.gate ? '' : S.kind === 'firebase' ? (S.queued ? 'Saved on this device, uploading when you are online' : FB.owner ? 'Signed in as the admin' : 'Saved online') : S.kind === 'sheet' ? (S.error ? 'Google Sheet: not reachable right now' : 'Connected to Google Sheet')
+    : S.sheetFailed ? 'Google Sheet not reachable. Saved on this device only' : S.kind === 'shared' ? 'Shared storage' : 'Saved on this device only';
   const box = $('#notice');
   const rows = [];
-  if (S.kind === 'local') rows.push('<div class="notice"><div class="wrap"><span>Offline mode. Requests you add are saved on this device only.</span></div></div>');
-  if (S.error) rows.push('<div class="notice"><div class="wrap"><span>Shared data stopped responding. Reload the page to reconnect.</span></div></div>');
+  if (S.gate) { box.innerHTML = ''; box._html = ''; $('#newBtn').hidden = true; return; }
+  if (S.queued) rows.push('<div class="notice"><div class="wrap"><span>No connection. Your changes are saved on this device and will upload by themselves.</span></div></div>');
+  if (S.kind === 'firebase' && FB.owner && !FB.imported) rows.push('<div class="notice"><div class="wrap"><span>Your old requests are still in the Google Sheet.</span><button class="btn-text" id="imN" type="button">Copy them here</button></div></div>');
+  if (S.kind === 'local' && S.backend) rows.push('<div class="notice"><div class="wrap"><span>Offline mode. Requests you add are saved on this device only.</span></div></div>');
+  if (S.sheetFailed) rows.push('<div class="notice"><div class="wrap"><span>Could not reach the Google Sheet, so this shows data saved on this device. Reload to try again.</span></div></div>');
+  if (S.error) rows.push('<div class="notice"><div class="wrap"><span>' + (S.kind === 'sheet' ? "Can't reach the Google Sheet right now. Showing the last data it sent." : 'Shared data stopped responding. Reload the page to reconnect.') + '</span></div></div>');
+  const left = leftHere();
+  if (left && S.canWrite) rows.push(`<div class="notice"><div class="wrap"><span>${left.rq.length} ${plural(left.rq.length, 'request is', 'requests are')} saved on this device only, so the group can't see ${plural(left.rq.length, 'it', 'them')}.</span><button class="btn-text" id="lfB" type="button"${LEFT.busy ? ' disabled' : ''}>${LEFT.busy ? 'Sharing\u2026' : 'Share with the group'}</button></div></div>`);
   if (!S.canWrite) rows.push('<div class="notice"><div class="wrap"><span>View only. You can read requests but not add them or record contributions.</span></div></div>');
   const samples = S.requests.filter((r) => r.sample);
-  if (samples.length && S.canWrite && S.isAdmin) rows.push('<div class="notice"><div class="wrap"><span>These are sample requests so you can try the app.</span><button class="btn-text" id="rmSamples" type="button">Remove samples</button></div></div>');
+  if (samples.length && S.canWrite && !dbLocked()) rows.push('<div class="notice"><div class="wrap"><span>These are sample requests so you can try the app.</span><button class="btn-text" id="rmSamples" type="button">Remove samples</button></div></div>');
   const html = rows.join('');
   if (box._html !== html) { box.innerHTML = html; box._html = html; }
-  $('#newBtn').hidden = !S.canWrite;
+  $('#newBtn').hidden = !S.canWrite || (/^\/?(meals|m)(\/|$)/.test(currentPath) && !isAdmin());
+  if ($('#imN')) $('#imN').onclick = runImport;
+  if ($('#lfB')) $('#lfB').onclick = moveLeft;
   const b = $('#rmSamples');
   if (b) b.onclick = async () => {
     const ok = await ask({ title: 'Remove the sample requests?', body: 'The sample requests and their contributions will be deleted. Your own requests stay.', ok: 'Remove samples', danger: true });
@@ -902,10 +1960,10 @@ function renderNotice() {
 const shareText = (i) => [
   '\u0627\u0644\u0623\u0635\u062F\u0642\u0627\u0621',
   i.title,
-  'For ' + i.name,
-  i.done ? 'Goal reached. Thank you all.' : `${i.pct}% funded: ${egp(i.raised)} of ${egp(i.target)}`,
-  i.done ? '' : 'Still needed: ' + egp(i.remaining),
-  i.owner ? 'Contact: ' + i.owner + (i.phone ? ' ' + i.phone : '') : '',
+  tr('For ' + i.name),
+  tr(i.done ? 'Goal reached. Thank you all.' : `${i.pct}% funded: ${egp(i.raised)} of ${egp(i.target)}`),
+  i.done ? '' : tr('Still needed: ' + egp(i.remaining)),
+  i.owner ? tr('Contact: ' + i.owner + (i.phone ? ' ' + i.phone : '')) : '',
 ].filter(Boolean).join('\n');
 
 function loadingHTML() { return '<div class="wrap loading">Loading requests\u2026</div>'; }
@@ -915,7 +1973,7 @@ function readOnlyHTML(msg) { return `<div class="wrap"><a class="back" href="#/"
 function homeView() {
   let q = '', sort = 'new', sig = '', played = false;
   main.innerHTML = `<div class="wrap">
-    <div class="bp-top"><div class="bp-head"><h1 class="page-title">Open requests</h1><p class="bp-sub" id="bpSub" aria-live="polite"></p></div>
+    <div class="bp-top"><div class="bp-head"><h1 class="page-title">Open requests</h1><p class="bp-sub" id="bpSub" aria-live="polite"></p>${subNav('home', '/')}</div>
     <div class="toolbar sheet" id="toolbar" hidden>
       <input class="search" id="q" type="search" placeholder="Search by name or title" aria-label="Search requests" autocomplete="off" dir="auto">
       <div class="sorts" id="sorts" role="group" aria-label="Sort requests">
@@ -1006,7 +2064,7 @@ function homeView() {
 /* ---------- Completed ---------- */
 function completedView() {
   main.innerHTML = `<div class="wrap">
-    <div class="page-head"><h1 class="page-title">Completed</h1><p class="page-sub" id="doneSub"></p></div>
+    <div class="page-head"><h1 class="page-title">Completed</h1><p class="page-sub" id="doneSub"></p></div>${subNav('home', '/completed')}
     <div id="doneList"></div></div>`;
   return {
     update() {
@@ -1044,6 +2102,7 @@ function detailView(id) {
           <p class="story" id="story" dir="auto"></p>
           <div class="owner" id="owner" hidden></div>
           <div class="photos" id="photos"></div>
+          <div class="got" id="got" hidden></div>
           <dl class="figs" id="figs"></dl>
           <div class="detail-progress" id="detailProgress" aria-label="Funding progress">
             <div class="progress-track" role="progressbar" id="detailBar" aria-label="Request funding progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span class="progress-fill" id="detailFill" style="width:0%"></span></div>
@@ -1056,7 +2115,7 @@ function detailView(id) {
     $('#tools').innerHTML = `<a class="btn btn-sm tool-btn" href="#/">Back to home</a>
       <button class="btn btn-sm tool-btn" id="copyBtn" type="button">Copy summary</button>
       <a class="btn btn-sm tool-btn" id="waBtn" target="_blank" rel="noopener" href="#">Share on WhatsApp</a>
-      ${S.canWrite && S.isAdmin ? `<a class="btn btn-sm tool-btn" href="#/edit/${esc(id)}">Edit request</a><button class="btn btn-sm tool-btn tool-danger" id="delBtn" type="button">Delete request</button>` : ''}`;
+      ${canEdit(it) ? `<a class="btn btn-sm tool-btn" href="#/edit/${esc(id)}">Edit request</a><button class="btn btn-sm tool-btn tool-danger" id="delBtn" type="button">Delete request</button>` : ''}`;
     $('#copyBtn').onclick = async () => {
       const cur = S.byId.get(id); if (!cur) return;
       const txt = shareText(cur);
@@ -1065,9 +2124,9 @@ function detailView(id) {
     const del = $('#delBtn');
     if (del) del.onclick = async () => {
       const cur = S.byId.get(id); if (!cur) return;
-      const ok = await ask({ title: 'Delete this request?', body: `"${cur.title}" and its contributions will be removed for everyone. This can't be undone.`, ok: 'Delete request', cancel: 'Keep it', danger: true });
+      const ok = await ask({ title: 'Delete this request?', body: `"${cur.title}" and its contributions will move to Trash. You can restore it from Database at any time.`, ok: 'Delete request', cancel: 'Keep it', danger: true });
       if (!ok) return;
-      if (await safe(() => S.backend.removeRequest(id))) { toast('Request deleted.'); navigate('/'); }
+      if (await safe(() => S.backend.removeRequest(id))) { toast('Moved to Trash.'); navigate('/'); }
     };
     $('#give').addEventListener('click', onGiveClick);
     $('#give').addEventListener('input', onGiveInput);
@@ -1078,14 +2137,14 @@ function detailView(id) {
   function mineBlock(it) {
     const mine = lastMine(id); if (!mine) return '';
     const rc = receiptFor(mine.id);
-    const msg = encodeURIComponent('Hi' + (it.owner ? ' ' + it.owner : '') + ', I recorded ' + egp(mine.amount) + ' for "' + it.title + '".');
+    const msg = encodeURIComponent(tr('Hi' + (it.owner ? ' ' + it.owner : '') + ', I recorded ' + egp(mine.amount) + ' for "' + it.title + '".'));
     return `<div class="mine"><h3>Your last contribution</h3>
-      <p><b>${egp(mine.amount)}</b>${mine.ts ? ' on ' + esc(fmtTs(mine.ts)) : ''}. Only you can see this.</p>
+      <p><b>${egp(mine.amount)}</b>${mine.ts ? ' on ' + esc(fmtTs(mine.ts)) : ''}. Only you and the admin can see this.</p>
       ${rc ? '<button class="pthumb mine-thumb" type="button" id="rcOpen" aria-label="Open your transfer photo"><img src="' + esc(rc.img) + '" alt=""></button>' : ''}
       <div class="mine-a">
         ${rc ? '<button class="btn btn-ink btn-sm" id="rcShare" type="button">Share photo</button>' : ''}
         ${it.phone ? `<a class="btn btn-edge btn-sm" target="_blank" rel="noopener" href="https://wa.me/${waNumber(it.phone)}?text=${msg}">Message case owner</a>` : ''}
-        ${S.isAdmin ? '<button class="btn-text" id="undoBtn" type="button">Undo this contribution</button>' : ''}
+        <button class="btn-text" id="undoBtn" type="button">Undo this contribution</button>
       </div></div>`;
   }
 
@@ -1105,7 +2164,7 @@ function detailView(id) {
     chipSig = sig;
     const adds = [50, 100, 250, 500, 1000, 5000].filter((v) => v <= it.remaining);
     box.innerHTML = `<h2 id="giveH">Record a contribution</h2>
-      <p class="note">Give what you can, then record it here. Only the amount and the time are saved. Never your name.</p>
+      <p class="note">Give what you can, then record it here. Only the admin can see who gave.</p>
       <div class="field"><label for="amt">Amount</label>
         <div class="amt-input amt-big"><input id="amt" type="text" inputmode="numeric" autocomplete="off" placeholder="0" aria-describedby="amtErr amtPreview"><span>EGP</span></div>
         <div class="adders" role="group" aria-label="Add to the amount">${adds.map((v) => `<button type="button" data-add="${v}">+${fmt(v)}</button>`).join('')}<button type="button" class="all" data-all="1">All ${fmt(it.remaining)} left</button><button type="button" class="clr" data-add="0">Clear</button></div>
@@ -1116,6 +2175,7 @@ function detailView(id) {
         <input id="rcFile" type="file" accept="image/*" hidden>
         <p class="help">Only you can see it. It stays on this device and is never shown to the group.</p>
         <p class="err" id="rcErr" role="alert"></p></div>
+      ${nameField('gN')}
       <button class="btn btn-sky" id="giveBtn" type="button">Record contribution</button>${mineBlock(it)}`;
     $('#amt').value = keepAmt ? keepAmt.toLocaleString('en-US') : '';
     drawReceipt(); drawPreview();
@@ -1142,7 +2202,7 @@ function detailView(id) {
     else if (n >= it.remaining) t.innerHTML = `<b>${egp(n)}</b> completes this request.`;
     else t.innerHTML = `<b>${egp(n)}</b> brings it to <b>${Math.floor((after / it.target) * 100)}% funded</b>. <b>${egp(it.target - after)}</b> would still be needed.`;
   }
-  const parseAmt = () => (($('#amt') && Number(String($('#amt').value).replace(/\D/g, ''))) || 0);
+  const parseAmt = () => (($('#amt') && Number(toLatin($('#amt').value).replace(/\D/g, ''))) || 0);
   function setAmt(n, msg) {
     const a = $('#amt'); if (!a) return;
     keepAmt = n; a.value = n ? n.toLocaleString('en-US') : '';
@@ -1193,8 +2253,9 @@ function detailView(id) {
     if (!(v >= 1)) msg = 'Tap or type an amount of at least 1 EGP.';
     else if (v > it.remaining) msg = `Only ${egp(it.remaining)} is still needed. Enter that amount or less.`;
     if (msg) { errEl.textContent = msg; input.classList.add('bad'); input.focus(); return; }
+    const who = askName('gN'); if (!who) return;
     const btn = $('#giveBtn'); btn.disabled = true;
-    const g = { id: uid('g'), rid: id, amount: v, ts: Date.now() };
+    const g = { id: uid('g'), rid: id, amount: v, name: who, ts: Date.now() };
     selfAction = true;
     const ok = await safe(() => S.backend.addGift(g));
     setTimeout(() => { selfAction = false; }, 2000);
@@ -1212,6 +2273,9 @@ function detailView(id) {
   }
 
   function renderExtras(it) {
+    const hs = S.handouts.filter((h) => h.rid === it.id), gb = $('#got');
+    gb.hidden = !hs.length;
+    gb.innerHTML = hs.length ? '<h2>Clothes received</h2><ul>' + hs.map((h) => { const c = S.clothes.find((x) => x.id === h.cid); return `<li>${pcs(h.qty)}${c ? ': ' + esc(clTitle(c)) + ', ' + esc(clWho(c)) : ''}, ${esc(fmtTs(h.ts))}</li>`; }).join('') + '</ul>' : '';
     const ob = $('#owner');
     if (it.owner) {
       ob.hidden = false;
@@ -1261,7 +2325,7 @@ function detailView(id) {
 }
 
 /* ---------- Add / edit form ---------- */
-const MAX_TARGET = 300000, MAX_PHOTOS = 3, PHOTO_LIMIT = 14000;
+const MAX_TARGET = 300000, MAX_PHOTOS = 3, PHOTO_LIMIT = 72000;
 
 /* Shrinks a photo until it is small enough to save, so the app stays fast and storage does not fill up */
 function compressImage(file, limit = PHOTO_LIMIT, maxSide = 960) {
@@ -1296,7 +2360,7 @@ function compressImage(file, limit = PHOTO_LIMIT, maxSide = 960) {
 function formView(editId) {
   const editing = !!editId;
   let populated = false, photos = [];
-  if (!S.canWrite || (editing && !S.isAdmin)) { main.innerHTML = readOnlyHTML(editing ? 'Editing requests is restricted to administrators. You can still publish a new request.' : "Your access is view only, so new requests can't be added."); return { update() {}, destroy() {} }; }
+  if (!S.canWrite) { main.innerHTML = readOnlyHTML("Your access is view only, so new requests can't be added."); return { update() {}, destroy() {} }; }
   const back = editing ? '#/r/' + esc(editId) : '#/';
   main.innerHTML = `<div class="wrap form-wrap">
     <a class="back" href="${back}">${editing ? 'Back to request' : 'Back to home'}</a>
@@ -1343,7 +2407,7 @@ function formView(editId) {
   const fieldOf = (k) => (k === 'target' ? f.num : f[k]);
   const clearErr = (k) => { const e = $('#e-' + k); if (e) e.textContent = ''; const el = fieldOf(k); if (el && el.classList) { el.classList.remove('bad'); el.removeAttribute('aria-invalid'); } };
   const setErr = (k, msg) => { const e = $('#e-' + k); if (e) e.textContent = msg; const el = fieldOf(k); if (el && el.classList) { el.classList.add('bad'); el.setAttribute('aria-invalid', 'true'); if (e) el.setAttribute('aria-describedby', e.id); } };
-  const parseAmt = () => Number(String(f.num.value).replace(/\D/g, '')) || 0;
+  const parseAmt = () => Number(toLatin(f.num.value).replace(/\D/g, '')) || 0;
   const showAmt = (n) => { f.num.value = n ? n.toLocaleString('en-US') : ''; };
 
   function renderPhotos() {
@@ -1362,7 +2426,7 @@ function formView(editId) {
     clearErr('photo');
     const btn = $('#addPh'); if (btn) { btn.disabled = true; btn.textContent = 'Preparing...'; }
     for (const file of files) {
-      try { photos.push(await compressImage(file)); }
+      try { photos.push(await compressImage(file, S.kind === 'sheet' || S.kind === 'firebase' ? 250000 : PHOTO_LIMIT, S.kind === 'sheet' || S.kind === 'firebase' ? 1280 : 960)); }   // Drive keeps them, so connected mode allows sharper photos
       catch (e) { setErr('photo', e.message === 'size' ? file.name + ' is too detailed to shrink. Try a different photo.' : "Couldn't read " + file.name + '. Try a JPG or PNG photo.'); }
       renderPhotos();
     }
@@ -1401,6 +2465,7 @@ function formView(editId) {
     const bad = (k, m) => { setErr(k, m); if (!first) first = fieldOf(k); };
     ['title', 'name', 'desc', 'target', 'date', 'owner', 'phone'].forEach(clearErr);
     if (v.owner.length < 2) bad('owner', 'Add the case owner so friends know who to contact.');
+    v.phone = toLatin(v.phone);
     const digits = v.phone.replace(/\D/g, '');
     if (v.phone && (/[^\d+\s()-]/.test(v.phone) || digits.length < 7 || digits.length > 15)) bad('phone', 'Enter a valid number, for example 01012345678.');
     if (v.title.length < 3) bad('title', 'Say what the help is for, in at least 3 characters.');
@@ -1412,7 +2477,7 @@ function formView(editId) {
     const prev = editing ? S.byId.get(editId) : null;
     const req = { id: editing ? editId : uid('r'), title: v.title, name: v.name, desc: v.desc, date: v.date, target: v.target, owner: v.owner, phone: v.phone, photos: photos.slice(), createdAt: prev ? prev.createdAt : Date.now() };
     const btn = $('#f-submit'); btn.disabled = true;
-    const ok = await safe(() => S.backend.saveRequest(req));
+    const ok = await safe(() => S.backend.saveRequest(req)); if (ok && !editing) addOwn(req.id);
     btn.disabled = false;
     if (!ok) return;
     toast(editing ? 'Changes saved.' : 'Request published.');
@@ -1434,6 +2499,661 @@ function formView(editId) {
   return { update, destroy() {} };
 }
 
+/* ---------- Admin: the password is checked by the Google script, or is the owner's sign-in on Firebase ---------- */
+const isAdmin = () => (S.kind === 'firebase' ? FB.owner : S.kind === 'sheet' ? !!S.adminPw : S.kind === 'local');
+const dbLocked = () => (S.kind === 'sheet' ? !!S.lock : S.kind === 'firebase' ? !FB.owner : !!DB_LOCK);
+/* friends can correct what they added from this phone; the admin can change everything */
+const canEdit = (x) => S.canWrite && (isAdmin() || (S.kind === 'sheet' ? !S.lock || readOwn().includes(x.id) : S.kind === 'firebase' ? !!x.uid && x.uid === FB.user.uid : true));
+function adminUI() {
+  const shut = dbLocked() && !dbOpen;
+  $('.nav a[data-nav="database"]').hidden = shut; $('#admBtn').hidden = !shut || !!S.gate || !S.ready;
+}
+const nameField = (id) => `<div class="field"><label for="${id}">Your name</label><input id="${id}" type="text" maxlength="40" dir="auto" autocomplete="name" value="${esc(myName())}"><p class="help">Only the admin can see it.</p><p class="err" id="${id}E" role="alert"></p></div>`;
+const askName = (id) => { const i = $('#' + id), n = i.value.trim(); if (n.length < 2) { $('#' + id + 'E').textContent = 'Write your name.'; i.focus(); return ''; } setMyName(n); return n; };
+/* returns '' when the password is right, otherwise what to tell the person */
+async function checkPass(pw) {
+  if (S.kind === 'sheet') {
+    try { await S.backend.checkAdmin(pw); S.adminPw = pw; dbOpen = true; S.backend.loadNames(); adminUI(); return ''; }
+    catch (e) { return e && e.code === 'sheet' ? (/Unknown action/.test(e.message) ? 'The Google script needs its new version first.' : e.message + '.') : "Couldn't check it. Look at your connection and try again."; }
+  }
+  try { return (await lockHash(pw)) === DB_LOCK ? '' : 'Wrong password.'; } catch (e) { return 'The password can only be checked on the website itself.'; }
+}
+function askAdmin() {
+  const d = document.createElement('dialog'); d.className = 'dlg'; d.setAttribute('aria-labelledby', 'adT');
+  d.innerHTML = '<h2 id="adT">Admin password</h2><p>Only the admin can add or change meals.</p><input class="search" id="adP" type="password" autocomplete="off" aria-label="Password" style="margin-top:1rem"><p class="err" id="adE" role="alert"></p><div class="dlg-actions"><button class="btn btn-edge btn-sm" type="button" id="adN">Cancel</button><button class="btn btn-ink btn-sm" type="button" id="adY">Continue</button></div>';
+  document.body.appendChild(d); d.addEventListener('close', () => d.remove());
+  const go = async () => {
+    const b = $('#adY', d), i = $('#adP', d); if (!i.value || b.disabled) { i.focus(); return; }
+    b.disabled = true; const m = await checkPass(i.value); b.disabled = false;
+    if (m) { $('#adE', d).textContent = m; i.select(); return; }
+    d.close(); toast('You can now add and change meals.'); route(true);
+  };
+  $('#adY', d).onclick = go; $('#adN', d).onclick = () => d.close(); $('#adP', d).onkeydown = (e) => { if (e.key === 'Enter') { e.preventDefault(); go(); } };
+  d.showModal();
+}
+
+/* A row of tabs that may be wider than the screen: arrows, swipe, or drag with the mouse. No browser scrollbar. */
+function slider(el) {
+  const box = document.createElement('div'); box.className = 'sl'; el.before(box); box.appendChild(el); el.classList.add('sl-in');
+  const arrow = (d) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'sl-b ' + (d < 0 ? 'l' : 'r'); b.setAttribute('aria-label', d < 0 ? 'Scroll left' : 'Scroll right'); b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d < 0 ? 'M15 5l-7 7 7 7' : 'M9 5l7 7-7 7'}"/></svg>`; b.onclick = () => el.scrollBy({ left: d * el.clientWidth * .7, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); box.appendChild(b); return b; };
+  const L = arrow(-1), R = arrow(1);
+  const check = () => { const max = el.scrollWidth - el.clientWidth, x = getComputedStyle(el).direction === 'rtl' ? max + el.scrollLeft : el.scrollLeft; L.hidden = max < 3 || x < 3; R.hidden = max < 3 || x > max - 3; };
+  const show = () => { const a = $('[aria-selected=true],[aria-pressed=true]', el); if (a) { const p = el.getBoundingClientRect(), r = a.getBoundingClientRect(), g = 52; if (r.left < p.left + g) el.scrollLeft -= p.left + g - r.left; else if (r.right > p.right - g) el.scrollLeft += r.right - p.right + g; } check(); };
+  el.addEventListener('scroll', check, { passive: true });
+  new ResizeObserver(show).observe(el); new MutationObserver(show).observe(el, { childList: true });
+  let from = null, moved = false;
+  el.addEventListener('pointerdown', (e) => { moved = false; if (e.pointerType === 'mouse' && e.button === 0) from = [e.clientX, el.scrollLeft]; });
+  const move = (e) => { if (!from) return; if (!el.isConnected || !e.buttons) { from = null; return; } const d = e.clientX - from[0]; if (Math.abs(d) > 6) moved = true; if (moved) el.scrollLeft = from[1] - d; };
+  el.addEventListener('pointermove', move); el.addEventListener('pointerleave', () => { from = null; }); el.addEventListener('pointerup', () => { from = null; });
+  el.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
+  show();
+}
+
+/* ---------- Things that belong together share one section, with a switch between them ---------- */
+const SUBS = { home: [['/', 'Open'], ['/completed', 'Completed']], clothes: [['/clothes', 'In the store'], ['/handouts', 'Hand-outs']], meals: [['/meals', 'Open'], ['/meals/funded', 'Funded']] };
+const subNav = (k, on) => `<nav class="sub" aria-label="Inside this section">${SUBS[k].map(([h, n]) => `<a href="#${h}"${h === on ? ' aria-current="page"' : ''}>${n}</a>`).join('')}</nav>`;
+function handoutsView() {
+  main.innerHTML = `<div class="wrap"><div class="bp-head"><h1 class="page-title">Hand-outs</h1><p class="bp-sub" id="hoS"></p></div>${subNav('clothes', '/handouts')}<div id="hoL"></div></div>`;
+  return { update() {
+    if (!S.ready) { $('#hoL').innerHTML = '<p class="loading">Loading clothes\u2026</p>'; return; }
+    const list = S.handouts.slice().sort((a, b) => b.ts - a.ts);
+    $('#hoS').textContent = list.length ? pcs(list.reduce((t, h) => t + h.qty, 0)) + ' given so far.' : 'Clothes that were given to someone are listed here.';
+    $('#hoL').innerHTML = list.length ? '<div class="done-list">' + list.map((h) => {
+      const c = S.clothes.find((x) => x.id === h.cid), i = S.byId.get(h.rid);
+      return `<a class="done-item" href="#/c/${esc(h.cid)}"><span class="t">${c ? esc(clTitle(c)) + ', ' + esc(clWho(c)) : 'Deleted set'}</span><span class="a">${pcs(h.qty)}</span><span class="f">${i ? `To <bdi>${esc(i.title)} (${esc(i.name)})</bdi>` : h.rid ? 'To a deleted request' : 'Someone not in the app'}</span><span class="d">${esc(fmtTs(h.ts))}</span></a>`;
+    }).join('') + '</div>' : '<p class="done-empty">Nothing was handed out yet. Open a set of clothes and press Hand out.</p>';
+  }, destroy() {} };
+}
+
+/* ---------- Meals ---------- */
+const meals = (n) => fmt(n) + ' ' + plural(n, 'meal', 'meals');
+const mealBar = (m, label) => `<div class="progress-track" role="progressbar" aria-label="${esc(label)}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${m.pct}"><span class="progress-fill" style="width:${m.pct}%"></span></div>`;
+function mealsView(funded) {
+  main.innerHTML = `<div class="wrap"><div class="bp-head"><h1 class="page-title">Meals</h1><p class="bp-sub">Choose a table and give as many meals as you like.</p></div>${subNav('meals', funded ? '/meals/funded' : '/meals')}<div id="mL"></div><p class="ml-admin" id="mA"></p></div>`;
+  return {
+    update() {
+      if (!S.ready) { $('#mL').innerHTML = '<p class="loading">Loading meals\u2026</p>'; return; }
+      const open = S.meals.filter((m) => !m.done).sort((a, b) => String(a.date).localeCompare(String(b.date))), done = S.meals.filter((m) => m.done).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+      const card = (m) => `<a class="ml sheet" href="#/m/${esc(m.id)}"><span class="ml-t" dir="auto">${esc(m.title)}</span><span class="ml-m">${esc(fmtDate(m.date))}${m.place ? ', <bdi>' + esc(m.place) + '</bdi>' : ''}</span>
+        <span class="ml-n"><b>${fmt(m.booked)}</b> of ${meals(m.count)}</span>${mealBar(m, 'Meals funded for ' + m.title)}
+        <span class="ml-f"><span class="pill sky">${egp(m.price)} a meal</span><span>${m.done ? 'All meals are funded' : meals(m.left) + ' still needed'}</span></span></a>`;
+      if (funded) $('#mL').innerHTML = done.length ? `<div class="ml-l">${done.map(card).join('')}</div>` : '<p class="done-empty">Nothing is fully funded yet.</p>';
+      else $('#mL').innerHTML = (open.length ? `<div class="ml-l">${open.map(card).join('')}</div>` : `<div class="lead-empty"><h2>${done.length ? 'Every table is funded.' : 'No tables yet.'}</h2><p>New tables appear here when the admin adds them.</p></div>`);
+      const box = $('#mA'), ad = isAdmin();
+      box.innerHTML = ad || (S.kind !== 'sheet' && S.kind !== 'firebase') ? '' : '<button class="btn-text" type="button" id="mAb">Admin: add or change tables</button>';
+      if ($('#mAb')) $('#mAb').onclick = () => (S.kind === 'firebase' ? FB.signIn() : askAdmin());
+      $('#newBtn').hidden = !ad;
+    }, destroy() {},
+  };
+}
+function mealFormView(editId) {
+  const back = editId ? '#/m/' + esc(editId) : '#/meals';
+  if (!isAdmin()) { main.innerHTML = '<div class="wrap"><a class="back" href="#/meals">Back to meals</a><p class="readonly-note">Only the admin can add or change tables.</p></div>'; return { update() { if (S.ready && isAdmin()) route(true); }, destroy() {} }; }
+  main.innerHTML = `<div class="wrap form-wrap"><a class="back" href="${back}">${editId ? 'Back to table' : 'Back to meals'}</a><div class="page-head"><h1 class="page-title">${editId ? 'Edit table' : 'Add a meal table'}</h1></div>
+    <div class="sheet form" id="mf">
+      <div class="field"><label for="m-t">Name</label><input id="m-t" type="text" maxlength="70" dir="auto" autocomplete="off" placeholder="Friday meals"><p class="err" id="me-t" role="alert"></p></div>
+      <div class="ad-2" style="margin-top:1.15rem"><div class="field"><label for="m-c">Number of meals</label><input id="m-c" type="text" inputmode="numeric" autocomplete="off" placeholder="500"><p class="err" id="me-c" role="alert"></p></div>
+      <div class="field"><label for="m-p">Price of one meal</label><div class="amt-input"><input id="m-p" type="text" inputmode="numeric" autocomplete="off" placeholder="50"><span>EGP</span></div><p class="err" id="me-p" role="alert"></p></div></div>
+      <p class="ml-sum" id="m-s" aria-live="polite"></p>
+      <div class="field"><label for="m-d">Date</label><input id="m-d" type="date"><p class="err" id="me-d" role="alert"></p></div>
+      <div class="field"><label for="m-l">Place <span class="opt">(optional)</span></label><input id="m-l" type="text" maxlength="60" dir="auto" autocomplete="off"></div>
+      <div class="ad-2" style="margin-top:1.15rem"><div class="field"><label for="m-k">Contact person <span class="opt">(optional)</span></label><input id="m-k" type="text" maxlength="40" dir="auto" autocomplete="off"></div>
+      <div class="field"><label for="m-h">Their phone <span class="opt">(optional)</span></label><input id="m-h" type="tel" inputmode="tel" maxlength="20" dir="ltr" autocomplete="off" placeholder="01012345678"><p class="err" id="me-h" role="alert"></p></div></div>
+      <div class="form-actions"><button class="btn btn-sky" id="m-save" type="button">${editId ? 'Save changes' : 'Add table'}</button><a class="btn-text" href="${back}">Cancel</a></div></div></div>`;
+  const F = (k) => $('#m-' + k), num = (k) => Number(toLatin(F(k).value).replace(/\D/g, '')) || 0;
+  let filled = false;
+  const sum = () => { const c = num('c'), p = num('p'); F('s').innerHTML = c && p ? `${meals(c)} at ${egp(p)} each = <b>${egp(c * p)}</b>` : ''; };
+  F('d').value = todayISO();
+  $('#mf').addEventListener('input', (e) => { const x = $('#me-' + e.target.id.slice(2)); if (x) x.textContent = ''; sum(); });
+  F('save').onclick = async () => {
+    let first = null; const bad = (k, m) => { $('#me-' + k).textContent = m; first = first || F(k); };
+    const old = S.meals.find((m) => m.id === editId), dg = toLatin(F('h').value).replace(/\D/g, '');
+    if (F('t').value.trim().length < 2) bad('t', 'Write a name for the table.');
+    if (!(num('c') >= 1 && num('c') <= 100000)) bad('c', 'Enter how many meals.'); else if (old && num('c') < old.booked) bad('c', `${meals(old.booked)} are already funded, so it can't be less than that.`);
+    if (!(num('p') >= 1 && num('p') <= 10000)) bad('p', 'Enter the price of one meal.');
+    if (!F('d').value) bad('d', 'Pick the date.');
+    if (F('h').value.trim() && (dg.length < 7 || dg.length > 15)) bad('h', 'Enter a valid number, for example 01012345678.');
+    if (first) { first.focus(); return; }
+    const m = { id: editId || uid('m'), title: F('t').value.trim(), count: num('c'), price: num('p'), date: F('d').value, place: F('l').value.trim(), contact: F('k').value.trim(), phone: toLatin(F('h').value.trim()), createdAt: old ? old.createdAt : Date.now() };
+    F('save').disabled = true; const ok = await safe(() => S.backend.saveMeal(m)); if (F('save')) F('save').disabled = false;
+    if (ok) { toast(editId ? 'Changes saved.' : 'Table added.'); navigate('/m/' + m.id); }
+  };
+  return { update() {
+    if (!editId || filled || !S.ready) return; filled = true;
+    const m = S.meals.find((x) => x.id === editId); if (!m) { navigate('/meals'); return; }
+    F('t').value = m.title; F('c').value = m.count; F('p').value = m.price; F('d').value = m.date; F('l').value = m.place || ''; F('k').value = m.contact || ''; F('h').value = m.phone || ''; sum();
+  }, destroy() {} };
+}
+function mealDetailView(id) {
+  let sig = '', n = 1;
+  function update() {
+    if (!S.ready) { main.innerHTML = '<div class="wrap loading">Loading meals\u2026</div>'; return; }
+    const m = S.meals.find((x) => x.id === id), ad = isAdmin();
+    if (!m) { sig = ''; main.innerHTML = '<div class="wrap"><a class="back" href="#/meals">Back to meals</a><div class="lead-empty"><h2>This table isn\'t here.</h2><p>It may have been removed.</p></div></div>'; return; }
+    const mine = lastMine(id, S.mealgifts), next = JSON.stringify([m, mine, ad]); if (next === sig) return; sig = next;
+    const typed = $('#mq'); if (typed) n = Number(toLatin(typed.value).replace(/\D/g, '')) || 1;
+    n = Math.max(1, Math.min(n, m.left || 1));
+    main.innerHTML = `<div class="wrap c-wrap"><a class="back" href="#/meals">Back to meals</a><h1 dir="auto">${esc(m.title)}</h1><p class="c-sub">${esc(fmtDate(m.date))}${m.place ? ', <bdi>' + esc(m.place) + '</bdi>' : ''}</p>
+      <section class="sheet give" style="margin-top:1.3rem"><p class="ml-n"><b>${fmt(m.booked)}</b> of ${meals(m.count)}</p>${mealBar(m, 'Meals funded')}<div class="progress-caption"><span>${egp(m.raised)} raised</span><span>${m.done ? 'All funded' : meals(m.left) + ' left'}</span></div>
+        ${m.done ? '<div class="give-done" style="margin-top:1.3rem"><h2>Every meal is funded.</h2><p>Thank you all.</p></div>' : `<h2 style="margin-top:1.5rem">How many meals will you give?</h2><p class="note">One meal is <b>${egp(m.price)}</b>.</p>
+        <div class="pick" id="mk" style="margin-top:1rem">${[1, 2, 3, 5, 10, 20, 50].filter((v) => v <= m.left).map((v) => `<button type="button" data-n="${v}">${v}</button>`).join('')}<button type="button" data-n="${m.left}">All ${fmt(m.left)}</button></div>
+        <div class="step" style="margin-top:.9rem"><button type="button" data-d="-1" aria-label="One less">&minus;</button><input id="mq" type="text" inputmode="numeric" autocomplete="off" aria-label="Number of meals" value="${n}"><button type="button" data-d="1" aria-label="One more">+</button></div>
+        <p class="err" id="mE" role="alert"></p><p class="ml-sum" id="mS" aria-live="polite"></p>${nameField('mN')}<button class="btn btn-sky" id="mB" type="button">Record contribution</button><p class="note">The app only records it. Send the money the way your group usually does.</p>`}
+        ${mine ? `<div class="mine"><h3>Your last contribution</h3><p><b>${meals(mine.meals || 0)}</b>, ${egp(mine.amount)}. Only you and the admin can see this.</p><div class="mine-a"><button class="btn-text" id="mU" type="button">Undo this contribution</button></div></div>` : ''}</section>
+      ${m.contact || m.phone ? `<div class="owner"><p class="owner-l">Contact</p>${m.contact ? `<p class="owner-n" dir="auto">${esc(m.contact)}</p>` : ''}${m.phone ? `<div class="owner-a"><a class="btn btn-line btn-sm" href="https://wa.me/${waNumber(m.phone)}" target="_blank" rel="noopener">Message on WhatsApp</a><a class="btn btn-line btn-sm" href="tel:${esc(m.phone.replace(/[^\d+]/g, ''))}">Call</a></div>` : ''}</div>` : ''}
+      <div class="tools" style="margin-bottom:3rem"><a class="btn btn-sm tool-btn" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(['\u0627\u0644\u0623\u0635\u062F\u0642\u0627\u0621', m.title, tr(fmtDate(m.date)) + (m.place ? (LANG === 'ar' ? '\u060C ' : ', ') + m.place : ''), tr(egp(m.price) + ' a meal'), tr(m.done ? 'All meals are funded. Thank you all.' : meals(m.left) + ' still needed of ' + fmt(m.count))].join('\n'))}">Share on WhatsApp</a>${ad ? `<a class="btn btn-sm tool-btn" href="#/meals/edit/${esc(id)}">Edit</a><button class="btn btn-sm tool-btn tool-danger" id="mD" type="button">Delete</button>` : ''}</div></div>`;
+    const q = $('#mq'), val = () => Number(toLatin(q.value).replace(/\D/g, '')) || 0;
+    if (q) {
+      const show = () => { const v = val(); n = v || 1; $('#mE').textContent = ''; $('#mS').innerHTML = v ? `${meals(v)} = <b>${egp(v * m.price)}</b>` : ''; $$('#mk button').forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.n) === v))); };
+      q.oninput = show; show();
+      $('.give').onclick = (e) => { const a = e.target.closest('[data-n]'), d = e.target.closest('[data-d]'); if (a) q.value = a.dataset.n; if (d) q.value = Math.max(1, Math.min(m.left, val() + Number(d.dataset.d))); if (a || d) show(); };
+      $('#mB').onclick = async () => {
+        const v = val(); if (!(v >= 1 && v <= m.left)) { $('#mE').textContent = `Enter a number from 1 to ${fmt(m.left)}.`; q.focus(); return; }
+        const who = askName('mN'); if (!who) return;
+        $('#mB').disabled = true; const g = { id: uid('e'), mid: id, n: v, amount: v * m.price, name: who, ts: Date.now() };
+        const ok = await safe(() => S.backend.addMealGift(g)); if ($('#mB')) $('#mB').disabled = false;
+        if (ok) { writeMine(readMine().concat([{ id: g.id, rid: id, amount: g.amount, meals: v, ts: g.ts }]).slice(-60)); q.value = 1; n = 1; sig = ''; update(); toast(`Recorded ${meals(v)}. Thank you.`); }
+      };
+    }
+    if ($('#mU')) $('#mU').onclick = async () => { if (await safe(() => S.backend.removeMealGift(mine.id))) { forgetMine(mine.id); toast('Contribution removed.'); sig = ''; update(); } };
+    if ($('#mD')) $('#mD').onclick = async () => { if (await ask({ title: 'Delete this table?', body: 'It moves to Trash with its contributions. You can restore it from Database.', ok: 'Delete', cancel: 'Keep it', danger: true }) && await safe(() => S.backend.removeMeal(id))) { toast('Moved to Trash.'); navigate('/meals'); } };
+  }
+  return { update, destroy() {} };
+}
+
+/* ---------- Clothes ---------- */
+const CL = {
+  group: [['men', 'Men'], ['women', 'Women'], ['boys', 'Boys'], ['girls', 'Girls'], ['babies', 'Babies'], ['anyone', 'Anyone']],
+  type: [['tops', 'T-shirts and shirts'], ['trousers', 'Trousers'], ['dresses', 'Dresses and abayas'], ['skirts', 'Skirts'], ['galabeyas', 'Galabeyas'], ['scarves', 'Headscarves'], ['bodysuits', 'Bodysuits'], ['sweaters', 'Sweaters'], ['jackets', 'Jackets'], ['pajamas', 'Pajamas'], ['underwear', 'Underwear (new only)'], ['shoes', 'Shoes'], ['blankets', 'Blankets'], ['other', 'Something else']],
+  condition: [['new', 'New'], ['excellent', 'Used, excellent'], ['good', 'Used, good']],
+  season: [['summer', 'Summer'], ['winter', 'Winter'], ['all', 'All year']],
+  state: [['here', 'With them now'], ['expected', 'Still coming'], ['reserved', 'Reserved']],
+  washed: [['yes', 'Yes'], ['no', 'No']],
+};
+/* the types offered for each group; anything not listed can be typed in, and is then saved by its own name */
+const TYPES = {
+  men: ['tops', 'trousers', 'sweaters', 'jackets', 'galabeyas', 'pajamas', 'underwear', 'shoes'],
+  boys: ['tops', 'trousers', 'sweaters', 'jackets', 'galabeyas', 'pajamas', 'underwear', 'shoes'],
+  women: ['tops', 'trousers', 'skirts', 'dresses', 'scarves', 'sweaters', 'jackets', 'pajamas', 'underwear', 'shoes'],
+  girls: ['tops', 'trousers', 'skirts', 'dresses', 'scarves', 'sweaters', 'jackets', 'pajamas', 'underwear', 'shoes'],
+  babies: ['bodysuits', 'tops', 'trousers', 'dresses', 'sweaters', 'jackets', 'pajamas', 'shoes', 'blankets'],
+  anyone: ['tops', 'trousers', 'sweaters', 'jackets', 'pajamas', 'shoes', 'blankets'],
+};
+const isType = (t) => t !== 'other' && CL.type.some((x) => x[0] === t);
+const clName = (k, v) => { const o = CL[k].find((x) => x[0] === v); return o ? (v === 'other' ? 'Other' : o[1]) : v === 'repair' ? 'Needs repair' : String(v || ''); };
+const clTitle = (c) => clName('type', c.type).replace(' (new only)', '');
+const clWho = (c) => clName('group', c.group) + (c.size ? ', size ' + c.size : '');
+const NOW = { here: 'Ready to give', expected: 'On the way', reserved: 'Reserved', out: 'Handed out' };
+const sizesFor = (g, t) => t === 'blankets' ? ['Single', 'Double', 'Mixed'] : t === 'shoes' ? (g === 'men' ? ['41', '42', '43', '44', '45'] : g === 'women' ? ['37', '38', '39', '40', '41'] : g === 'babies' ? ['18', '20', '22'] : ['26', '28', '30', '32', '34', '36']).concat('Mixed')
+  : g === 'babies' ? ['0-3 months', '3-6 months', '6-12 months', '1-2 years', 'Mixed'] : g === 'boys' || g === 'girls' ? ['2-3 years', '4-5 years', '6-8 years', '9-11 years', '12-14 years', 'Mixed'] : ['S', 'M', 'L', 'XL', '2XL', '3XL', 'Mixed'];
+const pcs = (n) => fmt(n) + ' ' + plural(n, 'piece', 'pieces');
+
+function clothesView() {
+  const F = { q: '', now: '', group: '', type: '', condition: '', season: '', holder: '', size: '' };
+  main.innerHTML = `<div class="wrap">
+    <div class="bp-head"><h1 class="page-title">Clothes</h1><p class="bp-sub">What we have, who is holding it, and what is still coming.</p></div>${subNav('clothes', '/clothes')}
+    <div class="tiles" id="clTiles" role="group" aria-label="Show by status"></div>
+    <div class="filters sheet" id="clF">
+      <input class="search" id="clQ" type="search" placeholder="Search type, size or holder" aria-label="Search clothes" autocomplete="off" dir="auto">
+      <div class="sorts" id="clG" role="group" aria-label="Who the clothes are for"></div>
+      <div class="fl-row" id="clS"></div>
+      <div class="fl-foot"><span id="clC" aria-live="polite"></span><button class="btn-text" type="button" id="clX" hidden>Clear filters</button></div>
+    </div>
+    <div id="clL"></div></div>`;
+  const match = (c, skip) => (F.now ? c.now === F.now : c.now !== 'out') && ['group', 'type', 'condition', 'season', 'holder', 'size'].every((k) => k === skip || !F[k] || c[k] === F[k])
+    && (!F.q || norm([clTitle(c), clName('group', c.group), c.size, c.holder, clName('condition', c.condition), clName('season', c.season)].map((x) => x + ' ' + tr(x, true)).join(' ')).includes(norm(F.q)));
+  const count = (c) => (F.now === 'out' ? c.given : c.remaining);
+  const sum = (l, f = count) => l.reduce((n, c) => n + f(c), 0);
+  $('#clQ').addEventListener('input', (e) => { F.q = e.target.value; render(); });
+  $('#clTiles').addEventListener('click', (e) => { const b = e.target.closest('[data-now]'); if (b) { F.now = F.now === b.dataset.now ? '' : b.dataset.now; render(); $(`[data-now="${b.dataset.now}"]`).focus(); } });
+  $('#clG').addEventListener('click', (e) => { const b = e.target.closest('[data-g]'); if (b) { F.group = b.dataset.g; render(); $(`#clG [data-g="${b.dataset.g}"]`).focus(); } });
+  $('#clS').addEventListener('change', (e) => { F[e.target.dataset.k] = e.target.value; render(); });
+  $('#clX').addEventListener('click', () => { Object.keys(F).forEach((k) => { F[k] = ''; }); $('#clQ').value = ''; render(); $('#clQ').focus(); });
+  function render() {
+    if (!S.ready) { $('#clL').innerHTML = '<p class="loading">Loading clothes\u2026</p>'; $('#clF').hidden = true; return; }
+    const all = S.clothes;
+    $('#clF').hidden = !all.length;
+    $('#clTiles').innerHTML = Object.keys(NOW).map((k) => `<button class="tile" type="button" data-now="${k}" aria-pressed="${F.now === k}"><span>${NOW[k]}</span><b>${fmt(k === 'out' ? sum(all, (c) => c.given) : sum(all.filter((c) => c.now === k), (c) => c.remaining))}</b></button>`).join('');
+    if (!all.length) {
+      $('#clL').innerHTML = `<div class="lead-empty"><h2>No clothes recorded yet.</h2><p>Add a set of similar pieces at once, for example 5 T-shirts for boys, size 6-8 years.</p>${S.canWrite ? '<a class="btn btn-sky" href="#/clothes/new">Add clothes</a>' : ''}</div>`;
+      return;
+    }
+    $('#clG').innerHTML = `<button type="button" data-g="" aria-pressed="${!F.group}">All ${fmt(sum(all.filter((c) => match(c, 'group'))))}</button>` + CL.group.map(([k, n]) => `<button type="button" data-g="${k}" aria-pressed="${F.group === k}">${n} ${fmt(sum(all.filter((c) => c.group === k && match(c, 'group'))))}</button>`).join('');
+    const opts = (k, label, list) => `<select class="sel" data-k="${k}" aria-label="${label}"><option value="">${label}: all</option>${list.map(([v, n]) => `<option value="${esc(v)}"${F[k] === v ? ' selected' : ''}>${esc(n)}</option>`).join('')}</select>`;
+    const uniq = (k) => [...new Set(all.map((c) => c[k]).filter(Boolean))].sort((a, b) => a.localeCompare(b, undefined, { numeric: true })).map((v) => [v, v]);
+    const focused = document.activeElement && document.activeElement.dataset ? document.activeElement.dataset.k : null;
+    $('#clS').innerHTML = opts('type', 'Type', [...new Set(all.map((c) => c.type))].map((t) => [t, clTitle({ type: t })]).sort((a, b) => a[1].localeCompare(b[1]))) + opts('size', 'Size', uniq('size')) + opts('condition', 'Condition', CL.condition) + opts('season', 'Season', CL.season) + opts('holder', 'Held by', uniq('holder'));
+    if (focused) { const s = $(`#clS [data-k="${focused}"]`); if (s) s.focus(); }
+    const rows = all.filter((c) => match(c)).sort((a, b) => b.createdAt - a.createdAt);
+    $('#clC').textContent = `${pcs(sum(rows))} in ${rows.length} ${plural(rows.length, 'set', 'sets')}`;
+    $('#clX').hidden = !Object.keys(F).some((k) => F[k]);
+    $('#clL').innerHTML = rows.length ? '<div class="cl-list sheet">' + rows.map((c) => `<a class="cl" href="#/c/${esc(c.id)}">
+      <span class="cl-n">${fmt(count(c))}<small>${plural(count(c), 'piece', 'pieces')}</small></span>
+      <span><span class="cl-t">${esc(clTitle(c))}</span><br><span class="cl-m">${esc(clWho(c))}</span></span>
+      <span class="cl-m">${c.now === 'expected' ? 'Coming through' : 'With'} <bdi>${esc(c.holder)}</bdi>${c.now === 'expected' && c.expected ? '<br>Expected ' + esc(fmtDate(c.expected)) : ''}</span>
+      <span class="cl-f">${nowPill(c)}<span class="pill">${esc(clName('condition', c.condition))}</span><span class="pill">${esc(clName('season', c.season))}</span>${c.now === 'here' && c.washed !== 'yes' ? '<span class="pill warn">Not washed yet</span>' : ''}</span></a>`).join('') + '</div>'
+      : '<p class="empty-note">No clothes match these filters.</p>';
+  }
+  return { update: render, destroy() {} };
+}
+const nowPill = (c) => `<span class="pill ${c.now === 'here' ? 'sky' : c.now === 'out' ? 'ink' : 'warn'}">${c.now === 'expected' && c.expected && c.expected < todayISO() ? 'Late' : NOW[c.now]}</span>`;
+
+/* Add clothes: one list of types. Tap a type and its number, size and condition open right under it. */
+let clAdd = null;        // what has been filled in so far, kept if you leave the page and come back
+const WINTER = ['jackets', 'sweaters', 'blankets'];
+function clothesAddView() {
+  const A = clAdd || (clAdd = { holder: myName(), phone: '', state: 'here', expected: '', washed: '', group: 'men', lines: [] });
+  let busy = false;
+  const line = (type) => ({ key: uid('k'), group: A.group, type, name: '', size: '', qty: 1, condition: '', season: WINTER.includes(type) ? 'winter' : 'all' });
+  const inGroup = (g) => A.lines.filter((l) => l.group === g);
+  const sum = (l) => l.reduce((t, x) => t + (x.qty || 0), 0);
+  const chips = (k, list) => list.map(([v, n]) => `<button type="button" data-s="${k}" data-v="${v}" aria-pressed="${A[k] === v}">${n}</button>`).join('');
+  main.innerHTML = `<div class="wrap form-wrap"><a class="back" href="#/clothes">Back to clothes</a>
+    <div class="page-head"><h1 class="page-title">Add clothes</h1><p class="page-sub">Tap each thing you have, then set how many, the size and the condition.</p></div>
+    <div class="sheet form ad" id="ad">
+      <div class="ad-2"><div class="field"><label for="a-h">Who is holding them?</label><input id="a-h" type="text" maxlength="40" dir="auto" autocomplete="off" list="a-hs" value="${esc(A.holder)}"><datalist id="a-hs"></datalist><p class="err" id="ae-h" role="alert"></p></div>
+      <div class="field"><label for="a-p">Phone <span class="opt">(optional)</span></label><input id="a-p" type="tel" inputmode="tel" maxlength="20" autocomplete="off" placeholder="01012345678" dir="ltr" value="${esc(A.phone)}"><p class="err" id="ae-p" role="alert"></p></div></div>
+      <h2 class="ad-h" id="ad-w">What do you have?</h2>
+      <div class="ad-tabs" id="a-g" role="group" aria-labelledby="ad-w"></div>
+      <ul class="ad-l" id="a-l"></ul><p class="err" id="ae-l" role="alert"></p>
+      <h2 class="ad-h">For all of them</h2>
+      <div class="ad-2"><div class="field"><span class="lab">Where are they now?</span><div class="pick" id="a-st"></div></div>
+      <div class="field"><span class="lab">Washed and ready?</span><div class="pick" id="a-ws"></div><p class="err" id="ae-w" role="alert"></p></div></div>
+      <div class="field" id="a-xw"><label for="a-x">Expected arrival date <span class="opt">(optional)</span></label><input id="a-x" type="date" value="${esc(A.expected)}"></div>
+    </div>
+    <div class="ad-bar sheet"><span id="a-t" aria-live="polite"></span><button class="btn btn-ink" id="a-save" type="button">Save</button></div></div>`;
+  const err = (k, m) => { $('#ae-' + k).textContent = m || ''; };
+  function lineHTML(l, many) {
+    const ss = sizesFor(l.group, l.type), own = l.size && !ss.includes(l.size);
+    return `<div class="ln" data-k="${l.key}">
+      ${l.type === 'other' ? `<input class="search" data-f="name" type="text" maxlength="30" dir="auto" autocomplete="off" placeholder="What is it? For example, abayas" aria-label="What is it?" value="${esc(l.name)}"><p class="err">${l.bad && l.name.trim().length < 2 ? 'Write what it is.' : ''}</p>` : ''}
+      <div class="ln-r"><span class="ln-n">How many</span><div class="step"><button type="button" data-a="less" aria-label="One less">&minus;</button><input data-f="qty" type="text" inputmode="numeric" autocomplete="off" aria-label="How many" value="${l.qty || ''}"><button type="button" data-a="more" aria-label="One more">+</button></div></div>
+      <div class="ln-r"><span class="ln-n">Size</span><div class="pick">${ss.map((z) => `<button type="button" data-a="size" data-v="${z}" aria-pressed="${l.size === z}">${z}</button>`).join('')}<input class="ln-z" data-f="size" type="text" maxlength="30" dir="auto" autocomplete="off" placeholder="Other size" aria-label="Other size" value="${own ? esc(l.size) : ''}"></div></div>
+      ${l.bad && !l.size.trim() ? '<p class="err">Choose a size, or Mixed.</p>' : ''}
+      <div class="ln-r"><span class="ln-n">Condition</span><div class="pick">${CL.condition.filter(([v]) => l.type !== 'underwear' || v === 'new').map(([v, n]) => `<button type="button" data-a="condition" data-v="${v}" aria-pressed="${l.condition === v}">${n}</button>`).join('')}</div></div>
+      ${l.bad && !l.condition ? '<p class="err">Choose the condition.</p>' : ''}${l.bad && !(l.qty >= 1) ? '<p class="err">Enter how many.</p>' : ''}
+      <div class="ln-r"><span class="ln-n">Season</span><div class="pick">${CL.season.map(([v, n]) => `<button type="button" data-a="season" data-v="${v}" aria-pressed="${l.season === v}">${n}</button>`).join('')}</div></div>
+      ${many ? '<button class="btn-text ln-x" type="button" data-a="drop">Remove this one</button>' : ''}</div>`;
+  }
+  function draw(focus) {
+    $('#a-g').innerHTML = CL.group.map(([g, n]) => { const c = sum(inGroup(g)); return `<button type="button" data-g="${g}" aria-pressed="${A.group === g}">${n}${c ? ` <b>${fmt(c)}</b>` : ''}</button>`; }).join('');
+    $('#a-l').innerHTML = TYPES[A.group].concat('other').map((t) => {
+      const ls = A.lines.filter((l) => l.group === A.group && l.type === t), name = CL.type.find((x) => x[0] === t)[1];
+      return ls.length ? `<li class="ty on"><div class="ty-h"><span class="ty-n">${name}</span><span class="ty-c">${pcs(sum(ls))}</span><button class="btn-text" type="button" data-a="off" data-t="${t}">Remove</button></div>
+          ${ls.map((l) => lineHTML(l, ls.length > 1)).join('')}<button class="btn-text ty-m" type="button" data-a="again" data-t="${t}">${t === 'other' ? 'Add something else too' : 'I also have another size or condition'}</button></li>`
+        : `<li class="ty"><button class="ty-b" type="button" data-a="on" data-t="${t}"><span class="ty-n">${name}</span><span class="ty-p" aria-hidden="true">+</span></button></li>`;
+    }).join('');
+    $('#a-st').innerHTML = chips('state', CL.state); $('#a-ws').innerHTML = chips('washed', CL.washed); $('#a-xw').hidden = A.state !== 'expected';
+    bar(); if (focus) { const f = $(focus); if (f) f.focus({ preventScroll: true }); }
+  }
+  const bar = () => { const n = sum(A.lines); $('#a-t').innerHTML = n ? `<b>${pcs(n)}</b> in ${A.lines.length} ${plural(A.lines.length, 'set', 'sets')}` : 'Nothing added yet'; if (!busy) $('#a-save').disabled = !A.lines.length; };
+  const of = (el) => { const d = el.closest('.ln'); return d && A.lines.find((l) => l.key === d.dataset.k); };
+  $('#ad').addEventListener('click', (e) => {
+    const g = e.target.closest('[data-g]'), s = e.target.closest('[data-s]'), a = e.target.closest('[data-a]');
+    if (busy) return;
+    if (g) { A.group = g.dataset.g; draw(`[data-g="${A.group}"]`); }
+    if (s) { A[s.dataset.s] = s.dataset.v; if (s.dataset.s === 'washed') err('w'); draw(`[data-s="${s.dataset.s}"][data-v="${s.dataset.v}"]`); }
+    if (!a) return;
+    const k = a.dataset.a, t = a.dataset.t, l = of(a); let f = null; err('l');
+    if (k === 'on' || k === 'again') { const n = line(t), prev = A.lines.filter((x) => x.group === A.group && x.type === t).pop(); if (prev) A.lines.splice(A.lines.indexOf(prev) + 1, 0, n); else A.lines.push(n); f = `[data-k="${n.key}"] ${t === 'other' ? '[data-f="name"]' : '[data-a="more"]'}`; }
+    else if (k === 'off') { A.lines = A.lines.filter((x) => !(x.group === A.group && x.type === t)); f = `[data-a="on"][data-t="${t}"]`; }
+    else if (k === 'drop') { A.lines = A.lines.filter((x) => x !== l); f = `[data-a="again"][data-t="${l.type}"]`; }
+    else if (k === 'less' || k === 'more') { l.qty = Math.max(1, Math.min(5000, (l.qty || 0) + (k === 'more' ? 1 : -1))); f = `[data-k="${l.key}"] [data-a="${k}"]`; }
+    else { l[k] = a.dataset.v; f = `[data-k="${l.key}"] [data-a="${k}"][data-v="${a.dataset.v}"]`; }
+    draw(f);
+  });
+  $('#ad').addEventListener('input', (e) => {
+    const k = e.target.dataset.f, l = k && of(e.target);
+    if (l) {
+      if (k === 'qty') { l.qty = Math.min(5000, Number(toLatin(e.target.value).replace(/\D/g, '')) || 0); const c = e.target.closest('.ty'); $('.ty-c', c).textContent = pcs(sum(A.lines.filter((x) => x.group === l.group && x.type === l.type))); const b = $(`[data-g="${A.group}"]`); b.innerHTML = clName('group', A.group) + ' <b>' + fmt(sum(inGroup(A.group))) + '</b>'; bar(); }
+      else { l[k] = e.target.value; if (k === 'size') $$('[data-a="size"]', e.target.parentNode).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.v === l.size))); }
+    }
+    if (e.target.id === 'a-h') { A.holder = e.target.value; err('h'); const m = S.clothes.find((c) => c.holder === A.holder.trim() && c.phone); if (m && !A.phone) { A.phone = m.phone; $('#a-p').value = m.phone; } }
+    if (e.target.id === 'a-p') { A.phone = e.target.value; err('p'); }
+    if (e.target.id === 'a-x') A.expected = e.target.value;
+  });
+  async function save() {
+    if (busy || !A.lines.length) return;
+    let first = null; const dg = toLatin(A.phone).replace(/\D/g, '');
+    if (A.holder.trim().length < 2) { err('h', 'Add the name of the person holding them.'); first = '#a-h'; }
+    if (A.phone.trim() && (dg.length < 7 || dg.length > 15)) { err('p', 'Enter a valid number, for example 01012345678.'); first = first || '#a-p'; }
+    const bad = A.lines.filter((l) => { l.bad = !(l.qty >= 1) || !l.size.trim() || !l.condition || (l.type === 'other' && l.name.trim().length < 2); return l.bad; });
+    if (bad.length) {
+      if (!bad.some((l) => l.group === A.group)) A.group = bad[0].group;
+      draw(); err('l', `${bad.length} ${plural(bad.length, 'thing still needs', 'things still need')} a detail. Look for the red text.`);
+      const b = bad.find((l) => l.group === A.group); first = first || `[data-k="${b.key}"] ${b.type === 'other' && b.name.trim().length < 2 ? '[data-f="name"]' : !(b.qty >= 1) ? '[data-f="qty"]' : !b.size.trim() ? '[data-a="size"]' : '[data-a="condition"]'}`;
+    }
+    if (!A.washed) { err('w', 'Choose yes or no.'); first = first || '[data-s="washed"]'; }
+    if (first) { const f = $(first); f.focus({ preventScroll: true }); f.scrollIntoView({ block: 'center' }); return; }
+    const shared = { holder: A.holder.trim(), phone: toLatin(A.phone.trim()), state: A.state, expected: A.state === 'expected' ? A.expected : '', washed: A.washed };
+    const all = A.lines.length, n = sum(A.lines), t0 = Date.now(), btn = $('#a-save');
+    busy = true; btn.disabled = true;
+    while (A.lines.length) {
+      const l = A.lines[0];
+      btn.textContent = all > 1 ? `Saving ${all - A.lines.length + 1} of ${all}\u2026` : 'Saving\u2026';
+      /* the id stays with the line, so trying again after a lost connection never records it twice */
+      if (!l.id) { l.id = uid('c'); l.at = t0 - (all - A.lines.length); }
+      const ok = await safe(() => S.backend.saveClothes(Object.assign({ id: l.id, group: l.group, type: l.type === 'other' ? l.name.trim() : l.type, size: l.size.trim(), qty: l.qty, condition: l.condition, season: l.season, createdAt: l.at }, shared)));
+      if (ok) addOwn(l.id);
+      if (!ok) { busy = false; if (btn.isConnected) { btn.textContent = 'Save'; draw(); } return; }
+      A.lines.shift();
+    }
+    if (!myName()) setMyName(A.holder.trim());
+    clAdd = null; toast(pcs(n) + ' added.');
+    if (btn.isConnected) navigate('/clothes');
+  }
+  $('#a-save').addEventListener('click', save);
+  draw(); slider($('#a-g'));
+  return { update() { if (S.ready) $('#a-hs').innerHTML = [...new Set(S.clothes.map((c) => c.holder).filter(Boolean))].map((h) => `<option value="${esc(h)}">`).join(''); }, destroy() {} };
+}
+
+function clothesFormView(editId) {
+  const back = '#/c/' + esc(editId);
+  const V = { group: '', type: '', condition: '', season: '', washed: '', state: 'here' };
+  let filled = false;
+  const pick = (k, label) => `<div class="field"><span class="lab" id="l-${k}">${label}</span><div class="pick" data-k="${k}" role="group" aria-labelledby="l-${k}">${CL[k].map(([v, n]) => `<button type="button" data-v="${v}" aria-pressed="${V[k] === v}">${n}</button>`).join('')}</div><p class="err" id="e-${k}" role="alert"></p></div>`;
+  main.innerHTML = `<div class="wrap form-wrap"><a class="back" href="${back}">Back to clothes set</a>
+    <div class="page-head"><h1 class="page-title">Edit clothes</h1><p class="page-sub">Changes apply to this set only.</p></div>
+    <div class="sheet form" id="cf">
+      <div class="field"><label for="c-holder">Who is holding them?</label><input id="c-holder" type="text" maxlength="40" dir="auto" autocomplete="off" list="c-holders"><datalist id="c-holders"></datalist><p class="err" id="e-holder" role="alert"></p></div>
+      <div class="field"><label for="c-phone">Their phone or WhatsApp <span class="opt">(optional)</span></label><input id="c-phone" type="tel" inputmode="tel" maxlength="20" autocomplete="off" placeholder="01012345678" dir="ltr"><p class="err" id="e-phone" role="alert"></p></div>
+      ${pick('state', 'Where are they now?')}
+      <div class="field" id="c-expW" hidden><label for="c-exp">Expected arrival date <span class="opt">(optional)</span></label><input id="c-exp" type="date"></div>
+      ${pick('group', 'Who are they for?')}
+      <div class="field"><span class="lab" id="l-type">Type</span><p class="help" id="c-typeH">Choose who they are for first.</p><div class="pick" data-k="type" id="c-types" role="group" aria-labelledby="l-type"></div>
+        <input id="c-other" type="text" maxlength="30" dir="auto" autocomplete="off" placeholder="Write the type" aria-label="Write the type" hidden><p class="err" id="e-type" role="alert"></p></div>
+      <div class="field"><label for="c-size">Size</label><div class="pick" id="c-sizes" role="group" aria-label="Common sizes"></div><input id="c-size" type="text" maxlength="30" dir="auto" autocomplete="off" placeholder="Pick one or type it"><p class="err" id="e-size" role="alert"></p></div>
+      <div class="field"><label for="c-qty">How many pieces?</label><div class="step"><button type="button" data-d="-1" aria-label="One less">&minus;</button><input id="c-qty" type="text" inputmode="numeric" value="1" autocomplete="off"><button type="button" data-d="1" aria-label="One more">+</button></div><p class="err" id="e-qty" role="alert"></p></div>
+      ${pick('condition', 'Condition')}${pick('season', 'Season')}${pick('washed', 'Washed and ready?')}
+      <div class="form-actions"><button class="btn btn-sky" id="c-save" type="button">Save changes</button><a class="btn-text" href="${back}">Cancel</a></div>
+    </div></div>`;
+  const size = $('#c-size'), qty = $('#c-qty'), holder = $('#c-holder'), phone = $('#c-phone');
+  const num = () => Number(toLatin(qty.value).replace(/\D/g, '')) || 0;
+  const err = (k, m) => { const e = $('#e-' + k); if (e) e.textContent = m || ''; };
+  const sizes = () => { $('#c-sizes').innerHTML = V.group || V.type ? sizesFor(V.group, V.type).map((z) => `<button type="button" data-z="${z}" aria-pressed="${size.value === z}">${z}</button>`).join('') : ''; };
+  const other = $('#c-other');
+  let kept = '';                                   // an older set keeps its type even if its group no longer lists it
+  const types = () => {
+    const l = V.group ? TYPES[V.group].slice() : []; if (kept && V.group && !l.includes(kept)) l.push(kept);
+    if (V.type && V.type !== 'other' && !l.includes(V.type)) V.type = '';
+    $('#c-typeH').hidden = !!V.group;
+    $('#c-types').innerHTML = (V.group ? l.concat('other') : []).map((t) => `<button type="button" data-v="${t}" aria-pressed="false">${CL.type.find((x) => x[0] === t)[1]}</button>`).join('');
+    other.hidden = V.type !== 'other';
+  };
+  other.addEventListener('input', () => err('type'));
+  const draw = () => { types(); $$('#cf .pick[data-k]').forEach((p) => $$('button', p).forEach((b) => b.setAttribute('aria-pressed', String(V[p.dataset.k] === b.dataset.v)))); $('#c-expW').hidden = V.state !== 'expected'; sizes(); };
+  $('#cf').addEventListener('click', (e) => {
+    const v = e.target.closest('[data-v]'), z = e.target.closest('[data-z]'), d = e.target.closest('[data-d]');
+    if (v) { const k = v.closest('[data-k]').dataset.k; V[k] = v.dataset.v; err(k); draw(); const nb = $(`#cf [data-k="${k}"] [data-v="${V[k]}"]`); if (nb) nb.focus(); if (k === 'type' && V.type === 'other') other.focus(); }
+    if (z) { size.value = z.dataset.z; err('size'); sizes(); const b = $(`#c-sizes [data-z="${z.dataset.z}"]`); if (b) b.focus(); }
+    if (d) { qty.value = Math.max(1, Math.min(5000, num() + Number(d.dataset.d))); err('qty'); }
+  });
+  size.addEventListener('input', () => { err('size'); sizes(); }); qty.addEventListener('input', () => err('qty')); phone.addEventListener('input', () => err('phone'));
+  holder.addEventListener('input', () => { err('holder'); const m = S.clothes.find((c) => c.holder === holder.value.trim() && c.phone); if (m && !phone.value) phone.value = m.phone; });
+  /* checks the fields; returns the first one to fix */
+  const check = (keys) => {
+    let first = null; const bad = (k, m, el) => { err(k, m); if (!first) first = el || $(`#cf [data-k="${k}"] button`); };
+    const old = S.clothes.find((c) => c.id === editId), n = num(), dg = toLatin(phone.value).replace(/\D/g, '');
+    const T = {
+      holder() { if (holder.value.trim().length < 2) bad('holder', 'Add the name of the person holding them.', holder); },
+      phone() { if (phone.value.trim() && (dg.length < 7 || dg.length > 15)) bad('phone', 'Enter a valid number, for example 01012345678.', phone); },
+      group() { if (!V.group) bad('group', 'Choose who the clothes are for.'); },
+      type() {
+        if (!V.type) bad('type', V.group ? 'Choose the type.' : 'Choose who they are for, then the type.', V.group ? null : $('#cf [data-k="group"] button'));
+        else if (V.type === 'other' && other.value.trim().length < 2) bad('type', 'Write what the clothes are.', other);
+      },
+      size() { if (!size.value.trim()) bad('size', 'Pick a size, or Mixed.', size); },
+      qty() {
+        if (!(n >= 1 && n <= 5000)) bad('qty', 'Enter a number from 1 to 5,000.', qty);
+        else if (old && n < old.given) bad('qty', `${pcs(old.given)} from this set were already handed out, so it can't be less than that.`, qty);
+      },
+      condition() { if (!V.condition) bad('condition', 'Choose the condition.'); else if (V.type === 'underwear' && V.condition !== 'new') bad('condition', 'Underwear can only be recorded when it is new.'); },
+      season() { if (!V.season) bad('season', 'Choose the season.'); },
+      washed() { if (!V.washed) bad('washed', 'Choose yes or no.'); },
+    };
+    keys.forEach((k) => { err(k); T[k](); });
+    return first;
+  };
+  const SHARED = ['holder', 'phone'], ITEM = ['group', 'type', 'size', 'qty', 'condition', 'season', 'washed'];
+  const item = () => ({ group: V.group, type: V.type === 'other' ? other.value.trim() : V.type, size: size.value.trim(), qty: num(), condition: V.condition, season: V.season, washed: V.washed });
+  async function save() {
+    const f = check(SHARED.concat(ITEM)); if (f) { f.focus(); return; }
+    const old = S.clothes.find((c) => c.id === editId), btn = $('#c-save'); btn.disabled = true;
+    const ok = await safe(() => S.backend.saveClothes(Object.assign({ id: editId, createdAt: old ? old.createdAt : Date.now() }, item(),
+      { state: V.state, expected: V.state === 'expected' ? $('#c-exp').value : '', holder: holder.value.trim(), phone: toLatin(phone.value.trim()) })));
+    btn.disabled = false; if (ok) { toast('Changes saved.'); navigate('/c/' + editId); }
+  }
+  $('#c-save').addEventListener('click', save);
+  draw();
+  return {
+    update() {
+      if (!S.ready) return;
+      $('#c-holders').innerHTML = [...new Set(S.clothes.map((c) => c.holder).filter(Boolean))].map((h) => `<option value="${esc(h)}">`).join('');
+      if (filled) return;
+      filled = true;
+      const c = S.clothes.find((x) => x.id === editId); if (!c) { navigate('/clothes'); return; }
+      Object.keys(V).forEach((k) => { V[k] = c[k] || V[k]; }); if (!CL.condition.some((x) => x[0] === V.condition)) V.condition = ''; if (isType(c.type)) kept = c.type; else { V.type = 'other'; other.value = c.type === 'other' ? '' : c.type; } size.value = c.size; qty.value = c.qty; holder.value = c.holder; phone.value = c.phone || ''; $('#c-exp').value = c.expected || ''; draw();
+    }, destroy() {},
+  };
+}
+
+function clothesDetailView(id) {
+  let sig = '', n = 1, rid = '';
+  function update() {
+    if (!S.ready) { main.innerHTML = '<div class="wrap loading">Loading clothes\u2026</div>'; return; }
+    const c = S.clothes.find((x) => x.id === id);
+    if (!c) { main.innerHTML = `<div class="wrap"><a class="back" href="#/clothes">Back to clothes</a><div class="lead-empty"><h2>This set isn't here.</h2><p>It may have been deleted. Deleted sets can be restored from Database, in Trash.</p></div></div>`; sig = ''; return; }
+    const can = canEdit(c), hs = S.handouts.filter((h) => h.cid === id).sort((a, b) => b.ts - a.ts);
+    const next = JSON.stringify([c, hs, can, S.items.map((i) => i.id + i.title)]);
+    if (next === sig) return; sig = next;
+    n = Math.max(1, Math.min(n, c.remaining));
+    const reqName = (r) => { const i = S.byId.get(r); return i ? i.title + ' (' + i.name + ')' : 'a deleted request'; };
+    const give = !can ? '' : c.now === 'expected' ? `<h2>These have not arrived yet</h2><p class="note">Mark them as arrived when ${esc(c.holder)} has them. Then you can hand them out.</p><button class="btn btn-sky" id="cArr" type="button">Mark as arrived</button>`
+      : c.now === 'out' ? '<h2>All handed out</h2><p class="note">Every piece in this set has been given away.</p>'
+      : `<h2>Hand out</h2><p class="note">${pcs(c.remaining)} left in this set.</p>
+        <div class="field"><label for="hQ">How many?</label><div class="step"><button type="button" data-d="-1" aria-label="One less">&minus;</button><input id="hQ" type="text" inputmode="numeric" value="${n}" autocomplete="off"><button type="button" data-d="1" aria-label="One more">+</button><button type="button" class="all" data-all>All ${fmt(c.remaining)}</button></div><p class="err" id="hE" role="alert"></p></div>
+        <div class="field"><label for="hR">Link to a request <span class="opt">(optional)</span></label><select class="sel" id="hR"><option value="">Someone not in the app</option>${S.items.slice().sort((a, b) => b.createdAt - a.createdAt).map((i) => `<option value="${esc(i.id)}"${rid === i.id ? ' selected' : ''}>${esc(i.title)} (${esc(i.name)})</option>`).join('')}</select><p class="help">The request will then show that they received these clothes.</p></div>
+        <button class="btn btn-sky" id="hB" type="button">Record hand-out</button>`;
+    main.innerHTML = `<div class="wrap c-wrap"><a class="back" href="#/clothes">Back to clothes</a>
+      <h1>${esc(clTitle(c))}</h1><p class="c-sub">${esc(clWho(c))}</p><p class="cl-f" style="margin-top:.7rem">${nowPill(c)}</p>
+      <dl class="facts sheet"><div><dt>Left</dt><dd>${fmt(c.remaining)} of ${fmt(c.qty)}</dd></div><div><dt>Condition</dt><dd>${esc(clName('condition', c.condition))}</dd></div><div><dt>Season</dt><dd>${esc(clName('season', c.season))}</dd></div>
+        <div><dt>Washed and ready</dt><dd>${c.washed === 'yes' ? 'Yes' : 'No'}</dd></div><div><dt>${c.now === 'expected' ? 'Coming through' : 'Held by'}</dt><dd><bdi>${esc(c.holder)}</bdi></dd></div>
+        ${c.now === 'expected' ? `<div><dt>Expected</dt><dd>${c.expected ? esc(fmtDate(c.expected)) : 'No date yet'}</dd></div>` : `<div><dt>Added</dt><dd>${esc(fmtTs(c.createdAt))}</dd></div>`}</dl>
+      ${c.phone ? `<div class="owner-a"><a class="btn btn-line btn-sm" href="https://wa.me/${waNumber(c.phone)}" target="_blank" rel="noopener">Message ${esc(c.holder)}</a><a class="btn btn-line btn-sm" href="tel:${esc(c.phone.replace(/[^\d+]/g, ''))}">Call</a></div><br>` : ''}
+      ${give || hs.length ? `<section class="sheet give" id="hand">${give}${hs.length ? `<div class="hist"><h3>Handed out so far</h3><ul>${hs.map((h) => `<li><span><b>${pcs(h.qty)}</b> on ${esc(fmtTs(h.ts))}${h.rid ? '<br>To ' + (S.byId.get(h.rid) ? `<a href="#/r/${esc(h.rid)}" dir="auto">${esc(reqName(h.rid))}</a>` : 'a deleted request') : ''}</span>${can ? `<button class="btn-text" type="button" data-undo="${esc(h.id)}">Undo</button>` : ''}</li>`).join('')}</ul></div>` : ''}</section>` : ''}
+      ${can ? `<div class="tools" style="margin-bottom:3rem"><a class="btn btn-sm tool-btn" href="#/clothes/edit/${esc(id)}">Edit</a>${c.now === 'here' ? '<button class="btn btn-sm tool-btn" id="cRes" type="button">Reserve</button>' : c.now === 'reserved' ? '<button class="btn btn-sm tool-btn" id="cRes" type="button">Remove reservation</button>' : ''}<button class="btn btn-sm tool-btn tool-danger" id="cDel" type="button">Delete</button></div>` : ''}</div>`;
+    const base = S.rawClothes.find((x) => x.id === id);
+    const set = async (o, msg) => { if (await safe(() => S.backend.saveClothes(Object.assign({}, base, o)))) toast(msg); };
+    const on = (s, f) => { const b = $(s); if (b) b.onclick = f; };
+    on('#cArr', () => set({ state: 'here', expected: '' }, 'Marked as arrived.'));
+    on('#cRes', () => set({ state: c.now === 'here' ? 'reserved' : 'here' }, c.now === 'here' ? 'Reserved.' : 'Reservation removed.'));
+    on('#cDel', async () => { if (await ask({ title: 'Delete this set?', body: 'It moves to Trash. You can restore it from Database at any time.', ok: 'Delete', cancel: 'Keep it', danger: true }) && await safe(() => S.backend.removeClothes(id))) { toast('Moved to Trash.'); navigate('/clothes'); } });
+    const hq = $('#hQ'), val = () => Number(toLatin(hq.value).replace(/\D/g, '')) || 0;
+    if (hq) {
+      hq.oninput = () => { n = val(); $('#hE').textContent = ''; };
+      $('#hR').onchange = (e) => { rid = e.target.value; };
+      $('#hB').onclick = async () => {
+        const q = val();
+        if (!(q >= 1 && q <= c.remaining)) { $('#hE').textContent = `Enter a number from 1 to ${fmt(c.remaining)}.`; hq.focus(); return; }
+        $('#hB').disabled = true;
+        const ok = await safe(() => S.backend.addHandout({ id: uid('h'), cid: id, qty: q, rid, ts: Date.now() }));
+        const b = $('#hB'); if (b) b.disabled = false;
+        if (ok) { toast(pcs(q) + ' handed out.'); rid = ''; n = 1; sig = ''; update(); }
+      };
+    }
+    const hand = $('#hand');
+    if (hand) hand.onclick = async (e) => {
+      const d = e.target.closest('[data-d]'), u = e.target.closest('[data-undo]');
+      if (d) { hq.value = n = Math.max(1, Math.min(c.remaining, val() + Number(d.dataset.d))); $('#hE').textContent = ''; }
+      if (e.target.closest('[data-all]')) { hq.value = n = c.remaining; $('#hE').textContent = ''; }
+      if (u && await ask({ title: 'Undo this hand-out?', body: 'The pieces go back to the set.', ok: 'Undo hand-out' }) && await safe(() => S.backend.removeHandout(u.dataset.undo))) toast('Hand-out undone.');
+    };
+  }
+  return { update, destroy() {} };
+}
+
+/* ---------- Database: everything in tables, plus trash, backup and people ---------- */
+/* The lock hides the page on a shared screen. Who can reach the data itself is decided by the sign-in, not by this. */
+let dbOpen = false;
+async function lockHash(pw) {
+  const e = new TextEncoder(), k = await crypto.subtle.importKey('raw', e.encode(pw.normalize('NFKC')), 'PBKDF2', false, ['deriveBits']);
+  const b = await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt: e.encode('alasdiqa-database'), iterations: 310000 }, k, 256);
+  return Array.from(new Uint8Array(b), (x) => x.toString(16).padStart(2, '0')).join('');
+}
+function lockView() {
+  if (S.kind === 'firebase') {
+    main.innerHTML = '<div class="wrap"><section class="gate sheet"><h1>Admin only</h1><p>Sign in with the admin\'s Google account to open the database.</p><button class="btn btn-ink" id="lkG" type="button">Sign in with Google</button></section></div>';
+    $('#lkG').onclick = () => FB.signIn(); return { update() {}, destroy() {} };
+  }
+  let wrong = 0;
+  main.innerHTML = `<div class="wrap"><section class="gate sheet"><h1>Database is locked</h1><p>Enter the password to open it.</p>
+    <input class="search" id="lkP" type="password" autocomplete="off" aria-label="Password" style="margin-top:1.2rem"><p class="err" id="lkE" role="alert"></p><button class="btn btn-ink" id="lkB" type="button">Open</button></section></div>`;
+  const inp = $('#lkP'), btn = $('#lkB');
+  const go = async () => {
+    if (!inp.value || btn.disabled) { inp.focus(); return; }
+    btn.disabled = true; const m = await checkPass(inp.value);
+    if (!m) { dbOpen = true; adminUI(); route(); return; }
+    wrong++; inp.value = ''; $('#lkE').textContent = m;
+    await later(Math.min(8000, wrong * 700)); btn.disabled = false; inp.focus();
+  };
+  btn.onclick = go; inp.onkeydown = (e) => { if (e.key === 'Enter') go(); }; inp.oninput = () => { $('#lkE').textContent = ''; }; inp.focus({ preventScroll: true });
+  return { update() {}, destroy() {} };
+}
+function databaseView() {
+  if (dbLocked() && !dbOpen) return lockView();
+  let tab = 'requests', q = '', pick = new Set(), sel = new Set(), sort = null, desc = false;
+  const C = (t, v, o = {}) => Object.assign({ t, v }, o), num = { num: true }, nw = { nw: true };
+  const T = {
+    requests: { name: 'Requests', rows: () => S.items, link: (r) => '#/r/' + r.id, filters: [['Open', (r) => !r.done], ['Completed', (r) => r.done]], first: [3, true],
+      cols: [C('Request', (r) => r.title), C('Person', (r) => r.name), C('Case owner', (r) => r.owner || ''), C('Date', (r) => r.date || '', nw), C('Goal (EGP)', (r) => r.target, num), C('Raised (EGP)', (r) => r.raised, num), C('Left (EGP)', (r) => r.remaining, num), C('Funded %', (r) => r.pct, num), C('Status', (r) => (r.done ? 'Completed' : 'Open')), C('Phone', (r) => r.phone || '', { nw: true, text: true }), C('Description', (r) => r.desc || '')] },
+    clothes: { name: 'Clothes', rows: () => S.clothes, link: (c) => '#/c/' + c.id, filters: Object.keys(NOW).map((k) => [NOW[k], (c) => c.now === k]), first: [13, true],
+      cols: [C('Type', clTitle), C('Group', (c) => clName('group', c.group)), C('Size', (c) => c.size, { nw: true, text: true }), C('Left', (c) => c.remaining, num), C('Handed out', (c) => c.given, num), C('Total', (c) => c.qty, num), C('Condition', (c) => clName('condition', c.condition)), C('Season', (c) => clName('season', c.season)), C('Washed', (c) => (c.washed === 'yes' ? 'Yes' : 'No')), C('Held by', (c) => c.holder), C('Status', (c) => NOW[c.now]), C('Expected', (c) => c.expected || '', nw), C('Phone', (c) => c.phone || '', { nw: true, text: true }), C('Added', (c) => isoFromDate(new Date(c.createdAt)), nw)] },
+    handouts: { name: 'Hand-outs', rows: () => S.handouts, link: (h) => '#/c/' + h.cid, filters: [['Linked to a request', (h) => !!h.rid], ['Not linked', (h) => !h.rid]], first: [0, true],
+      cols: [C('Date', (h) => isoFromDate(new Date(h.ts)), nw), C('Clothes', (h) => { const c = S.clothes.find((x) => x.id === h.cid); return c ? clTitle(c) + ', ' + clWho(c) : 'Deleted set'; }), C('Pieces', (h) => h.qty, num), C('Received by', (h) => { const i = S.byId.get(h.rid); return i ? i.title + ' (' + i.name + ')' : h.rid ? 'Deleted request' : 'Not in the app'; })] },
+  };
+  T.meals = { name: 'Meals', rows: () => S.meals, link: (m) => '#/m/' + m.id, filters: [['Open', (m) => !m.done], ['Funded', (m) => m.done]], first: [1, true],
+    cols: [C('Table', (m) => m.title), C('Date', (m) => m.date || '', nw), C('Place', (m) => m.place || ''), C('Meals', (m) => m.count, num), C('Price (EGP)', (m) => m.price, num), C('Funded meals', (m) => m.booked, num), C('Left', (m) => m.left, num), C('Raised (EGP)', (m) => m.raised, num), C('Status', (m) => (m.done ? 'Funded' : 'Open')), C('Contact', (m) => m.contact || ''), C('Phone', (m) => m.phone || '', { nw: true, text: true })] };
+  const gave = () => S.gifts.map((g) => { const i = S.byId.get(g.rid); return { id: g.id, k: 'g', ts: Number(g.ts) || 0, name: S.names[g.id] || '', what: i ? i.title : 'Deleted request', amount: Number(g.amount) || 0, n: '', to: '#/r/' + g.rid }; })
+    .concat(S.mealgifts.map((g) => { const m = S.meals.find((x) => x.id === g.mid); return { id: g.id, k: 'm', ts: Number(g.ts) || 0, name: S.names[g.id] || '', what: m ? m.title : 'Deleted table', amount: g.amount, n: String(g.n), to: '#/m/' + g.mid }; }));
+  T.all = { name: 'Full record', rows: () => S.items.map((i) => ({ id: i.id, col: 'requests', s: i.done ? 'Completed' : 'Requests', k: i.done ? 'done' : 'open', t: i.title, who: i.name, st: i.done ? 'Completed' : 'Open', q: egp(i.raised) + ' of ' + egp(i.target), d: i.date || '', p: i.phone || '', to: '#/r/' + i.id }))
+    .concat(S.clothes.map((c) => ({ id: c.id, col: 'clothes', s: 'Clothes', k: 'clothes', t: clTitle(c) + ', ' + clWho(c), own: isType(c.type), who: c.holder, st: NOW[c.now], q: fmt(c.remaining) + ' of ' + pcs(c.qty), d: isoFromDate(new Date(c.createdAt)), p: c.phone || '', to: '#/c/' + c.id })))
+    .concat(S.meals.map((m) => ({ id: m.id, col: 'meals', s: 'Meals', k: 'meals', t: m.title, who: m.contact || '', st: m.done ? 'Funded' : 'Open', q: fmt(m.booked) + ' of ' + meals(m.count), d: m.date || '', p: m.phone || '', to: '#/m/' + m.id }))),
+    link: (x) => x.to, filters: [['Requests', (x) => x.k === 'open', 'open'], ['Completed', (x) => x.k === 'done', 'done'], ['Clothes', (x) => x.k === 'clothes', 'clothes'], ['Meals', (x) => x.k === 'meals', 'meals']], first: [5, true],
+    cols: [C('Title', (x) => x.t, { under: (x) => x.who }), C('Section', (x) => x.s, { nw: true, html: (x) => `<span class="sec ${x.k}">${x.s}</span>` }), C('Person', (x) => x.who, { file: true }), C('Status', (x) => x.st), C('How much', (x) => x.q, nw), C('Date', (x) => x.d, nw), C('Phone', (x) => x.p, { nw: true, text: true })] };
+  T.gavem = { name: 'Contributions', rows: () => gave().filter((g) => g.k === 'm'), link: (g) => g.to, filters: [], first: [3, true],
+    cols: [C('Name', (g) => g.name || 'No name'), C('Given to', (g) => g.what), C('Amount (EGP)', (g) => g.amount, num), C('Date', (g) => isoFromDate(new Date(g.ts)), nw), C('Number of meals', (g) => g.n, nw), C('', (g) => g.k + ':' + g.id, { act: true })] };
+  T.gave = { name: 'Contributions', rows: () => gave().filter((g) => g.k === 'g'), link: (g) => g.to, filters: [], first: [3, true],
+    cols: [C('Name', (g) => g.name || 'No name'), C('Given to', (g) => g.what), C('Amount (EGP)', (g) => g.amount, num), C('Date', (g) => isoFromDate(new Date(g.ts)), nw), C('', (g) => g.k + ':' + g.id, { act: true })] };
+  const live = () => {
+    const t = T[tab], nq = norm(q), fs = t.filters.filter((x) => pick.has(x[0])), [s, d] = sort === null ? t.first : [sort, desc];
+    return t.rows().filter((r) => (!fs.length || fs.some((f) => f[1](r))) && (!nq || norm(t.cols.map((c) => { const v = String(c.v(r)); return v + ' ' + tr(v, true); }).join(' ')).includes(nq))).sort((a, b) => { const x = t.cols[s].v(a), y = t.cols[s].v(b); return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y), undefined, { numeric: true })) * (d ? -1 : 1); });
+  };
+  const GROUPS = [['requests', 'gave'], ['clothes', 'handouts'], ['meals', 'gavem'], ['all'], ['trash']];
+  const tabName = (k) => (k === 'trash' ? 'Trash' + (S.trash.length ? ' (' + S.trash.length + ')' : '') : T[k].name);
+  const drawTabs = () => {
+    const g = GROUPS.find((x) => x.includes(tab)), btn = (k, on) => `<button type="button" role="tab" data-t="${k}" aria-selected="${on}">${tabName(k)}</button>`;
+    const a = GROUPS.map((x) => btn(x[0], x === g)).join(''), b = g.length > 1 ? g.map((k) => btn(k, k === tab)).join('') : '';
+    if ($('#dbT')._h !== a + LANG) { $('#dbT').innerHTML = a; $('#dbT')._h = a + LANG; } if ($('#dbU')._h !== b + LANG) { $('#dbU').innerHTML = b; $('#dbU')._h = b + LANG; } $('#dbU').hidden = !b;
+  };
+  main.innerHTML = `<div class="wrap"><div class="bp-head"><h1 class="page-title">Database</h1><p class="bp-sub">All the records in one place. Tap a column name to sort.</p>${dbLocked() ? '<button class="btn btn-line btn-sm" id="dbL" type="button" style="margin-top:.9rem">Lock this page</button>' : ''}</div>
+    <div class="db-tabs" id="dbT" role="tablist"></div><div class="sub" id="dbU" role="tablist"></div><section class="db sheet" id="dbB"></section><section class="safe-box sheet" id="dbS"></section></div>`;
+  $('#dbT').onclick = $('#dbU').onclick = (e) => { const b = e.target.closest('[data-t]'); if (!b) return; tab = b.dataset.t; q = ''; pick = new Set(); sel = new Set(); sort = null; const sub = e.currentTarget.id; shell(); $(`#${sub} [data-t="${tab}"]`).focus(); };
+  if ($('#dbL')) $('#dbL').onclick = () => { dbOpen = false; S.adminPw = ''; S.names = {}; adminUI(); route(); };
+  function shell() {
+    drawTabs();
+    const box = $('#dbB');
+    if (!T[tab]) { box.innerHTML = '<div id="dbR"></div>'; rows(); return; }
+    box.innerHTML = `<div class="db-bar"><input class="search" id="dbQ" type="search" placeholder="Search this table" aria-label="Search this table" autocomplete="off" dir="auto"><button class="btn btn-edge btn-sm" id="dbX" type="button">Download for Excel</button></div><div class="db-chips" id="dbF" role="group" aria-label="Filter"${T[tab].filters.length ? '' : ' hidden'}></div><div class="db-sel" id="dbA" hidden></div><div id="dbR"></div>`;
+    $('#dbQ').oninput = (e) => { q = e.target.value; rows(); };
+    $('#dbF').onclick = (e) => { const b = e.target.closest('[data-f]'); if (!b) return; const k = b.dataset.f; if (!k) pick.clear(); else if (pick.has(k)) pick.delete(k); else pick.add(k); sel.clear(); rows(); };
+    $('#dbX').onclick = () => download();
+    $('#dbA').onclick = async (e) => {
+      const b = e.target.closest('[data-do]'); if (!b) return; const list = T[tab].rows().filter((r) => sel.has(r.id));
+      if (b.dataset.do === 'none') { sel.clear(); rows(); }
+      if (b.dataset.do === 'file') download(list);
+      if (b.dataset.do === 'del' && await ask({ title: 'Delete what you selected?', body: 'They move to Trash. You can restore them at any time.', ok: 'Delete', cancel: 'Keep them', danger: true })) {
+        b.disabled = true; let n = 0;
+        for (const r of list) { const c = r.col || tab, f = { requests: 'removeRequest', clothes: 'removeClothes', meals: 'removeMeal' }[c]; if (!(await safe(() => S.backend[f](r.id)))) break; sel.delete(r.id); n++; }
+        if (n) toast('Moved to Trash.'); rows();
+      }
+    };
+    rows();
+  }
+  /* the filter buttons with their counts, and what can be done with the selected rows */
+  function tools() {
+    const t = T[tab], F = $('#dbF'), A = $('#dbA'); if (!t || !F) return; const all = t.rows();
+    const set = (el, h) => { if (el._h !== h + LANG) { el.innerHTML = h; el._h = h + LANG; } };
+    set(F, `<button type="button" data-f="" aria-pressed="${!pick.size}">All <b>${fmt(all.length)}</b></button>` + t.filters.map(([n, f, k]) => `<button type="button" data-f="${n}" aria-pressed="${pick.has(n)}">${k ? `<i class="dot ${k}"></i>` : ''}<span>${n}</span> <b>${fmt(all.filter(f).length)}</b></button>`).join(''));
+    const ids = new Set(all.map((r) => r.id)); sel.forEach((x) => { if (!ids.has(x)) sel.delete(x); });
+    A.hidden = !sel.size;
+    set(A, sel.size ? `<b>${fmt(sel.size)} selected</b><button class="btn btn-ink btn-sm" type="button" data-do="file">Download selected</button>${['requests', 'clothes', 'meals', 'all'].includes(tab) ? '<button class="btn btn-edge btn-sm db-del" type="button" data-do="del">Delete selected</button>' : ''}<button class="btn-text" type="button" data-do="none">Clear selection</button>` : '');
+  }
+  function rows() {
+    const R = $('#dbR'); if (!R) return;
+    if (S.ready) tools();
+    if (!S.ready) { R.innerHTML = '<p class="db-empty">Loading\u2026</p>'; return; }
+    if (tab === 'trash') {
+      R.innerHTML = S.trash.length ? `<div class="db-scroll"><table><thead><tr>${['Item', 'Details', 'Deleted', ''].map((h) => `<th><button type="button" disabled>${h}</button></th>`).join('')}</tr></thead><tbody>${S.trash.map((x) => `<tr><td><b dir="auto"${x.col === 'clothes' ? '' : ' translate="no"'}>${esc(x.title)}</b></td><td>${esc(x.info)}</td><td class="nw">${esc(fmtTs(x.at))}</td><td>${S.canWrite && (x.col !== 'meals' || isAdmin()) ? `<button class="btn btn-edge btn-sm" type="button" data-c="${x.col}" data-id="${esc(x.id)}">Restore</button>` : ''}</td></tr>`).join('')}</tbody></table></div><p class="db-foot">Nothing here is erased. Restore brings an item back exactly as it was.</p>` : '<p class="db-empty">Trash is empty. Anything you delete will wait here, and you can bring it back.</p>';
+      R.onclick = async (e) => { const b = e.target.closest('[data-c]'); if (b && await safe(() => S.backend.restore(b.dataset.c, b.dataset.id))) toast('Restored.'); };
+      return;
+    }
+    const t = T[tab], list = live(), [s, d] = sort === null ? t.first : [sort, desc], nameOf = (r) => esc(t.cols[0].v(r));
+    const cell = (c, r, i) => { const v = c.v(r); if (c.file) return ''; if (c.html) return `<td class="nw">${c.html(r)}</td>`; if (c.act) return `<td><button class="btn btn-edge btn-sm" type="button" data-del="${esc(v)}">Delete</button></td>`; const x = esc(c.num ? fmt(v) : /^\d{4}-\d\d-\d\d$/.test(v) ? fmtDate(v) : v); return `<td class="${c.num ? 'num' : c.nw ? 'nw' : ''}" dir="auto"${(i < 2 && tab.startsWith('gave') && v !== 'No name') || (tab === 'all' && ((!i && !r.own && r.k !== 'clothes') || i === 2)) || (!i && (tab === 'requests' || tab === 'meals')) ? ' translate="no"' : ''}>${i ? x : `<a href="${esc(t.link(r))}">${x}</a>`}${c.under && c.under(r) ? `<small translate="no" dir="auto">${esc(c.under(r))}</small>` : ''}</td>`; };
+    const keep = $('.db-scroll', R), top = keep ? [keep.scrollTop, keep.scrollLeft] : [0, 0];
+    R.innerHTML = list.length ? `<div class="db-scroll" tabindex="0" aria-label="${t.name} table"><table><thead><tr><th class="ck"><label><input type="checkbox" data-all aria-label="Select all shown"${list.every((r) => sel.has(r.id)) ? ' checked' : ''}></label></th>${t.cols.map((c, i) => c.file ? '' : `<th class="${c.num ? 'num' : ''}" aria-sort="${i === s ? (d ? 'descending' : 'ascending') : 'none'}"><button type="button" data-s="${i}">${c.t}${i === s ? (d ? ' \u2193' : ' \u2191') : ''}</button></th>`).join('')}</tr></thead><tbody>${list.map((r) => `<tr${sel.has(r.id) ? ' class="on"' : ''}><td class="ck"><label><input type="checkbox" data-id="${esc(r.id)}" aria-label="Select ${nameOf(r)}"${sel.has(r.id) ? ' checked' : ''}></label></td>` + t.cols.map((c, i) => cell(c, r, i)).join('') + '</tr>').join('')}</tbody></table></div><p class="db-foot">${fmt(list.length)} ${plural(list.length, 'record', 'records')}${tab === 'requests' ? '. Raised ' + egp(list.reduce((a, r) => a + r.raised, 0)) + ' in total' : tab.startsWith('gave') ? '. Raised ' + egp(list.reduce((a, g) => a + g.amount, 0)) + ' in total' : tab === 'clothes' ? '. ' + pcs(list.reduce((a, c) => a + c.remaining, 0)) + ' left' : tab === 'meals' ? '. Raised ' + egp(list.reduce((a, m) => a + m.raised, 0)) + ' in total' : ''}.</p>` : `<p class="db-empty">${q || pick.size ? 'Nothing matches.' : 'No records yet.'}</p>`;
+    const sc = $('.db-scroll', R); if (sc) { sc.scrollTop = top[0]; sc.scrollLeft = top[1]; }
+    R.onchange = (e) => {
+      const c = e.target; if (c.type !== 'checkbox') return;
+      if (c.dataset.all !== undefined) live().forEach((r) => (c.checked ? sel.add(r.id) : sel.delete(r.id))); else if (c.checked) sel.add(c.dataset.id); else sel.delete(c.dataset.id);
+      const k = c.dataset.id; rows(); const n = $(k ? `#dbR [data-id="${k}"]` : '#dbR [data-all]'); if (n) n.focus({ preventScroll: true });
+    };
+    R.onclick = async (e) => {
+      const x = e.target.closest('[data-del]');
+      if (x) { const [k, gid] = [x.dataset.del.slice(0, 1), x.dataset.del.slice(2)]; if (await ask({ title: 'Delete this contribution?', body: 'The amount is taken off the total. This cannot be undone.', ok: 'Delete', cancel: 'Keep it', danger: true }) && await safe(() => (k === 'g' ? S.backend.removeGift(gid) : S.backend.removeMealGift(gid)))) toast('Contribution removed.'); return; }
+      const b = e.target.closest('[data-s]'); if (!b) return; const i = Number(b.dataset.s); desc = i === s ? !d : !!t.cols[i].num; sort = i; rows(); $(`#dbR [data-s="${i}"]`).focus(); };
+  }
+  function download(only) {
+    const t = Object.assign({}, T[tab], { cols: T[tab].cols.filter((c) => !c.act) }), list = only || live();
+    /* phone numbers and sizes like 6-8 stay text in Excel, and text that looks like a formula is never run */
+    const qv = (s) => '"' + String(s).replace(/"/g, '""') + '"';
+    const out = (c, r) => { const v = /^\d{4}-\d\d-\d\d$/.test(c.v(r)) || c === t.cols[0] && tab !== 'clothes' ? c.v(r) : tr(c.v(r), true); return c.num ? String(v) : c.text ? (v ? qv('="' + String(v).replace(/"/g, '') + '"') : '') : qv(/^[=+\-@\t]/.test(v) ? "'" + v : v); };
+    const csv = '\uFEFF' + [t.cols.map((c) => qv(tr(c.t))).join(',')].concat(list.map((r) => t.cols.map((c) => out(c, r)).join(','))).join('\r\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' })); a.download = 'alasdiqa-' + tab + '-' + todayISO() + '.csv';
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  }
+  function safety() {
+    const b = $('#dbS');
+    if (S.kind !== 'firebase') {
+      b.innerHTML = `<h2>Where this is saved</h2><p>${S.kind === 'sheet' ? 'Your Google Sheet. Every change you make here is saved there.' : 'This device only.'}</p>`; return;
+    }
+    const when = FB.backup && FB.backup.ts ? new Date(FB.backup.ts).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : '';
+    b.innerHTML = `<h2>Backup</h2><p>${when ? 'Last copied to your Google Sheet and Drive on ' + esc(when) + '.' : 'No backup yet.'} A copy is made each day the admin opens the app, and shortly after the admin changes something.</p>${FB.backupError ? `<p class="err">The last backup failed: ${esc(FB.backupError)}</p>` : ''}
+      <div class="row-b"><button class="btn btn-ink btn-sm" id="bkB" type="button">Back up now</button>${FB.owner && !FB.imported ? '<button class="btn btn-edge btn-sm" id="imB" type="button">Copy old data from the Google Sheet</button>' : ''}</div>`;
+    $('#bkB').onclick = async (e) => { e.target.disabled = true; e.target.textContent = 'Backing up\u2026'; const ok = await FB.runBackup(); toast(ok ? 'Backup saved.' : "The backup didn't finish."); safety(); };
+    if ($('#imB')) $('#imB').onclick = runImport;
+  }
+  shell(); slider($('#dbT'));
+  return { update() { if (dbLocked() && !dbOpen) { route(true); return; } drawTabs(); rows(); safety(); }, destroy() {} };
+}
+async function runImport() {
+  toast('Copying\u2026');
+  try { const n = await FB.importSheet(); toast(n ? fmt(n) + ' records copied from the Google Sheet.' : 'Nothing new to copy.'); }
+  catch (e) { toast("Couldn't copy the old data: " + String((e && e.message) || e).slice(0, 120)); }
+}
+
+/* ---------- Sign-in screens ---------- */
+function setGate(g) { S.gate = g; renderNotice(); route(true); }
+function gateView() {
+  const G = {
+    loading: '<h1>Opening\u2026</h1><p>Connecting to your data.</p>',
+    offline: '<h1>Can\u2019t connect</h1><p>Check your internet connection, then try again. Your data is safe.</p><button class="btn btn-ink" id="gR" type="button">Try again</button>',
+  };
+  main.innerHTML = `<div class="wrap"><section class="gate sheet">${G[S.gate]}</section></div>`;
+  const on = (s, f) => { const b = $(s); if (b) b.onclick = f; };
+  on('#gR', () => location.reload());
+  return { update() {}, destroy() {} };
+}
+
 /* =====================================================
    Router
    ===================================================== */
@@ -1449,19 +3169,31 @@ function navigate(path) {
 function setNav(name) {
   $$('.nav a').forEach((a) => { if (a.dataset.nav === name) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
 }
-function route() {
+function route(keep) {
   const parts = currentPath.replace(/^\/?/, '').split('/').filter(Boolean);
   const [a, b] = parts;
   if (view && view.destroy) view.destroy();
   document.title = '\u0627\u0644\u0623\u0635\u062F\u0642\u0627\u0621';
   let nav = 'home';
-  if (a === 'completed') { nav = 'completed'; view = completedView(); }
+  const nb = $('#newBtn'), cl = a === 'clothes' || a === 'c' || a === 'handouts';
+  const me = a === 'meals' || a === 'm';
+  nb.textContent = cl ? 'Add clothes' : me ? 'Add meals' : 'New request'; nb.setAttribute('href', cl ? '#/clothes/new' : me ? '#/meals/new' : '#/new');
+  nb.hidden = !!S.gate || !S.canWrite || (me && !isAdmin());
+  if (S.gate) { nav = ''; view = gateView(); }
+  else if (a === 'clothes') { nav = 'clothes'; view = b === 'new' ? clothesAddView() : b === 'edit' && parts[2] ? clothesFormView(parts[2]) : clothesView(); }
+  else if (a === 'handouts') { nav = 'clothes'; view = handoutsView(); }
+  else if (a === 'c' && b) { nav = 'clothes'; view = clothesDetailView(b); }
+  else if (a === 'meals') { nav = 'meals'; view = b === 'new' ? mealFormView(null) : b === 'edit' && parts[2] ? mealFormView(parts[2]) : mealsView(b === 'funded'); }
+  else if (a === 'm' && b) { nav = 'meals'; view = mealDetailView(b); }
+  else if (a === 'database') { nav = 'database'; view = databaseView(); }
+  else if (a === 'completed') { nav = 'home'; view = completedView(); }
   else if (a === 'new') { nav = 'new'; view = formView(null); }
   else if (a === 'edit' && b) { nav = 'new'; view = formView(b); }
   else if (a === 'r' && b) { nav = 'home'; view = detailView(b); }
   else view = homeView();
   setNav(nav);
-  window.scrollTo(0, 0);
+  $('.nav').hidden = !!S.gate;
+  if (keep !== true) window.scrollTo(0, 0);
   view.update();
 }
 const syncFromUrl = () => { const p = location.hash.replace(/^#/, ''); if (p === currentPath) return; currentPath = p; route(); };
@@ -1525,17 +3257,29 @@ function showIntro() {
 
 function withTimeout(p, ms) { return Promise.race([p, new Promise((r) => setTimeout(() => r(null), ms))]); }
 async function boot() {
+  if (FIREBASE_CONFIG) S.gate = 'loading';
   showIntro();
   route();
-  if (window.google && google.script && google.script.run) {
-    S.backend = appsScriptBackend(); S.kind = 'sheets'; S.canWrite = true; S.isAdmin = false;
+  if (FIREBASE_CONFIG) { renderNotice(); await startFirebase(); return; }
+  if (SHEET_URL) {
+    const sb = sheetBackend(SHEET_URL);
+    if (await sb.connect()) {
+      S.backend = sb; S.kind = 'sheet';
+      sb.subscribe(onData, () => { if (!S.error) { S.error = 'sheet'; renderNotice(); } }, () => { if (S.error) { S.error = null; renderNotice(); } });
+      renderNotice();
+      return;
+    }
+    S.sheetFailed = true;                     // fall back to this device if the sheet cannot be reached
+  }
+  let db = null, user = null;
+  try { if (window.claude && typeof window.claude.use === 'function') db = await withTimeout(window.claude.use('db'), 8000); } catch (e) { db = null; }
+  if (db) {
+    try { if (window.claude.use) user = await withTimeout(window.claude.use('user'), 4000); } catch (e) { user = null; }
+    try { if (user && user.can) S.canWrite = (await user.can('data.write')) !== false; } catch (e) { /* keep */ }
+    S.backend = sharedBackend(db); S.kind = 'shared';
     S.backend.subscribe(onData, (err) => { S.error = (err && err.code) || 'error'; renderNotice(); });
-  } else if (location.hostname !== 'localhost' && location.hostname !== '127.0.0.1') {
-    // Production Vercel build uses the serverless API; localStorage is not used as a fake shared database.
-    S.backend = vercelSheetsBackend(); S.kind = 'sheets'; S.canWrite = true; S.isAdmin = false;
-    S.backend.subscribe(onData);
   } else {
-    S.backend = localBackend(); S.kind = 'local'; S.canWrite = true; S.isAdmin = true;
+    S.backend = localBackend(); S.kind = 'local';
     S.backend.subscribe(onData);
   }
   renderNotice();
