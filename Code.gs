@@ -34,7 +34,8 @@ var ADMIN_PASSWORD = '';
 
 // When the app uses Firebase, put its project ID here (for example 'alasdiqa-12345') and deploy a new version.
 // From then on this script only takes photos from the app, and answers the admin's own sign-in.
-var FIREBASE_PROJECT_ID = '';
+var FIREBASE_PROJECT_ID = 'alasdikaa-3afcc';
+var SCRIPT_KEY = '';
 
 var TABS = {
   requests: ['id', 'title', 'name', 'desc', 'target', 'date', 'owner', 'phone', 'photos', 'createdAt', 'sample',
@@ -109,19 +110,18 @@ function stamp_(tab, id, by) {
   if (at) sh.getRange(at, headers_(sh).indexOf('by') + 1).setValue(cut_(by, 40));
 }
 
-// Once FIREBASE_PROJECT_ID is filled in, only the admin may use this script (photos aside). We ask Firebase, with the
-// admin's own sign-in, to open a small record that only the admin may read: if Firebase says yes, so do we.
-function guard_(token) {
+// Once FIREBASE_PROJECT_ID is filled in, only the admins may use this script (photos aside). The app proves it with
+// SCRIPT_KEY: the same key is kept in Firebase, in a record that only admins can read.
+function guard_(key) {
   if (!FIREBASE_PROJECT_ID) return;
-  if (!token) throw new Error('Please sign in to the app first');
-  throw new Error('Firebase is not connected to this script yet');
+  if (!SCRIPT_KEY || String(key || '') !== SCRIPT_KEY) throw new Error('This account is not allowed');
 }
 
 // The app changes something: add, edit or delete a request, add or undo a contribution.
 function doPost(e) {
   return run_(function () {
     var body = JSON.parse(e.postData.contents);
-    if (body.action !== 'uploadPhoto') guard_(body.token);
+    if (body.action !== 'uploadPhoto') guard_(body.skey);
     if (body.action === 'checkAdmin') { admin_(body.admin); return { ok: true }; }
     if (body.action === 'saveMeal' || (body.action === 'setDeleted' && body.tab === 'meals')) admin_(body.admin);
     if (body.action === 'backup' && !FIREBASE_PROJECT_ID) admin_(body.admin);     // without Firebase the sheet is the main copy, so nobody may overwrite it

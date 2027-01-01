@@ -1184,7 +1184,7 @@ const AR = {
   ". Only you and the admin can see this.": ". إنت والأدمن بس اللي شايفين ده.",
   "Admin": "الأدمن",
   "Admin only": "للأدمن بس",
-  "Sign in with the admin's Google account to open the database.": "ادخل بحساب جوجل بتاع الأدمن عشان تفتح البيانات.",
+  "Sign in with an admin's Google account to open the database.": "ادخل بحساب جوجل بتاع أدمن عشان تفتح البيانات.",
   "That Google account is not the admin.": "حساب جوجل ده مش حساب الأدمن.",
   "You are signed in as the admin.": "إنت دلوقتي داخل كأدمن.",
   "Signed in as the admin": "داخل كأدمن",
@@ -1221,6 +1221,15 @@ const AR = {
   "Select all shown": "اختار كل الظاهر",
   "Share with the group": "شاركها مع المجموعة",
   "Sharing…": "بننقلها…",
+  "Admins": "الأدمنز",
+  "Main admin": "الأدمن الأساسي",
+  "Add admin": "إضافة أدمن",
+  "Gmail of the new admin": "إيميل الأدمن الجديد",
+  "An admin signs in with Google and can open the database, add meals, and change or delete anything. Only you can add or remove admins.": "الأدمن بيدخل بحساب جوجل، ويقدر يفتح البيانات ويضيف موائد ويعدّل أو يمسح أي حاجة. إنت بس اللي تقدر تضيف أو تشيل أدمن.",
+  "This email is already an admin.": "الإيميل ده أدمن أصلًا.",
+  "Make this person an admin?": "تخلّي الشخص ده أدمن؟",
+  "Remove this admin?": "تشيل الأدمن ده؟",
+  "Keep": "سيبه",
 };
 const AR_MONTHS = { Jan: 'يناير', Feb: 'فبراير', Mar: 'مارس', Apr: 'أبريل', May: 'مايو', Jun: 'يونيو', Jul: 'يوليو', Aug: 'أغسطس', Sep: 'سبتمبر', Sept: 'سبتمبر', Oct: 'أكتوبر', Nov: 'نوفمبر', Dec: 'ديسمبر' };
 /* one, two, 3 to 10, 11 and more */
@@ -1228,6 +1237,9 @@ const AR_COUNT = { piece: ['قطعة واحدة', 'قطعتين', 'قطع', 'ق�
 const arCount = (n, k) => { const v = Number(String(n).replace(/,/g, '')), f = AR_COUNT[k], r = v % 100; return v === 1 ? f[0] : v === 2 ? f[1] : n + ' ' + (r >= 3 && r <= 10 ? f[2] : f[3]); };
 const arDates = (s) => s.replace(/\b(\d{1,2}) (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sept?|Oct|Nov|Dec) (\d{4})(, \d\d:\d\d)?/g, (m, d, mo, y, t) => d + ' ' + AR_MONTHS[mo] + ' ' + y + (t ? '، ' + t.slice(2) : '')).replace(/([\u0600-\u06FF] \d{4}),$/, '$1،');
 const AR_RULES = [
+  [/^(.+) will see who gave, and can change or delete anything\.$/, "$1 هيشوف مين ساهم، ويقدر يعدّل أو يمسح أي حاجة."],
+  [/^(.+) is now an admin\.$/, "$1 بقى أدمن."],
+  [/^(.+) can still use the website like everyone else\.$/, "$1 هيفضل يستخدم الموقع عادي زي الباقي."],
   [/^([\d,]+) requests? (?:is|are) saved on this device only, so the group can't see (?:it|them)\.$/, (n) => 'محفوظ على الجهاز ده بس: ' + arCount(n, 'request') + '، والمجموعة مش شايفاها.'],
   [/^([\d,]+) requests? (?:is|are) now with the group\.$/, (n) => 'بقى ظاهر للمجموعة: ' + arCount(n, 'request') + '.'],
   [/^([\d,]+) selected$/, "اخترت $1"],
@@ -1572,7 +1584,7 @@ function sharedBackend(db) {
 
 /* Firebase: friends open the page and use it with no sign-in. Only the admin signs in, with Google.
    What each of them may do is decided by firestore.rules, not by this page */
-const FB = { user: null, owner: false, backup: null, imported: true };
+const FB = { user: null, owner: false, main: false, admins: [], key: '', backup: null, imported: true };
 async function startFirebase() {
   const base = 'https://www.gstatic.com/firebasejs/' + FIREBASE_VERSION + '/';
   let A, U, D;
@@ -1591,8 +1603,8 @@ async function startFirebase() {
     uid: () => FB.user && FB.user.uid,
   };
   const script = async (body) => {             // the Google script: photos, the first copy, and the daily backup
-    const token = FB.owner ? await auth.currentUser.getIdToken() : undefined;
-    const r = await fetch(SHEET_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ token }, body)), redirect: 'follow' });
+    if (FB.owner && !FB.key) { const k = await D.getDoc(ref('meta', 'script')); FB.key = (k.exists() && k.data().key) || ''; }
+    const r = await fetch(SHEET_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(Object.assign({ skey: FB.key || undefined }, body)), redirect: 'follow' });
     const j = await r.json(); if (!j.ok) throw new Error(j.error || 'failed'); return j;
   };
   FB.signIn = async () => {
@@ -1610,11 +1622,15 @@ async function startFirebase() {
     try { await U.signOut(auth); await D.terminate(db); await D.clearIndexedDbPersistence(db); } catch (e) { /* signed out anyway */ }
     location.reload();
   };
+  FB.addAdmin = (m) => D.setDoc(ref('admins', m), { added: Date.now() });
+  FB.removeAdmin = (m) => D.deleteDoc(ref('admins', m));
   let started = false;
   U.onAuthStateChanged(auth, async (user) => {
     if (started) { if (!user || user.uid !== FB.user.uid) location.reload(); return; }
     if (!user) { try { await U.signInAnonymously(auth); } catch (e) { setGate('offline'); } return; }     // friends: nothing to type
-    FB.owner = !user.isAnonymous && String(user.email || '').toLowerCase() === OWNER_EMAIL.toLowerCase();
+    const email = user.isAnonymous ? '' : String(user.email || '').toLowerCase();
+    FB.main = !!email && email === OWNER_EMAIL.toLowerCase(); FB.owner = FB.main;
+    if (email && !FB.main) { try { FB.owner = (await D.getDoc(ref('admins', email))).exists(); } catch (e) { if (!e || e.code !== 'permission-denied') { setGate('offline'); return; } } }
     if (!user.isAnonymous && !FB.owner) { toast('That Google account is not the admin.'); await U.signOut(auth).catch(() => {}); return; }
     FB.user = user; started = true;
     try { if (FB.owner && sessionStorage.getItem('alasdiqa-admin')) toast('You are signed in as the admin.'); sessionStorage.removeItem('alasdiqa-admin'); } catch (e) { /* ignore */ }
@@ -1657,6 +1673,8 @@ async function startFirebase() {
     if (FB.owner) D.onSnapshot(ref('meta', 'backup'), (s) => { FB.backup = s.exists() ? s.data() : null; if (first) { first = false; daily(); } if (view) view.update(); }, () => {});
     if (FB.owner) {
       D.onSnapshot(ref('meta', 'import'), (s) => { FB.imported = s.exists(); renderNotice(); if (view) view.update(); }, () => {});
+      if (FB.main) ad.watch('admins', (l) => { FB.admins = l.map((x) => x.id).sort(); if (view) view.update(); }, () => {});
+      else D.onSnapshot(ref('admins', email), (s) => { if (!s.exists()) location.reload(); }, () => {});
       ad.watch('names', (l) => { S.names = {}; l.forEach((x) => { S.names[x.id] = x.name; }); if (view) view.update(); }, () => {});
     }
   });
@@ -3002,7 +3020,7 @@ async function lockHash(pw) {
 }
 function lockView() {
   if (S.kind === 'firebase') {
-    main.innerHTML = '<div class="wrap"><section class="gate sheet"><h1>Admin only</h1><p>Sign in with the admin\'s Google account to open the database.</p><button class="btn btn-ink" id="lkG" type="button">Sign in with Google</button></section></div>';
+    main.innerHTML = '<div class="wrap"><section class="gate sheet"><h1>Admin only</h1><p>Sign in with an admin\'s Google account to open the database.</p><button class="btn btn-ink" id="lkG" type="button">Sign in with Google</button></section></div>';
     $('#lkG').onclick = () => FB.signIn(); return { update() {}, destroy() {} };
   }
   let wrong = 0;
@@ -3048,8 +3066,8 @@ function databaseView() {
     const t = T[tab], nq = norm(q), fs = t.filters.filter((x) => pick.has(x[0])), [s, d] = sort === null ? t.first : [sort, desc];
     return t.rows().filter((r) => (!fs.length || fs.some((f) => f[1](r))) && (!nq || norm(t.cols.map((c) => { const v = String(c.v(r)); return v + ' ' + tr(v, true); }).join(' ')).includes(nq))).sort((a, b) => { const x = t.cols[s].v(a), y = t.cols[s].v(b); return (typeof x === 'number' ? x - y : String(x).localeCompare(String(y), undefined, { numeric: true })) * (d ? -1 : 1); });
   };
-  const GROUPS = [['requests', 'gave'], ['clothes', 'handouts'], ['meals', 'gavem'], ['all'], ['trash']];
-  const tabName = (k) => (k === 'trash' ? 'Trash' + (S.trash.length ? ' (' + S.trash.length + ')' : '') : T[k].name);
+  const GROUPS = [['requests', 'gave'], ['clothes', 'handouts'], ['meals', 'gavem'], ['all'], ['trash']].concat(FB.main ? [['admins']] : []);
+  const tabName = (k) => (k === 'admins' ? 'Admins' : k === 'trash' ? 'Trash' + (S.trash.length ? ' (' + S.trash.length + ')' : '') : T[k].name);
   const drawTabs = () => {
     const g = GROUPS.find((x) => x.includes(tab)), btn = (k, on) => `<button type="button" role="tab" data-t="${k}" aria-selected="${on}">${tabName(k)}</button>`;
     const a = GROUPS.map((x) => btn(x[0], x === g)).join(''), b = g.length > 1 ? g.map((k) => btn(k, k === tab)).join('') : '';
@@ -3095,6 +3113,19 @@ function databaseView() {
     if (tab === 'trash') {
       R.innerHTML = S.trash.length ? `<div class="db-scroll"><table><thead><tr>${['Item', 'Details', 'Deleted', ''].map((h) => `<th><button type="button" disabled>${h}</button></th>`).join('')}</tr></thead><tbody>${S.trash.map((x) => `<tr><td><b dir="auto"${x.col === 'clothes' ? '' : ' translate="no"'}>${esc(x.title)}</b></td><td>${esc(x.info)}</td><td class="nw">${esc(fmtTs(x.at))}</td><td>${S.canWrite && (x.col !== 'meals' || isAdmin()) ? `<button class="btn btn-edge btn-sm" type="button" data-c="${x.col}" data-id="${esc(x.id)}">Restore</button>` : ''}</td></tr>`).join('')}</tbody></table></div><p class="db-foot">Nothing here is erased. Restore brings an item back exactly as it was.</p>` : '<p class="db-empty">Trash is empty. Anything you delete will wait here, and you can bring it back.</p>';
       R.onclick = async (e) => { const b = e.target.closest('[data-c]'); if (b && await safe(() => S.backend.restore(b.dataset.c, b.dataset.id))) toast('Restored.'); };
+      return;
+    }
+    if (tab === 'admins') {
+      if (!$('#adE')) R.innerHTML = '<div class="people"><p class="help">An admin signs in with Google and can open the database, add meals, and change or delete anything. Only you can add or remove admins.</p><ul id="adL"></ul><div class="add-p"><input class="search" id="adE" type="email" placeholder="name@gmail.com" aria-label="Gmail of the new admin" autocomplete="off" dir="ltr"><button class="btn btn-sky btn-sm" id="adA" type="button">Add admin</button></div><p class="err" id="adX" role="alert"></p></div>';
+      const L = `<li><b translate="no">${esc(OWNER_EMAIL)}</b><span class="pill sky">Main admin</span></li>` + FB.admins.map((m) => `<li><span translate="no">${esc(m)}</span><button class="btn-text" type="button" data-rm="${esc(m)}">Remove</button></li>`).join(''); if ($('#adL')._h !== L + LANG) { $('#adL').innerHTML = L; $('#adL')._h = L + LANG; }
+      const add = async () => {
+        const i = $('#adE'), m = i.value.trim().toLowerCase(), x = $('#adX'); x.textContent = '';
+        if (!/^[^\s@/]+@[^\s@/]+\.[^\s@/]+$/.test(m)) { x.textContent = 'Enter a full email address.'; i.focus(); return; }
+        if (m === OWNER_EMAIL.toLowerCase() || FB.admins.includes(m)) { x.textContent = 'This email is already an admin.'; i.focus(); return; }
+        if (await ask({ title: 'Make this person an admin?', body: m + ' will see who gave, and can change or delete anything.', ok: 'Add admin' }) && await safe(() => FB.addAdmin(m))) { i.value = ''; toast(m + ' is now an admin.'); }
+      };
+      $('#adA').onclick = add; $('#adE').onkeydown = (e) => { if (e.key === 'Enter') add(); };
+      R.onclick = async (e) => { const b = e.target.closest('[data-rm]'); if (b && await ask({ title: 'Remove this admin?', body: b.dataset.rm + ' can still use the website like everyone else.', ok: 'Remove', cancel: 'Keep', danger: true }) && await safe(() => FB.removeAdmin(b.dataset.rm))) toast('Removed.'); };
       return;
     }
     const t = T[tab], list = live(), [s, d] = sort === null ? t.first : [sort, desc], nameOf = (r) => esc(t.cols[0].v(r));
